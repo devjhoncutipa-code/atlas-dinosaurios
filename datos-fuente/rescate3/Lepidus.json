@@ -1,0 +1,44 @@
+{
+ "nombre": "Lepidus",
+ "paginas": [
+  "ru:Lepidus"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Lepidus praecisio (flipped).jpg",
+   "tipo": "interpretacion",
+   "ancho": 6390,
+   "alto": 2160,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lepidus_praecisio_%28flipped%29.jpg/330px-Lepidus_praecisio_%28flipped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Lepidus"
+  },
+  {
+   "archivo": "Lepidus praecisio.jpg",
+   "tipo": "interpretacion",
+   "ancho": 6144,
+   "alto": 2360,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lepidus_praecisio.jpg/330px-Lepidus_praecisio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Lepidus"
+  },
+  {
+   "archivo": "Lepidus ankle.jpg",
+   "tipo": "fosil",
+   "ancho": 1065,
+   "alto": 316,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lepidus_ankle.jpg/330px-Lepidus_ankle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Lepidus maxilla.jpg",
+   "tipo": "fosil",
+   "ancho": 524,
+   "alto": 840,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Lepidus_maxilla.jpg/330px-Lepidus_maxilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Lepidus"
+  }
+ ]
+}

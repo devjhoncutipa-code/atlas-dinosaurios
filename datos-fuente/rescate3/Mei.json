@@ -1,0 +1,102 @@
+{
+ "nombre": "Mei",
+ "paginas": [
+  "es:Mei",
+  "de:Mei",
+  "ru:Mei",
+  "zh:Mei",
+  "pl:Mei"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Elliot Galvin (51345428738).jpg",
+   "tipo": "otra",
+   "ancho": 5649,
+   "alto": 3904,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Elliot_Galvin_%2851345428738%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Elliot_Galvin_%2851345428738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Corrie Dick (51345200481).jpg",
+   "tipo": "otra",
+   "ancho": 5184,
+   "alto": 3255,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Corrie_Dick_%2851345200481%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Corrie_Dick_%2851345200481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Laura Jurd (51344477782).jpg",
+   "tipo": "otra",
+   "ancho": 5020,
+   "alto": 3517,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851344477782%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851344477782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Conor Chaplin (51345949619).jpg",
+   "tipo": "otra",
+   "ancho": 4622,
+   "alto": 3665,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Conor_Chaplin_%2851345949619%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Conor_Chaplin_%2851345949619%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Laura Jurd (51346217785).jpg",
+   "tipo": "otra",
+   "ancho": 4000,
+   "alto": 4232,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851346217785%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851346217785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Laura Jurd (51345425613).jpg",
+   "tipo": "otra",
+   "ancho": 3860,
+   "alto": 3972,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851345425613%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851345425613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Laura Jurd (51345947794).jpg",
+   "tipo": "otra",
+   "ancho": 3835,
+   "alto": 5275,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851345947794%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851345947794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Laura Jurd (51344477942).jpg",
+   "tipo": "otra",
+   "ancho": 3618,
+   "alto": 3957,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851344477942%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Laura_Jurd_%2851344477942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Dinosaur, 11 mei 2018 Lantaren Venster Rotterdam - Conor Chaplin (51346221740).jpg",
+   "tipo": "otra",
+   "ancho": 3413,
+   "alto": 4043,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Conor_Chaplin_%2851346221740%29.jpg/330px-Dinosaur%2C_11_mei_2018_Lantaren_Venster_Rotterdam_-_Conor_Chaplin_%2851346221740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Mei long fossil sketch 01.png",
+   "tipo": "fosil",
+   "ancho": 3156,
+   "alto": 1614,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mei_long_fossil_sketch_01.png/330px-Mei_long_fossil_sketch_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

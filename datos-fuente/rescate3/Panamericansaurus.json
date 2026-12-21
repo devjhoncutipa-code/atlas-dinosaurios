@@ -1,0 +1,34 @@
+{
+ "nombre": "Panamericansaurus",
+ "paginas": [
+  "en:Panamericansaurus",
+  "es:Panamericansaurus schroederi",
+  "de:Panamericansaurus",
+  "fr:Panamericansaurus",
+  "pt:Panamericansaurus",
+  "ru:Panamericansaurus",
+  "zh:泛美龙属",
+  "it:Panamericansaurus schroederi",
+  "pl:Panamericansaurus"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Allen Formation Fauna.png",
+   "tipo": "interpretacion",
+   "ancho": 14271,
+   "alto": 3348,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Allen_Formation_Fauna.png/330px-Allen_Formation_Fauna.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Panamericansaurus"
+  },
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  }
+ ]
+}

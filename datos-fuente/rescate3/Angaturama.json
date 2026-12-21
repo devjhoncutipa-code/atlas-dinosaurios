@@ -1,0 +1,51 @@
+{
+ "nombre": "Angaturama",
+ "paginas": [
+  "en:Irritator",
+  "es:Angaturama limai",
+  "de:Irritator",
+  "fr:Irritator",
+  "ru:Angaturama",
+  "zh:崇高龍屬",
+  "it:Irritator challengeri",
+  "pl:Angaturama"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Angaturama limai skeleton.jpg",
+   "tipo": "fosil",
+   "ancho": 3264,
+   "alto": 2448,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Angaturama_limai_skeleton.jpg/330px-Angaturama_limai_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Irritator challengeri mount 01.jpg",
+   "tipo": "fosil",
+   "ancho": 1200,
+   "alto": 800,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Irritator_challengeri_mount_01.jpg/330px-Irritator_challengeri_mount_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  },
+  {
+   "archivo": "Irritator challengeri mount 01 white background.jpg",
+   "tipo": "fosil",
+   "ancho": 1200,
+   "alto": 800,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Irritator_challengeri_mount_01_white_background.jpg/330px-Irritator_challengeri_mount_01_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Angaturama limai.jpg",
+   "tipo": "fosil",
+   "ancho": 827,
+   "alto": 710,
+   "licencia": "CC BY-SA 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Angaturama_limai.jpg/330px-Angaturama_limai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

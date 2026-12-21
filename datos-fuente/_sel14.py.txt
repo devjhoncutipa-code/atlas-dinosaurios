@@ -1,0 +1,127 @@
+import json
+P=json.load(open('datos-fuente/mundo/pbdb-1-4.json',encoding='utf8'))
+def T(n,a,b,u="m"): return {"min":a,"max":b,"unidad":u,"fuente":{"titulo":f"Wikipedia: {n}","url":f"https://en.wikipedia.org/wiki/{n.split(' ')[0]}"}}
+E=[]
+def add(id,nombre,periodo,grupo,imgs,resumen,sabido,supuesto=None,tamano=None,sin=None,autor=None):
+    p=P[id]
+    d={"id":id,"nombre":nombre,"periodo":periodo,"autor":autor or p["autor"],"wiki":nombre,"grupo":grupo,"imagenes":imgs,"resumen":resumen,"sabido":sabido}
+    if supuesto: d["supuesto"]=supuesto
+    if tamano: d["tamano"]=tamano
+    if sin: d["sinConfirmar"]=sin
+    d.update({"desde":p["desde"],"hasta":p["hasta"],"paises":p["paises"],"pbdb":p["pbdb"]})
+    E.append(d)
+C="Carbonífero"; X="Pérmico"
+
+add("diplocaulus","Diplocaulus",C,"Anfibio con cráneo en forma de boomerang",
+ [[0,"fosil","Cráneo fósil de Diplocaulus magnicornis, con sus dos «cuernos» hacia atrás, en un museo."],[11,"interpretacion","Interpretación artística de Diplocaulus: un anfibio de cabeza en forma de boomerang."],[2,"otra","Esqueleto fósil de Diplocaulus en un museo de Bélgica."]],
+ "Un anfibio del Carbonífero y el Pérmico con la cabeza en forma de boomerang. Es el más grande y mejor conocido de su grupo, los lepospóndilos.",
+ ["Su nombre significa «doble tallo». Llegaba a 1 m de largo, con cuerpo robusto como el de una salamandra.","Lo más llamativo son los dos «cuernos» largos en la parte trasera del cráneo, hechos de huesos alargados, que dan a la cabeza forma de boomerang.","Edward Drinker Cope describió el género en 1877 con unas vértebras halladas cerca de Danville (Illinois) por dos geólogos locales, William Gurley y J. C. Winslow.","Se han hallado fósiles en Norteamérica y África. Los de Marruecos, del Pérmico Superior, son los lepospóndilos más recientes que se conocen."],
+ ["No se conoce una cola completa. Por un esqueleto casi completo de 1917, la mayoría de los estudios supone que nadaba moviendo el cuerpo y la cola como una anguila."],
+ None,["No se encontró en las fuentes un rango de tamaño: el 1 m es el máximo que cita Wikipedia."])
+
+add("eryops","Eryops",C,"Anfibio temnospóndilo grande",
+ [[0,"fosil","Esqueleto montado de Eryops megacephalus en el Museo Americano de Historia Natural."],[10,"interpretacion","Interpretación: modelo de dos Eryops, con piel de bultos ovalados."],[6,"otra","Fósil de Eryops expuesto en el Museo Royal Tyrrell (Canadá)."]],
+ "Un gran anfibio de cuerpo robusto y cabeza ancha, uno de los animales terrestres más grandes de su tiempo. Se conoce muy bien su esqueleto.",
+ ["Su nombre significa «cara alargada», porque casi todo el cráneo estaba delante de los ojos. Medía en promedio unos 1,5 a 2 m y podía llegar a 3 m.","Pesaba unos 102 a 222 kg. El cráneo medía cerca de 45 cm y sus huesos eran de los más robustos entre los temnospóndilos.","Una «momia» fósil descrita en 1941 mostró que la piel estaba cubierta de bultos ovalados.","Los fósiles de la especie tipo vienen sobre todo de las Capas Rojas de Texas (Pérmico Inferior). También se hallaron en Nuevo México, Oklahoma, Utah y en la Isla del Príncipe Eduardo (Canadá)."],
+ None,
+ T("Eryops (promedio y máximo)",1.5,3),["Wikipedia sitúa la mayoría de los fósiles en el Pérmico Inferior; la base de datos tiene registros desde el Carbonífero Superior. Se usa el inicio de la base de datos para ubicarlo en el Carbonífero.","Varios fósiles asignados antes a Eryops hoy se reconocen como de otros géneros."])
+
+add("arthropleura","Arthropleura",C,"Milpiés gigante",
+ [[5,"fosil","Placa fósil del caparazón de Arthropleura armata en un museo."],[9,"interpretacion","Interpretación artística de Arthropleura: un milpiés gigante de cuerpo plano."],[12,"interpretacion","Interpretación: estatua de bronce de Arthropleura en el Museo Nacional de Historia Natural (Smithsonian)."]],
+ "El mayor artrópodo terrestre que se conoce: un milpiés de más de 2 m de largo que dejó huellas de hasta 50 cm de ancho en rocas del Carbonífero.",
+ ["Sus primeros restos se hallaron en 1849 al construir un ferrocarril cerca de Friedrichsthal (Alemania). Por mucho tiempo se creyó que era un crustáceo, y hasta 1911 no se relacionó con los miriápodos.","Medía al menos 2 m y quizá más de 2,5 m. Se conoce por fósiles del cuerpo y por huellas de hasta 50 cm de ancho.","Sus fósiles aparecen en Europa y Norteamérica, en rocas de hace unos 344 a 292 millones de años.","Casi todos los restos son fragmentos de las placas del cuerpo; por eso su cuerpo completo se ha reconstruido a partir de piezas sueltas."],
+ ["Se cree que andaba por zonas abiertas con pocos árboles cerca del agua y que pudo ser anfibio. Su dieta no está clara: antes se pensó que cazaba animales pequeños."],
+ T("Arthropleura (estimación mínima y posible)",2,2.5),["La base de datos da un rango de hace 347 a 290 millones de años; Wikipedia, 344 a 292. Se usa el de la base de datos.","El tamaño es una estimación hecha con fragmentos."])
+
+add("meganeura","Meganeura",C,"Insecto gigante, parecido a una libélula",
+ [[1,"fosil","Alas fósiles de Meganeura monyi."],[11,"interpretacion","Interpretación artística de una Meganeura, la «libélula gigante»."],[7,"interpretacion","Interpretación: modelo de Meganeura monyi en el museo MUSE."]],
+ "Un insecto volador gigante del Carbonífero Superior, parecido a una libélula, con una envergadura de unos 65 a 75 cm. Es de los insectos voladores más grandes que se conocen.",
+ ["Es del grupo extinto de los meganisópteros o «libélulas grifo». De las especies nombradas, hoy solo se considera válida M. monyi.","Los primeros fósiles se hallaron en 1880 en las minas de carbón de Commentry (Francia). Charles Brongniart la nombró Meganeura en 1885, por la red de nervios de sus alas.","Cada ala medía unos 32 cm. La envergadura era de unos 65 a 75 cm y el peso se calcula entre 18 y 150 g.","Todos los ejemplares válidos están en el Museo Nacional de Historia Natural de París y están mal conservados."],
+ ["Se supone que era depredadora de otros insectos, con grandes ojos y espinas en las patas para atrapar presas. Por su tamaño y sus alas, no debía poder girar de golpe como las libélulas actuales."],
+ T("Meganeura (envergadura)",0.65,0.75),["Por qué llegó a ese tamaño se discute: se propuso que dependió del oxígeno alto del Carbonífero, pero hubo meganisópteros gigantes en el Pérmico Superior, cuando el oxígeno ya había bajado.","El tamaño de la ficha es la envergadura (de punta a punta de las alas), no el largo del cuerpo."])
+
+add("hylonomus","Hylonomus",C,"Posible primer reptil",
+ [[4,"fosil","Ejemplar tipo de Hylonomus lyelli, en una roca con su etiqueta."],[10,"interpretacion","Interpretación artística de Hylonomus, un animal parecido a una lagartija."],[7,"otra","Losa con huesos fósiles de Hylonomus lyelli."]],
+ "Un animal pequeño, parecido a una lagartija, del Carbonífero Superior. Durante años se le consideró el reptil más antiguo que se conoce.",
+ ["Su nombre viene del griego y significa «habitante del bosque». Solo se conoce una especie, H. lyelli.","John William Dawson lo describió en 1860 y lo nombró en honor de su maestro, el geólogo Charles Lyell. En 2002 fue declarado Fósil Provincial de Nueva Escocia (Canadá).","Medía de 20 a 25 cm con la cola, tenía dientes pequeños y afilados y el cuerpo cubierto de escamas duras.","Sus restos se hallaron dentro de troncos fósiles de licófitas en la Formación Joggins (Nueva Escocia), de hace unos 318 millones de años."],
+ ["Se supone que comía pequeños invertebrados, como milpiés e insectos primitivos. Sobre los troncos huecos hay dos ideas: que los animales entraron a refugiarse y quedaron atrapados, o que hicieron allí sus nidos."],
+ T("Hylonomus",0.2,0.25),["Su lugar en el árbol de la vida cambió: varios análisis del siglo XXI lo ponían como el reptil más antiguo, pero uno de 2025 lo deja fuera del grupo que contiene a los amniotas actuales."])
+
+add("edaphosaurus","Edaphosaurus",C,"Sinápsido herbívoro con vela",
+ [[0,"fosil","Esqueleto montado de Edaphosaurus pogonias en el Field Museum de Chicago."],[9,"interpretacion","Interpretación: modelo de Edaphosaurus en el parque DinoPark de Liberec."],[3,"otra","Edaphosaurus visto de frente, con las espinas de su vela."]],
+ "Un sinápsido herbívoro del Carbonífero y el Pérmico con una vela en el lomo cruzada por barras. Fue de los primeros grandes herbívoros terrestres con cuatro patas.",
+ ["Su nombre significa «lagarto empedrado», por los dientes en forma de pavimento que tenía en las mandíbulas. Edward Drinker Cope lo describió en 1882.","La vela del lomo se sostenía con espinas de las vértebras, con barras transversales; eso lo distingue de la de Dimetrodon.","Tenía una cabeza pequeña, cuerpo muy ancho, cola profunda y patas cortas y fuertes.","Sus fósiles vienen de las Capas Rojas de Texas, y de Nuevo México, Oklahoma, Virginia Occidental y Ohio. En el este de Alemania hay restos fragmentarios."],
+ ["Antes se pensó que comía moluscos, aplastándolos con sus placas de dientes; hoy se cree que comía plantas duras. La función de la vela no está confirmada."],
+ T("Edaphosaurus (según la especie)",0.5,3.5),["Wikipedia da edades de hace 303 a 272 millones de años; la base de datos da 304 a 274. Se usa el de la base de datos.","Las medidas (0,5 a 3,5 m) cubren varias especies."])
+
+add("calamites","Calamites",C,"Planta: árbol primitivo (equisetal)",
+ [[1,"fosil","Moldes fósiles de tallos de Calamites en Joggins (Nueva Escocia, Canadá)."],[8,"interpretacion","Interpretación artística de Calamites, un árbol de tronco articulado con ramas en verticilos."],[5,"otra","Tallo fósil de Calamites con etiquetas, en un museo."]],
+ "Un árbol primitivo del Carbonífero, pariente de las colas de caballo actuales, con el tronco articulado como el de un bambú. Sus restos forman parte del carbón.",
+ ["Era un árbol de 30 a 50 m de alto. Formaba parte del sotobosque de los pantanos de carbón del Carbonífero (hace unos 360 a 300 millones de años).","Su tronco tenía aspecto de bambú, con segmentos y costillas verticales. Las ramas, hojas y conos salían en verticilos, como un anillo alrededor del tallo.","Se reproducía por esporas y tenía rizomas subterráneos muy grandes que producían clones. Era el único grupo de árboles de su época que se sabe que lo hacía.","Los troncos eran huecos y, al romperse, se llenaban de sedimento. Por eso lo más común son los moldes del interior del tallo."],
+ None,T("Calamites (altura)",30,50),["«Calamites» se refiere solo a moldes de tallos, un tipo de nombre que sirve para fósiles sueltos y no para una planta completa. Otras partes tienen otros nombres (Annularia, Asterophyllites, etc.).","La base de datos da registros desde el Carbonífero hasta el Jurásico (hace 330 a 171 millones de años); Wikipedia se centra en el Carbonífero."])
+
+add("helicoprion","Helicoprion",X,"Pez cartilaginoso con espiral de dientes (eugeneodóntido)",
+ [[3,"fosil","Espiral de dientes fósil de Helicoprion en roca fosfática (Formación Phosphoria)."],[10,"interpretacion","Interpretación artística de Helicoprion bessonovi, con su espiral de dientes en la mandíbula."],[0,"otra","Réplica (molde) de la espiral de dientes de Helicoprion en un museo."]],
+ "Un gran pez del Pérmico conocido casi solo por su espiral de dientes fusionados, como una sierra circular. Se calcula que medía entre 5 y 12 m.",
+ ["Su nombre significa «sierra en espiral». Casi todos los fósiles son esas espirales de dientes, porque el esqueleto era de cartílago y se conserva mal.","El primer fósil lo halló un buscador de oro en Australia Occidental; Henry Woodward lo describió en 1886. Alexander Karpinsky nombró el género en 1899 con fósiles de Rusia.","Estudios con fósiles que conservan el cartílago de la mandíbula muestran que la espiral estaba en la mandíbula inferior.","Es un pariente de las quimeras actuales, no de los tiburones. Hay fósiles de todo el mundo; los más abundantes vienen de Idaho y de Rusia."],
+ ["Se piensa que la espiral servía para atrapar y cortar presas blandas, como cefalópodos, y quizá para sacar los cuerpos de nautiloideos y amonoideos de sus conchas. Se calcula que su aspecto externo sería parecido al de un atún o un pez espada."],
+ T("Helicoprion (estimación)",5,12),["El tamaño (5 a 12 m) es una estimación a partir de parientes más pequeños; no se ha hallado un esqueleto completo.","Wikipedia lo ubica hace 290 a 270 millones de años; la base de datos da 299 a 254. Se usa el de la base de datos."])
+
+add("dimetrodon","Dimetrodon",X,"Sinápsido carnívoro con vela",
+ [[6,"fosil","Cráneo de Dimetrodon en el museo de Wrexham (Gales)."],[8,"interpretacion","Interpretación artística de Dimetrodon grandis, con su vela en el lomo."],[1,"otra","Esqueleto de Dimetrodon incisivum sobre fondo negro."]],
+ "Un gran depredador del Pérmico con una vela en el lomo. No es un dinosaurio: vivió unos 40 millones de años antes que ellos y es más cercano a los mamíferos.",
+ ["Su nombre significa «dos medidas de dientes». La mayoría de las especies medía de 1,7 a 4,6 m y pesaba entre 28 y 250 kg.","La vela era de espinas largas de las vértebras. Tenía un cráneo alto y curvado, con grandes dientes de distinto tamaño.","El primer fósil conocido fue una mandíbula hallada en 1845 en la Isla del Príncipe Eduardo (Canadá); se describió como otro animal. El género se creó en 1878, con fósiles de las Capas Rojas de Texas.","Está más emparentado con los mamíferos que con los reptiles. Los fósiles se hallaron sobre todo en el suroeste de Estados Unidos y, más recientemente, en Alemania."],
+ ["Se cree que era uno de los principales depredadores de su época y que comía peces y otros animales de cuatro patas. La vela pudo servir para exhibirse ante rivales y parejas; la idea de que regulaba la temperatura se ha puesto en duda."],
+ T("Dimetrodon (la mayoría de las especies)",1.7,4.6),["Se ha dicho que estabilizaba la columna o regulaba el calor, pero estudios recientes dudan de que sirviera para eso."])
+
+add("cotylorhynchus","Cotylorhynchus",X,"Sinápsido herbívoro (caseido)",
+ [[0,"fosil","Esqueleto fósil de Cotylorhynchus romeri en una losa del Museo Americano de Historia Natural."],[9,"interpretacion","Interpretación artística de Cotylorhynchus, de cabeza pequeña y cuerpo en forma de barril."],[2,"otra","Esqueleto montado de Cotylorhynchus romeri, de Norman (Oklahoma)."]],
+ "Un sinápsido herbívoro de cuerpo enorme en forma de barril y cabeza diminuta. Es el caseido mejor conocido por la gran cantidad de fósiles hallados.",
+ ["Su nombre viene del griego y significa «hocico en copa», por el hueco con forma de copa alrededor de la nariz.","Tenía el hocico corto, la nariz muy grande, la cabeza muy pequeña para su cuerpo y las patas cortas y robustas, con dedos anchos y garras fuertes.","Hay tres especies: C. romeri (la especie tipo), C. hancocki y C. bransoni. La mayor pudo pasar de 6 m de largo.","Sus fósiles vienen de Texas y Oklahoma (Estados Unidos), de rocas del Pérmico Inferior tardío y posiblemente del Pérmico Medio inicial."],
+ ["Por el cuerpo en forma de barril, se supone que tenía intestinos grandes y comía mucha vegetación de poco valor nutritivo. Casi todos lo consideran terrestre, pero algunos autores propusieron que era semiacuático."],
+ None,["En 2022 se propuso que el género podría no ser un solo grupo: dos de las tres especies quizá pertenezcan a otros géneros.","No se encontró un rango de tamaño con fuente: el máximo (más de 6 m) es de la especie mayor."])
+
+add("moschops","Moschops",X,"Sinápsido herbívoro (dinocéfalo)",
+ [[0,"fosil","Esqueleto montado de Moschops capensis en el Museo Americano de Historia Natural."],[8,"interpretacion","Interpretación artística de dos Moschops en una llanura."],[6,"otra","Cráneo de Moschops en el Museo Americano de Historia Natural."]],
+ "Un herbívoro robusto de cráneo grueso y cabeza corta, del Pérmico Medio de Sudáfrica. Se cree que los machos se embestían con la cabeza.",
+ ["Pesaba al menos 400 kg. Tenía una cabeza corta, ancha y masiva, con un abultamiento de hueso grueso alrededor de las órbitas de los ojos.","Robert Broom y el reverendo John Henry Whaits lo hallaron en la región del Karoo (Sudáfrica), y Broom lo nombró en 1911.","Sus fósiles vienen de la zona de Tapinocephalus de la Formación Abrahamskraal, de hace unos 264 a 260 millones de años.","Un ejemplar mostró una columna de unos 2,42 m medida a lo largo de la curva."],
+ ["Se cree que embestía con la cabeza a otros de su especie, aunque los abultamientos no se parecen a los cuernos de los mamíferos actuales, sino más bien a los de algunas ballenas. Se discute si era semiacuático, como un hipopótamo."],
+ None,["Estimaciones de masa: 129 kg de promedio y hasta 327 kg (estudio de 2017), y unos 406 a 426 kg con un modelo 3D (2024). Se considera más fiable la reciente.","No se encontró un rango de tamaño con fuente."])
+
+add("inostrancevia","Inostrancevia",X,"Terápsido carnívoro (gorgonópsido)",
+ [[3,"fosil","Esqueleto de Inostrancevia alexandri en una exposición."],[11,"interpretacion","Interpretación artística de la cabeza de Inostrancevia latifrons, con sus colmillos de sable."],[1,"otra","Cráneo fósil de Inostrancevia alexandri."]],
+ "El mayor de los gorgonópsidos: un carnívoro de colmillos como sables, del Pérmico Superior. Se le conoce de Rusia y del sur de África.",
+ ["Medía de 3 a 3,5 m, con un cráneo de 40 a 60 cm. Los colmillos más largos llegaban a 15 cm.","Los primeros fósiles se hallaron entre 1899 y 1914 en el río Dvina Septentrional (Rusia). Su nombre honra a Alexander Inostrantsev. Vladimir Amalitsky lo describió.","Los gorgonópsidos eran carnívoros emparentados con los mamíferos, con dientes de sable, y desaparecieron al final del Pérmico.","Se piensa que era el principal depredador en ríos con muchos otros tetrápodos, y que sus presas eran sobre todo dicinodontes y pareiasaurios."],
+ ["Se supone que atacaba con mordidas que cortaban la piel de las presas. Los fósiles de África hallados más recientemente se asignan a una tercera especie, I. africana."],
+ T("Inostrancevia",3,3.5),["Una tercera especie, I. uralensis, se creó en 1974, pero sus restos son escasos y pueden ser de otro género."])
+
+add("scutosaurus","Scutosaurus",X,"Reptil acorazado (pareiasaurio)",
+ [[4,"fosil","Esqueleto montado de Scutosaurus karpinskii en el Museo Americano de Historia Natural."],[10,"interpretacion","Interpretación: reconstrucción de Scutosaurus, vista desde varios lados."],[6,"otra","Cráneo de Scutosaurus karpinskii."]],
+ "Un gran reptil herbívoro del Pérmico Superior de Rusia, con el cuerpo cubierto de placas óseas con una espina central. Es uno de los mayores reptiles de su tiempo.",
+ ["Su nombre significa «lagarto escudo», por las placas de armadura repartidas por el cuerpo.","Medía de 2,5 a 3 m y pesaba hasta unos 1.160 kg.","Sus fósiles vienen de los ríos del norte de Rusia, junto a los Urales, de hace unos 259 a 252 millones de años.","Vladimir Amalitskii halló los primeros fósiles en el río Dvina Septentrional desde 1899, y se descubrieron muchos esqueletos casi completos. Los describió en 1922 y el género lo nombró Hartmann-Weinberg en 1930."],
+ None,T("Scutosaurus",2.5,3),["Wikipedia da una edad de 259 a 252 millones de años; la base de datos, 264 a 254. Se usa el de la base de datos.","En 2025 se propuso que un grupo de fósiles, antes incluido en Scutosaurus (llamado Proelginia), podría ser un género distinto."])
+
+add("mesosaurus","Mesosaurus",X,"Reptil marino primitivo",
+ [[0,"fosil","Esqueleto fósil de un mesosaurio sobre una losa."],[9,"interpretacion","Interpretación artística de Mesosaurus: cuerpo delgado, hocico largo y cola alta."],[1,"otra","Mesosaurus tenuidens en el Museo de Historia Natural de Núremberg."]],
+ "Un reptil acuático del Pérmico Inferior, de cuerpo delgado y hocico lleno de dientes finos. Sus fósiles aparecen a ambos lados del Atlántico y ayudaron a probar la deriva de los continentes.",
+ ["Es de los primeros reptiles adaptados al agua: tenía huesos densos y gruesos y patas con membranas.","Su fósil tipo se halló hacia 1830 en una choza griqua de Sudáfrica, donde se usaba de tapa de olla. Paul Gervais lo describió en 1865.","Los fósiles vienen del sur de África (Formación Whitehill, Namibia y Sudáfrica) y de Sudamérica (Formación Irati, Brasil).","Alfred Wegener usó el hecho de que se hubieran hallado en ambos lados del Atlántico como prueba de la deriva continental y de Pangea."],
+ ["Se cree que pasaba su vida cerca de las costas del mar interior Irati-Whitehill, quizá en lagunas costeras, y que comía presas pequeñas, sobre todo crustáceos."],
+ T("Mesosaurus (promedio de los ejemplares y los mayores)",0.7,2.5),["Wikipedia lo ubica hace unos 275 millones de años; la base de datos da 290 a 283. Se usa el de la base de datos.","El tamaño: la mayoría de los ejemplares miden unos 70 cm y los mayores se estiman en 1,5 a 2,5 m, pero son raros."])
+
+add("seymouria","Seymouria",X,"Anfibio con rasgos de reptil",
+ [[0,"fosil","Esqueleto fósil de Seymouria sobre una losa."],[10,"interpretacion","Interpretación artística de Seymouria."],[3,"otra","Seymouria en el Museo de Historia Natural de Osaka."]],
+ "Un animal del Pérmico Inferior con tantos rasgos de reptil que durante mucho tiempo se le tomó por uno. En realidad es un anfibio que pasaba por una fase de larva acuática.",
+ ["Sus primeros fósiles se hallaron cerca de la ciudad de Seymour (Texas), de donde sale el nombre. Ferdinand Broili lo describió formalmente en 1904.","Durante la primera mitad del siglo XX se le consideró uno de los reptiles más antiguos. Pero en los años 1950 se hallaron renacuajos fósiles de un pariente, Discosauriscus, y mostraron que tenían una fase acuática.","Tenía patas y espalda fuertes, pensadas para andar en tierra. Los mayores ejemplares eran pequeños, de unos 60 cm.","Hay dos especies principales: S. baylorensis (solo en Texas) y S. sanjuanensis, más abundante, con un bloque con seis esqueletos en Nuevo México y dos esqueletos juntos en Alemania."],
+ None,None,["La base de datos registra fósiles desde el Carbonífero Superior (315 millones de años); Wikipedia lo ubica en el Pérmico Inferior. Se ubicó en el Pérmico, que es lo típico.","Se discute si es un animal cercano a los reptiles o un tetrápodo más primitivo; en el segundo caso no ayuda a explicar el origen de los amniotas.","La base de datos cita «Watson 1917» como autor; aquí se usa Broili 1904, el de Wikipedia."],autor="Broili 1904")
+
+add("glossopteris","Glossopteris",X,"Planta: árbol con semillas (glosopterida)",
+ [[0,"fosil","Losa con hojas fósiles de Glossopteris."],[4,"otra","Hoja fósil de Glossopteris del Pérmico de la Antártida."]],
+ "Un árbol con semillas, de hojas en forma de lengua, que dominó los bosques pantanosos de Gondwana en el Pérmico. Sus fósiles ayudaron a demostrar que los continentes del sur estuvieron unidos.",
+ ["Su nombre viene del griego y significa «helecho con lengua». El nombre se refiere solo a las hojas, que tienen forma de lengua y nervios en red.","Eran árboles y arbustos con madera blanda, de hasta unos 30 m de alto y troncos de hasta 80 cm de diámetro.","Sus fósiles se hallaron en India, Sudamérica, Australia, África, Madagascar y la Antártida, que formaban Gondwana. Esto ayudó a reconocer que esos continentes estuvieron unidos.","Estos bosques desaparecieron en la extinción del final del Pérmico, hace unos 252 millones de años, causada por una subida brusca de temperatura por las erupciones de los Traps siberianos."],
+ None,None,["La base de datos registra el género desde el Carbonífero Superior hasta el Jurásico; Wikipedia no encuentra ejemplos seguros en el Triásico y lo ubica en el Pérmico. Se ubicó en el Pérmico.","Fuera de Gondwana hay hallazgos dudosos (Marruecos, Omán, Turquía, Nueva Guinea, Tailandia, Laos) que quizá sean de parientes de Glossopteris."])
+
+old=json.load(open('datos-fuente/mundo-seleccion.json',encoding='utf8'))
+ids={e['id'] for e in E}
+old=[x for x in old if x['id'] not in ids]
+json.dump(old+E,open('datos-fuente/mundo-seleccion.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=1)
+print(len(old+E))

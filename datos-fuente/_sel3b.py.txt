@@ -1,0 +1,106 @@
+exec(open('datos-fuente/_h3.py.txt',encoding='utf8').read())
+PER="Neógeno"
+def A(*a,**k): add(*a,periodo=PER,**k)
+
+A("kelenken","Kelenken","Ave del terror gigante",
+ [[0,"fosil","Cráneo fósil de Kelenken."],[12,"interpretacion","Interpretación artística de Kelenken."],[1,"otra","Esqueleto de un ave del terror en un museo (identidad por confirmar)."]],
+ "El ave del terror más grande que se conoce: tenía el cráneo más largo de todas las aves, de 71,6 cm, parecido al de un caballo.",
+ ["Su único ejemplar se halló en Comallo, en la Patagonia argentina, en rocas de hace unos 15 millones de años.","Lo halló el estudiante Guillermo Aguirre-Zabala y se nombró en 2007.","El nombre viene de un espíritu de la mitología tehuelche.","Medía unos 3 m de alto y pasaba de 100 kg.","Sus parientes vivos más cercanos son las seriemas."],
+ ["Se cree que era un depredador terrestre."],
+ None,["La identidad del esqueleto de «otra vista» está por confirmar."],rango=(15.5,13.8))
+
+A("argentavis","Argentavis","Ave voladora gigante",
+ [[1,"fosil","Esqueleto montado de Argentavis en un museo (identidad por confirmar)."],[5,"interpretacion","Interpretación artística: dibujo de Argentavis con las alas abiertas."],[0,"otra","Sala de museo con esqueletos de aves gigantes (identidad por confirmar)."]],
+ "Un ave parecida a un buitre gigante, de 5 a 6 m de envergadura. Es el ave voladora más pesada que se conoce, de hasta 70 kg.",
+ ["Sus fósiles se hallaron en Argentina, en rocas del Mioceno tardío de hace unos 8 a 5 millones de años.","Los primeros restos los halló en La Pampa una expedición del Museo de La Plata.","Kenneth Campbell y Eduardo Tonni la describieron en 1980.","Su nombre significa «ave de plata», por Argentina.","Solo se conoce una especie, A. magnificens."],
+ None,T("Argentavis",5,6),["La envergadura es una estimación; solo el Pelagornis sandersi se cree que tuvo alas más anchas."],rango=(8,5))
+
+A("livyatan","Livyatan","Cachalote gigante",
+ [[0,"fosil","Cráneo fósil de Livyatan melvillei en un museo."],[10,"interpretacion","Interpretación artística de Livyatan melvillei."],[7,"otra","Réplica del cráneo de Livyatan con sus dientes."]],
+ "Un cachalote depredador de 13 a 17 m. Tenía dientes de 36 cm, los mayores usados para morder de cualquier animal conocido, sin contar colmillos.",
+ ["Su fósil principal se halló en la Formación Pisco, en Perú, en rocas de hace 9 a 10 millones de años.","Se nombró en 2010: el nombre viene de «Leviatán» y de Herman Melville, el autor de Moby Dick.","Se han hallado dientes aislados en Chile, Argentina, Estados Unidos, Sudáfrica y Australia.","Tenía una gran cuenca en el cráneo, con el órgano de espermaceti.","Pudo competir con el megalodón por el alimento."],
+ ["Se cree que el órgano de espermaceti servía para ecolocalizar, comunicarse o embestir."],
+ T("Livyatan",13.5,17.5),["La longitud es una estimación a partir del cráneo."],rango=(23.04,3.6))
+
+A("chalicotherium","Chalicotherium","Perisodáctilo con garras",
+ [[0,"fosil","Mandíbula fósil de Chalicotherium con sus muelas."],[8,"interpretacion","Interpretación artística de un calicoterio."],[3,"otra","Garra fósil de un calicoterio."]],
+ "Un herbívoro raro, de brazos largos con garras y patas traseras más cortas, que caminaba apoyado en los nudillos.",
+ ["Sus fósiles se hallaron en Europa y Asia, en rocas del Mioceno, de hace entre 23 y 5 millones de años.","Johann Jakob Kaup lo nombró en 1833.","Cuvier tomó una garra de Eppelheim (Alemania) por un hueso del dedo de un pangolín gigante.","Usaba los brazos para acercar ramas a la boca y arrancar las hojas.","Sus huesos de la cadera tienen callosidades; sugieren que se sentaba sobre las ancas."],
+ None,None,["No se anotó una medida: no hay una cifra clara."],rango=(23.04,5.33))
+
+A("deinotherium","Deinotherium","Proboscídeo con colmillos hacia abajo",
+ [[2,"fosil","Esqueleto montado de Deinotherium en un museo."],[11,"interpretacion","Interpretación artística antigua (grabado) de Deinotherium."],[0,"otra","Mandíbula fósil de Deinotherium."]],
+ "Un pariente de los elefantes con dos colmillos que salían de la mandíbula inferior y se curvaban hacia atrás. Algunos pasaron de 4 m de alto.",
+ ["Sus fósiles se hallaron en África oriental y en Eurasia, desde Europa occidental hasta India.","Sus fósiles datan desde el Mioceno medio hasta hace casi un millón de años; los más recientes son de África.","Pudo pesar unas 12 toneladas.","No tenía colmillos en la mandíbula superior.","Se cree que se extinguió cuando los bosques fueron cediendo ante los pastizales."],
+ ["Se cree que comía hojas de árboles y arbustos."],
+ None,None,rango=(15.97,1))
+
+A("platybelodon","Platybelodon","Proboscídeo con mandíbula en pala",
+ [[4,"fosil","Esqueleto fósil de Platybelodon en un museo."],[8,"interpretacion","Interpretación artística de Platybelodon."],[3,"otra","Muela fósil de Platybelodon."]],
+ "Un pariente de los elefantes con una mandíbula inferior larga y plana, como una pala.",
+ ["Sus fósiles se hallaron en Asia y el Cáucaso, en rocas del Mioceno medio.","Los primeros restos se hallaron en 1927 en el norte del Cáucaso y Alexey Borissiak los describió en 1928.","Los colmillos inferiores eran anchos y planos, y los superiores largos y delgados.","El desgaste de los dientes sugiere que raspaba la corteza de los árboles y cortaba plantas.","Tenía una trompa bastante grande, y no solo un labio como se creyó."],
+ None,None,["No se anotó una medida: no hay una cifra clara."],rango=(15.97,11.63))
+
+A("stegotetrabelodon","Stegotetrabelodon","Elefántido primitivo",
+ [[3,"fosil","Mandíbula fósil de Stegotetrabelodon."],[6,"interpretacion","Interpretación artística de Stegotetrabelodon."],[0,"otra","Muelas fósiles de Stegotetrabelodon."]],
+ "El elefántido más antiguo y primitivo; conservaba largos colmillos inferiores, los más largos conocidos en un proboscídeo.",
+ ["Sus fósiles se hallaron en África, la península arábiga e Italia, en rocas del Mioceno tardío al Plioceno temprano.","S. emiratus (Emiratos Árabes) tiene de 8 a 6 millones de años; S. orbus (Kenia y Uganda), de 7,5 a unos 4,2.","S. syrticus se halló en Sahabi (Libia), de 6,8 a 5,3 millones de años.","Se cree que viene de un gonfoterio.","El nombre viene del griego: «techo», «cuatro», «flecha» y «diente»."],
+ None,None,["No se anotó una medida: la fuente da una estimación a partir de huesos, sin cifra clara en el resumen."],rango=(8,4.2))
+
+A("thylacosmilus","Thylacosmilus","Marsupial «dientes de sable»",
+ [[6,"fosil","Cráneo fósil de Thylacosmilus con sus colmillos."],[9,"interpretacion","Interpretación artística de Thylacosmilus."],[4,"otra","Otra vista de un cráneo de Thylacosmilus."]],
+ "Un depredador de Sudamérica con grandes colmillos, parecido a un «tigre dientes de sable», pero pariente de los marsupiales, no de los gatos.",
+ ["Sus fósiles se hallaron sobre todo en el norte de Argentina (Catamarca, Entre Ríos y La Pampa), en rocas del Mioceno tardío al Plioceno.","Es un esparasodonte, un grupo cercano a los marsupiales; se parece a otros dientes de sable por convergencia.","Se estimó que pesó de 41 a 150 kg.","Un estudio de 2005 halló que su mordida era débil, y que mataba de otra forma que los felinos.","Fue de los últimos esparasodontes; su extinción se atribuye a cambios del clima."],
+ None,None,["No se anotó una medida del largo."],rango=(8,2.58))
+
+A("josephoartigasia","Josephoartigasia","Roedor gigante",
+ [[0,"fosil","Cráneo fósil de Josephoartigasia monesi."],[1,"interpretacion","Interpretación artística de la cabeza de Josephoartigasia."]],
+ "El roedor más grande que se conoce: su cráneo mide 53 cm, como el de una vaca. Su pariente vivo más cercano es la pacarana.",
+ ["Sus fósiles se hallaron en Uruguay (Formación Raigón), en rocas del Plioceno temprano al Pleistoceno temprano.","Lleva el nombre del héroe nacional José Artigas.","Se estimó que pesó de 480 a 500 kg, con un cuerpo de unos 2,6 m.","Su mordida era comparable a la de grandes carnívoros.","La especie J. magna se describió en 1966 con una mandíbula, y J. monesi en 2008 con un cráneo casi completo."],
+ ["Se cree que usaba los dientes para romper nueces, cavar o defenderse."],
+ None,["La longitud del cuerpo de 2,63 m es probablemente una sobrestimación."],rango=(5.33,0.78))
+
+A("sivatherium","Sivatherium","Jiráfido gigante",
+ [[2,"fosil","Cráneo fósil de Sivatherium con sus cuernos."],[9,"interpretacion","Interpretación artística antigua (grabado) de Sivatherium."],[5,"otra","Cuerno fósil de Sivatherium."]],
+ "Un pariente de la jirafa, pero de cuerpo más robusto y parecido al okapi, con dos pares de cuernos.",
+ ["Sus fósiles se hallaron en África y Asia (India, Pakistán, Chad, Kenia, Sudáfrica y más), en rocas de hace unos 7 a 1 millones de años.","Tenía unos 2,2 m en la cruz y 3 m de altura total.","Pesó entre 400 y 500 kg según una estimación, y hasta cerca de 1.250 kg según otra más nueva.","Su nombre significa «bestia de Shiva».","Tenía hombros muy fuertes para sostener el cuello y el cráneo pesado."],
+ None,T("Sivatherium",2.2,3),["La longitud no se anotó; las medidas son la altura en la cruz y la total."],rango=(7,1))
+
+A("phorusrhacos","Phorusrhacos","Ave del terror",
+ [[2,"fosil","Cráneo fósil de Phorusrhacos."],[9,"interpretacion","Interpretación artística de Phorusrhacos."],[6,"otra","Otra vista de un cráneo fósil de Phorusrhacos."]],
+ "Un ave grande que no volaba, de 1,4 a 1,9 m de alto, con una cabeza enorme y un pico alto y en gancho.",
+ ["Sus fósiles se hallaron en el sur de Argentina, en la Formación Santa Cruz, en rocas del Mioceno temprano y medio (unos 18 a 13 millones de años).","El primer fósil, un trozo de mandíbula, lo halló Carlos Ameghino en 1887.","Su hermano Florentino lo describió como un perezoso gigante sin dientes, y en 1891 se reconoció que era un ave.","Pesaba unos 93 kg.","Era más ligera y corredora que Kelenken."],
+ ["Se cree que era un depredador terrestre."],
+ T("Phorusrhacos",1.4,1.9),["La medida es la altura."],rango=(18,13))
+
+A("pelagornis","Pelagornis","Ave marina de dientes falsos",
+ [[1,"fosil","Cráneo y mandíbula fósiles de un pelagornítido."],[13,"interpretacion","Interpretación artística de Pelagornis sandersi."],[3,"otra","Esqueleto montado de un ave de dientes falsos en un museo."]],
+ "Un ave marina enorme con «dientes» que en realidad eran salientes del pico. Una especie, P. sandersi, tuvo la mayor envergadura conocida en un ave.",
+ ["Sus fósiles se hallaron en América, Europa y otros lugares, en rocas del Oligoceno al Pleistoceno temprano.","La especie tipo, P. miocaenus, se describió con un húmero casi del tamaño de un brazo humano; se halló en Armagnac (Francia).","Se conocen cuatro especies descritas formalmente.","P. mauretanicus se nombró en 2008.","Se pensó pariente de los albatros y luego de los pelícanos."],
+ None,T("Pelagornis",6,7),["La envergadura de P. sandersi se estima en 6 a 7 m; no se sabe con precisión."],rango=(33.9,0.78))
+
+A("otodus","Otodus (megalodón)","Tiburón gigante",
+ [[5,"fosil","Mandíbula reconstruida de megalodón con dientes fósiles (identidad por confirmar)."],[11,"interpretacion","Interpretación artística: dibujo de Otodus megalodon."],[6,"otra","Dientes de megalodón en una réplica de mandíbula."]],
+ "El megalodón: un tiburón enorme y uno de los depredadores más poderosos que existieron. Su longitud exacta es incierta.",
+ ["Sus fósiles se hallaron en casi todos los océanos, en rocas de hace 23 a 3,6 millones de años.","Se estima un largo máximo de 14 a 24 m y un largo típico de unos 10,5 m.","Se conoce sobre todo por dientes y algunas vértebras.","Antes se creía pariente del gran tiburón blanco; hoy se coloca en la familia Otodontidae.","Se cree que comía ballenas, focas y tortugas."],
+ ["Su aspecto exacto es incierto por lo poco que se conserva."],
+ T("Otodus",10.5,24.3),["El rango va del largo típico (10,5 m) al máximo estimado (24,3 m)."],wiki="Otodus_megalodon",wt="Otodus megalodon",rango=(23.04,3.58))
+
+A("daeodon","Daeodon","Entelodóntido (cerdo infernal)",
+ [[0,"fosil","Cráneo fósil de Daeodon."],[12,"interpretacion","Interpretación artística de Daeodon."],[4,"otra","Esqueleto montado de Daeodon en un museo."]],
+ "Un mamífero grande parecido a un cerdo con la cabeza enorme, el último de los entelodóntidos conocidos.",
+ ["Sus fósiles se hallaron en Norteamérica (Estados Unidos), en rocas de hace unos 29 a 19 millones de años.","Edward Drinker Cope lo nombró en 1878 con un fósil muy fragmentario y lo tomó por un perisodáctilo.","Algunos autores lo consideran el mismo animal que Dinohyus.","Hay otro entelodóntido asiático, Paraentelodon, que pudo ser aún mayor, pero se conoce por restos incompletos.","Se discute su parentesco con los entelodóntidos anteriores."],
+ None,None,["No se anotó una medida: la fuente no da una cifra clara."],rango=(29,19))
+
+A("gomphotherium","Gomphotherium","Proboscídeo (gonfoterio)",
+ [[3,"fosil","Esqueleto montado de Gomphotherium en un museo."],[10,"interpretacion","Interpretación artística antigua: dibujo de la cabeza de un gonfoterio (Tetrabelodon)."],[0,"otra","Mandíbula fósil de Gomphotherium."]],
+ "Un pariente de los elefantes con cuatro colmillos rectos: dos arriba y dos abajo. Era del tamaño de un elefante asiático.",
+ ["Sus fósiles se hallaron en Eurasia, África y Norteamérica, en rocas del Neógeno.","Es el género más diverso de gonfoterios, con más de una docena de especies válidas.","G. productum medía 2,51 m de alto y pesaba 4,6 toneladas; G. steinheimense llegó a 3,17 m y 6,7 toneladas.","Tenía la mandíbula inferior alargada con colmillos.","Se piensa que es un antepasado de otros gonfoterios y, al final, de los elefantes actuales."],
+ None,T("Gomphotherium",2.5,3.2),["La medida es la altura en la cruz."],rango=(23.04,5.33))
+
+A("amphicyon","Amphicyon","Carnívoro «oso-perro»",
+ [[4,"fosil","Esqueleto fósil montado de Amphicyon."],[9,"interpretacion","Interpretación artística de Amphicyon."],[1,"otra","Cráneo fósil de Amphicyon."]],
+ "Un carnívoro grande que tenía rasgos de oso y de perro; por eso se llama «oso-perro».",
+ ["Sus fósiles se hallaron en Norteamérica, Eurasia y África, en rocas del Mioceno.","Édouard Lartet lo nombró en 1836 a partir de dos medias mandíbulas halladas en Sansan, Francia.","Es parte de la familia Amphicyonidae.","En el mismo yacimiento de Sansan Lartet halló también restos de «mastodontes», de deinoterios y de ciervos.","Los autores actuales usan el nombre para varias especies de tamaños distintos."],
+ None,None,["No se anotó una medida: el tamaño varía mucho entre especies."],rango=(23.04,5.33))
+guardar()

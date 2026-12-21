@@ -1,0 +1,81 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("pteranodon","Pteranodon","Pterosaurio sin dientes",
+ [[2,"fosil","Fósil de Pteranodon en una losa de roca."],[9,"interpretacion","Interpretación artística de Pteranodon."],[0,"otra","Esqueleto montado de Pteranodon colgado en un museo."]],
+ "Uno de los pterosaurios más grandes: P. longiceps pasaba de 6 m de envergadura. Es el pterosaurio con más fósiles: unos 1.200.",
+ ["Sus fósiles se hallaron en Kansas, Nebraska, Wyoming, Dakota del Sur y Alabama.","O. C. Marsh lo reconoció como género propio en 1876, por no tener dientes, algo único entre los pterosaurios de entonces.","Muchos ejemplares son cráneos casi completos y esqueletos articulados.","Era parte importante de la fauna del Mar Interior Occidental."],
+ None,T("Pteranodon",6,6.1,"m de envergadura"),["El rango de tamaño es la envergadura de P. longiceps."])
+
+add("quetzalcoatlus","Quetzalcoatlus","Pterosaurio azdárquido gigante",
+ [[3,"fosil","Esqueleto fósil montado de Quetzalcoatlus."],[11,"interpretacion","Interpretación artística de Quetzalcoatlus."],[2,"otra","Hueso fósil de Quetzalcoatlus en un museo."]],
+ "Candidato a mayor animal volador que se haya hallado, de Texas. Su nombre recuerda a la serpiente emplumada azteca.",
+ ["Douglas Lawson halló en 1971 los primeros restos, fragmentos de ala, en la Formación Javelina (Texas), y lo describió en 1975.","La especie lleva el nombre de Jack Northrop, diseñador de aviones sin cola.","En 2021 se asignó una segunda especie, Q. lawsoni, a restos hallados entre 1972 y 1974.","Sus fósiles son del Maastrichtiense, al final del Cretácico."],
+ None,None,["El tamaño es difícil de calcular porque los restos del ejemplar principal son fragmentarios."])
+
+add("hatzegopteryx","Hatzegopteryx","Pterosaurio azdárquido gigante",
+ [[6,"fosil","Vértebra fósil de Hatzegopteryx."],[12,"interpretacion","Interpretación artística de Hatzegopteryx en la isla de Hațeg."],[3,"otra","Hueso fósil de Hatzegopteryx."]],
+ "Un pterosaurio gigante de Rumania, de 10 a 12 m de envergadura, con cráneo ancho y cuello corto y muy musculoso.",
+ ["Eric Buffetaut, Dan Grigorescu y Zoltan Csiki lo describieron en 2002 con partes del cráneo y del húmero.","Los restos vienen de la Formación Densuș-Ciula, en Transilvania, del final del Maastrichtiense.","Se asignaron después otros restos, entre ellos una vértebra del cuello.","Su cuello medía unos 1,5 m, la mitad que el de otros azdárquidos de igual envergadura.","Sus huesos tenían un interior esponjoso en vez de ser huecos."],
+ None,T("Hatzegopteryx",10,12,"m de envergadura"),["Se conoce por pocos restos; la envergadura es un cálculo."])
+
+add("elasmosaurus","Elasmosaurus","Reptil marino (plesiosaurio)",
+ [[3,"fosil","Esqueleto fósil montado de Elasmosaurus."],[12,"interpretacion","Interpretación artística de Elasmosaurus."],[5,"otra","Lámina antigua con vértebras de Elasmosaurus."]],
+ "Un plesiosaurio de cuello larguísimo de 10,3 m. Su primer esqueleto se montó con el cráneo en la punta de la cola.",
+ ["El primer ejemplar se halló en 1867 cerca de Fort Wallace (Kansas) y Edward Drinker Cope lo nombró en 1868.","Cope puso el cráneo al final de la cola, un error del que se burló O. C. Marsh en su rivalidad.","Solo se conoce con seguridad un esqueleto incompleto.","Sus fósiles tienen entre 80,6 y 77 millones de años."],
+ None,T("Elasmosaurus",10.3,10.4),["La foto de fósil es un montaje; no se confirmó su procedencia exacta."])
+
+add("mosasaurus","Mosasaurus","Reptil marino (mosasaurio)",
+ [[3,"fosil","Esqueleto fósil montado de Mosasaurus."],[8,"interpretacion","Interpretación artística de Mosasaurus."],[6,"otra","Mandíbulas fósiles de Mosasaurus en un museo."]],
+ "El género que da nombre a los mosasaurios, lagartos marinos gigantes. Su nombre significa «lagarto del río Mosa».",
+ ["Sus primeros cráneos se hallaron en una cantera de Maastricht (Países Bajos) a fines del siglo XVIII; se tomaron por cocodrilos o ballenas.","Un cráneo de 1778 se apodó «el gran animal de Maastricht».","Georges Cuvier concluyó en 1808 que era un lagarto marino gigante, una idea que ayudó a aceptar la extinción.","William Conybeare le dio el nombre en 1822.","Sus fósiles tienen entre 82 y 66 millones de años."],
+ None,None,["La base de datos da un rango mayor (100,5 a 61,7 millones de años) por registros de otros géneros."])
+
+add("tylosaurus","Tylosaurus","Reptil marino (mosasaurio)",
+ [[0,"fosil","Esqueleto fósil montado de Tylosaurus."],[9,"interpretacion","Interpretación artística de Tylosaurus."],[7,"otra","Aleta fósil de Tylosaurus en una exposición."]],
+ "Un mosasaurio de hasta más de 13 m y casi 8,4 toneladas, depredador del Atlántico Norte. Su nombre significa «lagarto con bulto».",
+ ["Cope describió la primera especie en 1869 y Marsh creó el género Tylosaurus en 1872.","Hay al menos diez especies; la mayor es T. rex.","Sus fósiles tienen entre 92 y 66 millones de años, hallados sobre todo en torno al Atlántico Norte.","Peleaban entre ellos y comían peces, aves y otros reptiles marinos."],
+ None,T("Tylosaurus",13,13.1),None)
+
+add("archelon","Archelon","Tortuga marina gigante",
+ [[1,"fosil","Esqueleto fósil montado de Archelon."],[8,"interpretacion","Interpretación artística de Archelon."],[3,"otra","Cráneo fósil de Archelon."]],
+ "La mayor tortuga conocida: 4,6 m de largo y de 2,2 a 3,2 toneladas, con un caparazón de aspecto de cuero.",
+ ["George Reber Wieland la nombró en 1896 con un esqueleto de Dakota del Sur.","Solo se conoce de la Lutita Pierre y de una especie, A. ischyros.","Su caparazón era de aspecto de cuero y no una concha dura como en la mayoría de tortugas marinas.","No es antepasada directa de las tortugas marinas actuales: su familia es otro linaje."],
+ None,T("Archelon",4.6,4.7),None)
+
+add("deinosuchus","Deinosuchus","Cocodrilo gigante",
+ [[2,"fosil","Esqueleto fósil montado de Deinosuchus."],[10,"interpretacion","Interpretación artística de Deinosuchus."],[3,"otra","Cráneo fósil de Deinosuchus."]],
+ "Un cocodriliano gigante de más de 9 m. Su nombre significa «cocodrilo terrible».",
+ ["Sus fósiles tienen entre 82 y 73 millones de años.","Los primeros restos se hallaron en Carolina del Norte en la década de 1850 y se describieron en 1909.","Su cráneo era proporcionalmente más largo que el de los cocodrilos actuales.","Tenía dientes grandes y robustos para triturar, y la espalda cubierta de placas óseas."],
+ None,T("Deinosuchus",9,9.5),["Se conoce de forma incompleta; la reconstrucción antigua del cráneo era inexacta."])
+
+add("parapuzosia","Parapuzosia","Amonite gigante",
+ [[3,"fosil","Concha fósil de Parapuzosia."],[0,"otra","Concha fósil de Parapuzosia en un museo."]],
+ "Un amonite muy grande, de 60 cm o más; la mayor especie llegó a unos 2 m. Se halló en África, Europa y Norteamérica.",
+ ["Es de las edades Cenomaniense a Campaniense.","Su concha era algo involuta, con lados planos o algo redondeados.","En las vueltas internas se ven costillas primarias y secundarias.","Su nombre significa «parecido a Puzosia», otro amonite menor."],
+ None,T("Parapuzosia",0.6,2),["Hay solo dos imágenes libres y ninguna interpretación artística.","La información de Wikipedia es muy breve."])
+
+add("baculites","Baculites","Amonite recto",
+ [[1,"fosil","Fósil de Baculites en una losa de roca."],[2,"otra","Línea de sutura de Baculites en un fósil."],[5,"otra","Fósil de Baculites."]],
+ "Un amonite de concha casi recta, de entre 7 cm y 2 m. Sirve para fechar rocas del Cretácico tardío.",
+ ["Lamarck lo nombró en 1799.","Se halló en todo el mundo durante casi todo el Cretácico tardío.","Sobrevivió poco tiempo a la extinción de hace 66 millones de años.","La concha de los jóvenes empezaba enrollada y la de los adultos era casi recta."],
+ None,T("Baculites",0.07,2),["Solo hay fotos de fósil; no hay interpretación artística libre."])
+
+add("belemnitella","Belemnitella","Cefalópodo (belemnite)",
+ [[1,"fosil","Rostros fósiles de Belemnitella."],[4,"otra","Rostros fósiles de belemnites en una vitrina."],[7,"otra","Rostro de belemnite cortado."]],
+ "Un animal parecido a un calamar, con una concha interna. De él solo suele fosilizar el rostro, una pieza alargada.",
+ ["Es de Europa y Norteamérica, del Cretácico tardío.","Se halló un belemnoide en Alemania con diez tentáculos conservados como películas de carbono.","El rostro tiene una ranura por abajo y una cresta por arriba.","Muestra anillos de crecimiento, como los de un árbol, al cortarlo."],
+ None,None,["Solo hay fotos de fósil; no hay interpretación artística libre."])
+
+add("hippurites","Hippurites","Bivalvo rudista",
+ [[1,"fosil","Fósiles de Hippurites cortados."],[3,"otra","Fósil de Hippurites en forma de cono."],[4,"otra","Fósil de Hippurites con su etiqueta."]],
+ "Un molusco bivalvo de concha en forma de cuerno o cono, que formó arrecifes en los mares del Cretácico tardío.",
+ ["Se halló en África, Asia, Europa, América del Norte y América del Sur.","Pertenece a los rudistas, bivalvos extintos.","Hay varias especies, como H. cornucopiae y H. cornuvaccinum.","Es del Cretácico tardío."],
+ None,None,["La información de Wikipedia es muy breve.","Solo hay fotos de fósil; no hay interpretación artística libre."])
+
+add("uintacrinus","Uintacrinus","Crinoideo sin tallo",
+ [[0,"fosil","Fósiles de Uintacrinus en una losa de caliza."],[2,"otra","Grupo de fósiles de Uintacrinus."],[7,"otra","Fósil de Uintacrinus con sus brazos."]],
+ "Un crinoideo («lirio de mar») sin tallo, que probablemente flotaba sobre el fondo marino. Tenía diez brazos largos.",
+ ["Sus fósiles vienen del Cretácico de Kansas, en el Mar Interior Occidental.","Era un animal colonial que capturaba presas con sus brazos.","Su nombre significa «crinoideo de los montes Uinta».","Era inusual entre los crinoideos por no tener tallo."],
+ None,None,["La información de Wikipedia es muy breve.","Solo hay fotos de fósil; no hay interpretación artística libre."])
+
+guardar()

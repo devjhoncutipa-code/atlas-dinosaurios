@@ -1,0 +1,264 @@
+{
+ "walliserops": {
+  "pbdb": 358912,
+  "autor": "Morzadec 2001",
+  "desde": 410.62,
+  "hasta": 387.95,
+  "rango": "Emsian → Eifelian",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "MA",
+   "DZ"
+  ]
+ },
+ "pteraspis": {
+  "pbdb": 34199,
+  "autor": "(Kner 1847)",
+  "desde": 419.62,
+  "hasta": 387.95,
+  "rango": "Lochkovian → Eifelian",
+  "rank": 5,
+  "ocurrencias": 21,
+  "paises": [
+   "GB",
+   "UA",
+   "DE",
+   "BR"
+  ]
+ },
+ "bothriolepis": {
+  "pbdb": 176322,
+  "autor": "Eichwald 1840",
+  "desde": 410.62,
+  "hasta": 358.86,
+  "rango": "Emsian → Famennian",
+  "rank": 5,
+  "ocurrencias": 138,
+  "paises": [
+   "LV",
+   "RU",
+   "AU",
+   "GB",
+   "AQ",
+   "US",
+   "CN",
+   "KZ",
+   "GL",
+   "CA",
+   "LT",
+   "CO",
+   "BY",
+   "ZA",
+   "IE",
+   "PL",
+   "VE",
+   "BE",
+   "HK"
+  ]
+ },
+ "dunkleosteus": {
+  "pbdb": 34328,
+  "autor": "Newberry 1874",
+  "desde": 387.95,
+  "hasta": 358.86,
+  "rango": "Givetian → Famennian",
+  "rank": 5,
+  "ocurrencias": 7,
+  "paises": [
+   "US",
+   "LV",
+   "CA"
+  ]
+ },
+ "cladoselache": {
+  "pbdb": 34428,
+  "autor": "Dean 1894",
+  "desde": 372.15,
+  "hasta": 358.86,
+  "rango": "Famennian → undefined",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "US"
+  ]
+ },
+ "stethacanthus": {
+  "pbdb": 34442,
+  "autor": "Newberry 1889",
+  "desde": 382.31,
+  "hasta": 259.857,
+  "rango": "Frasnian → Capitanian",
+  "rank": 5,
+  "ocurrencias": 37,
+  "paises": [
+   "US",
+   "RU",
+   "CN",
+   "KZ"
+  ]
+ },
+ "eusthenopteron": {
+  "pbdb": 34918,
+  "autor": "Whiteaves 1881",
+  "desde": 393.47,
+  "hasta": 358.86,
+  "rango": "Eifelian → Famennian",
+  "rank": 5,
+  "ocurrencias": 11,
+  "paises": [
+   "RU",
+   "LV",
+   "CA",
+   "PL",
+   "GB"
+  ]
+ },
+ "tiktaalik": {
+  "pbdb": 77132,
+  "autor": "Daeschler et al. 2006",
+  "desde": 382.31,
+  "hasta": 372.15,
+  "rango": "Frasnian → undefined",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CA"
+  ]
+ },
+ "acanthostega": {
+  "pbdb": 36963,
+  "autor": "Jarvik 1952",
+  "desde": 372.15,
+  "hasta": 358.86,
+  "rango": "Famennian → undefined",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "GL"
+  ]
+ },
+ "ichthyostega": {
+  "pbdb": 36965,
+  "autor": "Säve-Söderbergh 1932",
+  "desde": 372.15,
+  "hasta": 358.86,
+  "rango": "Famennian → undefined",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "GL",
+   "BE"
+  ]
+ },
+ "rhynia": {
+  "pbdb": 414039,
+  "autor": "Kidston and Lang 1917",
+  "desde": 413.02,
+  "hasta": 410.62,
+  "rango": "Pragian → undefined",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "GB"
+  ]
+ },
+ "archaeopteris": {
+  "pbdb": 249678,
+  "autor": "Dawson 1871",
+  "desde": 387.95,
+  "hasta": 358.86,
+  "rango": "Givetian → Famennian",
+  "rank": 5,
+  "ocurrencias": 130,
+  "paises": [
+   "US",
+   "CA",
+   "BE",
+   "MA",
+   "RU",
+   "IE",
+   "DE"
+  ]
+ },
+ "wattieza": {
+  "pbdb": 249923,
+  "autor": "Stockmans 1968",
+  "desde": 393.47,
+  "hasta": 379,
+  "rango": "Eifelian → Frasnian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "VE",
+   "BE"
+  ]
+ },
+ "lepidodendron": {
+  "pbdb": 125629,
+  "autor": "Sternberg 1820",
+  "desde": 387.95,
+  "hasta": 205.7,
+  "rango": "Givetian → Norian",
+  "rank": 5,
+  "ocurrencias": 314,
+  "paises": [
+   "US",
+   "CN",
+   "CA",
+   "GB",
+   "FR",
+   "DE",
+   "KP",
+   "KR",
+   "NL",
+   "AU",
+   "ID",
+   "TR",
+   "AR",
+   "IN",
+   "ES",
+   "ZA",
+   "IT",
+   "OM",
+   "UA"
+  ]
+ },
+ "sigillaria": {
+  "pbdb": 157272,
+  "autor": "Brongniart 1822",
+  "desde": 387.95,
+  "hasta": 251.902,
+  "rango": "Givetian → Changhsingian",
+  "rank": 5,
+  "ocurrencias": 132,
+  "paises": [
+   "US",
+   "CA",
+   "GB",
+   "ES",
+   "KP",
+   "UA",
+   "DE",
+   "CN",
+   "IQ",
+   "KR",
+   "TZ",
+   "ZW",
+   "OM"
+  ]
+ },
+ "jaekelopterus": {
+  "pbdb": 18976,
+  "desde": 432.9,
+  "hasta": 387.95,
+  "rango": "Sheinwoodian → Eifelian",
+  "rank": 5,
+  "ocurrencias": 7,
+  "paises": [
+   "US",
+   "DE",
+   "AU"
+  ]
+ }
+}

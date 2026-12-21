@@ -1,0 +1,75 @@
+{
+ "nombre": "Yi",
+ "paginas": [
+  "es:Yi (desambiguación)",
+  "de:Yi",
+  "ru:Yi",
+  "zh:奇翼龍屬",
+  "pl:Yi"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Yi qi fossil.jpg",
+   "tipo": "fosil",
+   "ancho": 3904,
+   "alto": 2860,
+   "licencia": "CC BY-SA 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Yi_qi_fossil.jpg/330px-Yi_qi_fossil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yi TD.png",
+   "tipo": "interpretacion",
+   "ancho": 2800,
+   "alto": 1400,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Yi_TD.png/330px-Yi_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Speculative mating display of Yi qi.png",
+   "tipo": "interpretacion",
+   "ancho": 2159,
+   "alto": 2036,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Speculative_mating_display_of_Yi_qi.png/330px-Speculative_mating_display_of_Yi_qi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yi qi Headden.png",
+   "tipo": "otra",
+   "ancho": 1834,
+   "alto": 1330,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Yi_qi_Headden.png/330px-Yi_qi_Headden.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yi qi jigzosaure.png",
+   "tipo": "interpretacion",
+   "ancho": 1000,
+   "alto": 1000,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Yi_qi_jigzosaure.png/330px-Yi_qi_jigzosaure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yi qi restoration.jpg",
+   "tipo": "interpretacion",
+   "ancho": 831,
+   "alto": 1395,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Yi_qi_restoration.jpg/330px-Yi_qi_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yiqi NT.jpg",
+   "tipo": "interpretacion",
+   "ancho": 530,
+   "alto": 435,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yiqi_NT.jpg/330px-Yiqi_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

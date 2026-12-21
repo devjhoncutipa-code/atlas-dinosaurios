@@ -1,0 +1,274 @@
+{
+ "diplocaulus": {
+  "pbdb": 37264,
+  "autor": "Cope 1877",
+  "desde": 307.4,
+  "hasta": 254.14,
+  "rango": "Moscovian → Wuchiapingian",
+  "rank": 5,
+  "ocurrencias": 74,
+  "paises": [
+   "US",
+   "MA"
+  ]
+ },
+ "eryops": {
+  "pbdb": 37011,
+  "autor": "Cope 1877",
+  "desde": 323.4,
+  "hasta": 266.9,
+  "rango": "Bashkirian → Roadian",
+  "rank": 5,
+  "ocurrencias": 88,
+  "paises": [
+   "US",
+   "DE"
+  ]
+ },
+ "arthropleura": {
+  "pbdb": 238291,
+  "autor": "(Jordan 1854)",
+  "desde": 346.7,
+  "hasta": 290.1,
+  "rango": "Visean → Sakmarian",
+  "rank": 5,
+  "ocurrencias": 61,
+  "paises": [
+   "DE",
+   "FR",
+   "BE",
+   "GB",
+   "ES",
+   "US",
+   "IT",
+   "UA"
+  ]
+ },
+ "meganeura": {
+  "pbdb": 175803,
+  "autor": "Brongniart 1885",
+  "desde": 303.7,
+  "hasta": 298.9,
+  "rango": "Gzhelian → undefined",
+  "rank": 5,
+  "ocurrencias": 7,
+  "paises": [
+   "FR"
+  ]
+ },
+ "hylonomus": {
+  "pbdb": 37492,
+  "autor": "Dawson 1860",
+  "desde": 318.7,
+  "hasta": 307.4,
+  "rango": "Bashkirian → Moscovian",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "CA",
+   "CZ"
+  ]
+ },
+ "edaphosaurus": {
+  "pbdb": 38911,
+  "autor": "Cope 1882",
+  "desde": 303.7,
+  "hasta": 274.4,
+  "rango": "Gzhelian → Kungurian",
+  "rank": 5,
+  "ocurrencias": 39,
+  "paises": [
+   "US",
+   "DE"
+  ]
+ },
+ "calamites": {
+  "pbdb": 125728,
+  "autor": "Suckow 1784",
+  "desde": 330.3,
+  "hasta": 170.9,
+  "rango": "Serpukhovian → Aalenian",
+  "rank": 5,
+  "ocurrencias": 359,
+  "paises": [
+   "US",
+   "CN",
+   "CA",
+   "KR",
+   "ZA",
+   "DE",
+   "GB",
+   "ES",
+   "RU",
+   "UA",
+   "FR",
+   "CZ",
+   "KP",
+   "MY",
+   "PT",
+   "ID",
+   "MA",
+   "BZ",
+   "EG",
+   "MX",
+   "IT",
+   "TR",
+   "SA",
+   "ZW",
+   "OM",
+   "AQ"
+  ]
+ },
+ "helicoprion": {
+  "pbdb": 34459,
+  "autor": "Karpinsky 1899",
+  "desde": 298.9,
+  "hasta": 254.14,
+  "rango": "Asselian → Wuchiapingian",
+  "rank": 5,
+  "ocurrencias": 35,
+  "paises": [
+   "US",
+   "CA",
+   "JP",
+   "MX",
+   "AU",
+   "KZ",
+   "CN",
+   "RU"
+  ]
+ },
+ "dimetrodon": {
+  "pbdb": 38904,
+  "autor": "Cope 1878",
+  "desde": 298.9,
+  "hasta": 266.9,
+  "rango": "Asselian → Roadian",
+  "rank": 5,
+  "ocurrencias": 94,
+  "paises": [
+   "US",
+   "CA",
+   "DE"
+  ]
+ },
+ "cotylorhynchus": {
+  "pbdb": 38917,
+  "autor": "Stovall 1937",
+  "desde": 283.3,
+  "hasta": 264.28,
+  "rango": "Kungurian → Wordian",
+  "rank": 5,
+  "ocurrencias": 16,
+  "paises": [
+   "US"
+  ]
+ },
+ "moschops": {
+  "pbdb": 38979,
+  "autor": "Broom 1911",
+  "desde": 264.28,
+  "hasta": 254.14,
+  "rango": "Capitanian → Wuchiapingian",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "ZA"
+  ]
+ },
+ "inostrancevia": {
+  "pbdb": 39127,
+  "autor": "Amalitski 1922",
+  "desde": 264.28,
+  "hasta": 254.14,
+  "rango": "Capitanian → Wuchiapingian",
+  "rank": 5,
+  "ocurrencias": 12,
+  "paises": [
+   "RU",
+   "TZ"
+  ]
+ },
+ "scutosaurus": {
+  "pbdb": 37565,
+  "autor": "Hartmann-Weinberg 1930",
+  "desde": 264.28,
+  "hasta": 254.14,
+  "rango": "Capitanian → Wuchiapingian",
+  "rank": 5,
+  "ocurrencias": 15,
+  "paises": [
+   "RU"
+  ]
+ },
+ "mesosaurus": {
+  "pbdb": 36324,
+  "autor": "Gervais 1865",
+  "desde": 290.1,
+  "hasta": 283.3,
+  "rango": "Artinskian → undefined",
+  "rank": 5,
+  "ocurrencias": 30,
+  "paises": [
+   "BR",
+   "NA",
+   "ZA",
+   "UY"
+  ]
+ },
+ "seymouria": {
+  "pbdb": 37206,
+  "autor": "(Watson 1917)",
+  "desde": 315.2,
+  "hasta": 251.902,
+  "rango": "Moscovian → Changhsingian",
+  "rank": 13,
+  "ocurrencias": 104,
+  "paises": [
+   "RU",
+   "US",
+   "CZ",
+   "TJ",
+   "DE",
+   "CN",
+   "FR",
+   "KZ",
+   "CA"
+  ]
+ },
+ "glossopteris": {
+  "pbdb": 157151,
+  "autor": "Brongniart 1828",
+  "desde": 315.2,
+  "hasta": 143.1,
+  "rango": "Moscovian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 1329,
+  "paises": [
+   "IN",
+   "AU",
+   "BR",
+   "AQ",
+   "ZA",
+   "AR",
+   "ZW",
+   "TZ",
+   "MG",
+   "MZ",
+   "CN",
+   "OM",
+   "RU",
+   "ZM",
+   "FK",
+   "BW",
+   "CD",
+   "PG",
+   "TR",
+   "UG",
+   "UY",
+   "MX",
+   "BO",
+   "PK"
+  ]
+ }
+}

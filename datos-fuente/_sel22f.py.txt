@@ -1,0 +1,49 @@
+exec(open('datos-fuente/_h22.py.txt',encoding='utf8').read())
+
+add("juramaia","Juramaia","Mamífero primitivo",
+ [[0,"fosil","Fósil de Juramaia sinensis en una losa de roca."],[1,"interpretacion","Interpretación artística de Juramaia, parecido a una musaraña."]],
+ "Un mamífero diminuto, parecido a una musaraña, de China, de 15 a 17 gramos. Su hallazgo hizo retroceder el origen de los mamíferos placentarios.",
+ ["Se conoce por un esqueleto articulado casi completo, con cráneo incompleto y dentadura completa, recogido en 2009 en el sitio Daxigou (Jianchang, Liaoning).","Los fósiles vienen de la Formación Tiaojishan, de hace unos 160 millones de años. Zhe-Xi Luo y sus colegas lo describieron en 2011.","Su hallazgo mostró que el linaje de los placentarios se separó del de los marsupiales 35 millones de años antes de lo que se pensaba.","Pesaba unos 15 a 17 gramos."],
+ ["Por los huesos de los brazos, adaptados para trepar, se ha propuesto que los primeros euterios eran arborícolas, como las ratas actuales."],
+ None,["En 2017 se lo consideró un terio basal y no un euterio; y en 2020 se propuso que podría ser del Cretácico Inferior y no del Jurásico. Su edad y su clasificación no son seguras.","La base de datos lo ubica de 168 a 152 millones de años.","Solo hay dos imágenes libres."])
+
+add("leedsichthys","Leedsichthys","Pez gigante (paquicórmido)",
+ [[5,"fosil","Restos fósiles de una aleta de Leedsichthys, en una exposición."],[0,"interpretacion","Interpretación artística de Leedsichthys nadando."],[6,"otra","Restos fósiles de Leedsichthys en una caja de museo, con una escala."]],
+ "El pez con aletas radiadas más grande que se conoce, del Jurásico Medio y Superior. Comía plancton y se le calculan hasta unos 16 m.",
+ ["El coleccionista británico Alfred Nicholson Leeds halló fósiles en los años 1880 cerca de Peterborough (Inglaterra). El género se nombró en su honor en 1889.","Se han hallado fósiles en Inglaterra, Francia, Alemania, Argentina y Chile.","Su esqueleto era casi todo de cartílago, que casi no se fosiliza. Por eso restos grandes se tomaron al principio por huesos de dinosaurios estegosaurios.","Las estimaciones de tamaño varían mucho: 9 m a comienzos del siglo XX, más de 30 m en cálculos posteriores y unos 16,5 m en estudios recientes.","Los arcos de las branquias tenían filtros con delicadas placas de hueso, que colaban el plancton del agua."],
+ None,None,["No hay vértebras conservadas, así que el largo se estima.","Las fotos de fósil son restos parciales, no un esqueleto.","Wikipedia lo ubica en el Jurásico Medio y Superior; la base de datos, de 168 a 158 millones de años."])
+
+add("dactylioceras","Dactylioceras","Amonite",
+ [[2,"fosil","Concha de Dactylioceras con sus costillas marcadas."],[6,"otra","Grupo de amonites Dactylioceras en una losa de museo."],[8,"otra","Losa de pizarra con amonites Dactylioceras."]],
+ "Un amonite del Jurásico Inferior, de unos 65 mm, de costillas marcadas. Se halló en casi todos los continentes y sirve para fechar rocas.",
+ ["Es un fósil guía: sirve para identificar y fechar capas del Jurásico Inferior de hace unos 180 millones de años.","Su nombre viene del griego: «dedo» y «cuerno», por las costillas de la concha.","Medía en promedio 65 mm de diámetro, con costillas inclinadas hacia adelante que cruzan el borde exterior.","Es abundante en Europa; los mejores ejemplares vienen de Inglaterra y Alemania.","Hay entre tres y cuatro subgéneros, según el autor."],
+ ["Se supone que comía lo que hallaba en el fondo marino. Pruebas en un canal de agua sugieren que nadaba despacio. Los grupos de conchas indican que quizá murió poco después de desovar."],
+ None,["Wikipedia dice que servía de presa para animales mayores, como las belemnitas.","La base de datos lo registra de 201 a 168 millones de años, con 24 países.","No hay interpretación artística libre."])
+
+add("plesiosaurus","Plesiosaurus","Reptil marino (plesiosaurio)",
+ [[4,"fosil","Fósil de Plesiosaurus en una vitrina de museo."],[11,"interpretacion","Interpretación artística de Plesiosaurus."],[3,"otra","Lámina antigua con el esqueleto de Plesiosaurus dolichodeirus."]],
+ "El reptil marino que dio nombre a los plesiosaurios, del Jurásico Inferior de Inglaterra, de unos 3,5 m. Tenía cuello largo, cabeza pequeña y cuatro grandes aletas.",
+ ["Conybeare y De la Beche lo nombraron en 1821 con restos de la región de Bristol, Dorset y Lyme Regis. «Plesiosaurus» significa «cerca del lagarto».","Mary Anning halló el primer esqueleto completo en diciembre de 1823 cerca de Lyme Regis (Dorset), en rocas del Lias. Conybeare describió la especie tipo, P. dolichodeirus, en 1824 con esos hallazgos.","Medía unos 3,5 m, con cabeza pequeña, cuello largo y delgado, cuerpo ancho como el de una tortuga, cola corta y dos pares de grandes aletas.","Fue uno de los primeros «reptiles antediluvianos» descubiertos y despertó gran interés en la Inglaterra del siglo XIX.","Solo una especie, P. dolichodeirus, queda en el género; las otras pasaron a géneros como Hydrorion, Seeleyosaurus y Microcleidus."],
+ None,None,["Wikipedia lo ubica en el Jurásico Inferior; la base de datos le da un rango de 206 a 66 millones de años, con 11 países, porque incluye especies que hoy son de otros géneros.","La imagen «otra vista» es una lámina antigua."])
+
+add("ichthyosaurus","Ichthyosaurus","Reptil marino (ictiosaurio)",
+ [[1,"fosil","Esqueleto fósil de Ichthyosaurus en una losa, en un museo."],[10,"interpretacion","Interpretación artística de Ichthyosaurus."],[3,"otra","Cráneo fósil de Ichthyosaurus."]],
+ "El primer ictiosaurio completo que se halló, del Jurásico Inferior de Europa. Es el género que da nombre al grupo de los ictiosaurios.",
+ ["Mary y Joseph Anning hallaron hacia 1814 en Lyme Regis el primer ejemplar bastante completo, hoy dado por perdido.","El nombre Ichthyosaurus lo usó por primera vez Charles König en 1818; Henry De la Beche y William Conybeare nombraron la especie I. communis en 1821.","Durante el siglo XIX casi todos los ictiosaurios se asignaban a este género, que tenía más de 50 especies hacia 1900; luego se movieron o se unieron.","Se halló en Bélgica, Inglaterra, Alemania, Portugal y España, de rocas del Jurásico Inferior (Hettangiense a Pliensbachiense).","I. anningae, descrita en 2015, honra a Mary Anning: un fósil hallado en Dorset se tomó por una réplica de yeso hasta que Dean Lomax lo reconoció en 2008."],
+ None,None,["Un esqueleto completo hallado antes fue destruido en la Segunda Guerra Mundial; dos réplicas se hallaron de nuevo en 2022.","Wikipedia lo limita al Jurásico Inferior; la base de datos lo registra de 227 a 100 millones de años, con 12 países, por asignaciones antiguas.","No encontré un rango de tamaño con fuente en el texto consultado."])
+
+add("gryphaea","Gryphaea","Ostra fósil (bivalvo)",
+ [[2,"fosil","Concha de Gryphaea, la «uña del diablo»."],[0,"otra","Conchas de Gryphaea vistas por varios lados."],[9,"otra","Valvas de Gryphaea, una grande y una pequeña, con una regla."]],
+ "Una ostra fósil muy común en rocas del Jurásico, de concha curvada. Se le llama «uña del diablo».",
+ ["Apareció a fines del Triásico, floreció en el Jurásico Inferior y se extinguió hacia el Jurásico Superior.","La concha tenía dos valvas: una grande, curva y rugosa, y una pequeña y plana. La valva grande reposaba sobre el fondo blando del mar.","Se ha hallado casi en todo el mundo, sobre todo en rocas del Jurásico de Europa, Norteamérica y Sudamérica. Es un fósil guía en las cuencas andinas de Argentina y Chile.","Se llama «uña del diablo» (devil's toenail) por la forma de la concha. Una vieja creencia decía que llevar una evitaba el reumatismo.","Sus conchas servían de superficie estable para otros animales del fondo."],
+ ["Se cree que estaba sobre el fondo del mar en aguas someras, quizá en grandes colonias. Se ha propuesto que se extinguieron por la evolución de depredadores que rompen conchas."],
+ None,["La base de datos registra el género hasta el Eoceno (34 millones de años) y en casi 50 países; el material del Cretácico se separó en otros géneros (Pycnodonte, Texigryphaea), así que ese rango es poco fiable.","No hay interpretación artística libre."])
+
+add("williamsonia","Williamsonia","Planta fósil con semillas (bennettital)",
+ [[0,"fosil","Fósil de Williamsonia en el Museo Nacional de Historia Natural (Washington)."],[1,"interpretacion","Interpretación: reconstrucción de tamaño real de una Williamsonia en un museo."],[2,"otra","Fósil de Williamsonia gigas de Yorkshire (Inglaterra)."]],
+ "Un nombre para los «conos» femeninos de plantas del grupo de las bennettitales, que fueron comunes en el Jurásico. Parecían palmeras o cicadas.",
+ ["Es un género de forma: se usa para los conos con semillas, que se asocian con plantas que tenían también la estructura masculina con aspecto de flor, Weltrichia.","El cono tenía un receptáculo cubierto de brácteas, con muchos óvulos (de 25 a 50). Podía medir hasta 15 cm de diámetro.","Se piensa que se polinizaban por el viento.","Cada rama activa llevaba un solo cono por temporada.","Los conos de Williamsonia gigas, del Jurásico Medio de Inglaterra, se asocian con hojas del género Zamites."],
+ ["Se ha sugerido que la cubierta del cono se volvía carnosa al madurar y atraía animales que dispersaban las semillas."],
+ None,["No se sabe si las plantas tenían los dos tipos de órganos en una sola planta o en plantas separadas.","La base de datos lo registra de 247 a 100 millones de años, en 23 países.","No encontré un rango de tamaño con fuente, salvo los 15 cm de los conos."],wiki="Williamsonia_(plant)",wt="Williamsonia (planta)")
+
+guardar()

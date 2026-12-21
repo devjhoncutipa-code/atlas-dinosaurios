@@ -1,0 +1,1022 @@
+{
+ "titanoboa": {
+  "pbdb": 179038,
+  "autor": "Head et al. 2009",
+  "desde": 61.66,
+  "hasta": 56,
+  "rango": "Selandian → Thanetian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CO"
+  ]
+ },
+ "gastornis": {
+  "pbdb": 39557,
+  "autor": "Hébert 1855",
+  "desde": 61.66,
+  "hasta": 48.07,
+  "rango": "Selandian → Ypresian",
+  "rank": 5,
+  "ocurrencias": 13,
+  "paises": [
+   "DE",
+   "FR",
+   "CA",
+   "BE",
+   "UK"
+  ]
+ },
+ "icaronycteris": {
+  "pbdb": 40632,
+  "autor": "Jepsen 1966",
+  "desde": 56,
+  "hasta": 37.71,
+  "rango": "Ypresian → Bartonian",
+  "rank": 5,
+  "ocurrencias": 9,
+  "paises": [
+   "US",
+   "IN",
+   "FR",
+   "CN"
+  ]
+ },
+ "darwinius": {
+  "pbdb": 147599,
+  "autor": "Franzen et al. 2009",
+  "desde": 48.07,
+  "hasta": 41.03,
+  "rango": "Lutetian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "DE"
+  ]
+ },
+ "pakicetus": {
+  "pbdb": 42935,
+  "autor": "Gingerich and Russell 1981",
+  "desde": 56,
+  "hasta": 41.03,
+  "rango": "Ypresian → Lutetian",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "PK",
+   "IN"
+  ]
+ },
+ "ambulocetus": {
+  "pbdb": 36660,
+  "autor": "Thewissen et al. 1994",
+  "desde": 48.07,
+  "hasta": 41.03,
+  "rango": "Lutetian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "PK"
+  ]
+ },
+ "basilosaurus": {
+  "pbdb": 36681,
+  "autor": "Harlan 1834",
+  "desde": 56,
+  "hasta": 33.9,
+  "rango": "Ypresian → Priabonian",
+  "rank": 5,
+  "ocurrencias": 89,
+  "paises": [
+   "EG",
+   "US",
+   "JO",
+   "PL",
+   "EH",
+   "UA"
+  ]
+ },
+ "uintatherium": {
+  "pbdb": 40606,
+  "autor": "Leidy 1872",
+  "desde": 56,
+  "hasta": 37.71,
+  "rango": "Ypresian → Bartonian",
+  "rank": 5,
+  "ocurrencias": 35,
+  "paises": [
+   "US",
+   "CN"
+  ]
+ },
+ "arsinoitherium": {
+  "pbdb": 86175,
+  "autor": "Beadnell 1902",
+  "desde": 41.03,
+  "hasta": 23.04,
+  "rango": "Bartonian → Chattian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "LY",
+   "EG",
+   "ET",
+   "OM",
+   "SA",
+   "KE",
+   "AO",
+   "TN"
+  ]
+ },
+ "andrewsarchus": {
+  "pbdb": 42910,
+  "autor": "Osborn 1924",
+  "desde": 48.07,
+  "hasta": 37.71,
+  "rango": "Lutetian → Bartonian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "megacerops": {
+  "pbdb": 43043,
+  "autor": "Leidy 1870",
+  "desde": 45.9,
+  "hasta": 33.9,
+  "rango": "Lutetian → Priabonian",
+  "rank": 5,
+  "ocurrencias": 47,
+  "paises": [
+   "US",
+   "CA",
+   "MX"
+  ]
+ },
+ "paraceratherium": {
+  "pbdb": 43161,
+  "autor": "Forster Cooper 1911",
+  "desde": 37.71,
+  "hasta": 15.98,
+  "rango": "Priabonian → Burdigalian",
+  "rank": 5,
+  "ocurrencias": 38,
+  "paises": [
+   "KZ",
+   "CN",
+   "PK",
+   "MN",
+   "TR",
+   "ES",
+   "BG"
+  ]
+ },
+ "hyracotherium": {
+  "pbdb": 43004,
+  "autor": "Owen 1841",
+  "desde": 56,
+  "hasta": 45.9,
+  "rango": "Ypresian → Lutetian",
+  "rank": 5,
+  "ocurrencias": 203,
+  "paises": [
+   "US",
+   "UK",
+   "FR",
+   "ES"
+  ]
+ },
+ "kelenken": {
+  "pbdb": 105905,
+  "autor": "Bertelli et al. 2007",
+  "desde": 15.5,
+  "hasta": 13.8,
+  "rango": "Langhian → Serravallian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "argentavis": {
+  "pbdb": 39644,
+  "autor": "Campbell and Tonni 1980",
+  "desde": 8,
+  "hasta": 5,
+  "rango": "Tortonian → Zanclean",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "AR"
+  ]
+ },
+ "livyatan": {
+  "pbdb": 171201,
+  "autor": "Lambert et al. 2010",
+  "desde": 23.04,
+  "hasta": 3.6,
+  "rango": "Aquitanian → Zanclean",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "PE",
+   "AR",
+   "ZA",
+   "CL",
+   "US"
+  ]
+ },
+ "chalicotherium": {
+  "pbdb": 43079,
+  "autor": "Kaup 1833",
+  "desde": 23.04,
+  "hasta": 0.129,
+  "rango": "Aquitanian → Chibanian",
+  "rank": 5,
+  "ocurrencias": 40,
+  "paises": [
+   "CN",
+   "PK",
+   "UG",
+   "FR",
+   "AT",
+   "ES",
+   "TJ",
+   "PL",
+   "DE",
+   "IN",
+   "TR",
+   "SK",
+   "GE",
+   "KE",
+   "HU",
+   "GR"
+  ]
+ },
+ "deinotherium": {
+  "pbdb": 43280,
+  "autor": "Kaup 1829",
+  "desde": 23.04,
+  "hasta": 0.0117,
+  "rango": "Aquitanian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 183,
+  "paises": [
+   "KE",
+   "ET",
+   "MW",
+   "TZ",
+   "UG",
+   "FR",
+   "LB",
+   "AT",
+   "RO",
+   "ES",
+   "SA",
+   "TR",
+   "TH",
+   "SK",
+   "GE",
+   "UA",
+   "MD",
+   "KZ",
+   "RU",
+   "AF",
+   "NA",
+   "HU",
+   "PK",
+   "GR",
+   "BG",
+   "NP",
+   "IN",
+   "DE",
+   "SN"
+  ]
+ },
+ "platybelodon": {
+  "pbdb": 43254,
+  "autor": "Borissiak 1928",
+  "desde": 20.45,
+  "hasta": 4.7,
+  "rango": "Burdigalian → Zanclean",
+  "rank": 5,
+  "ocurrencias": 25,
+  "paises": [
+   "US",
+   "CN",
+   "KE",
+   "TJ",
+   "RU"
+  ]
+ },
+ "stegotetrabelodon": {
+  "pbdb": 43259,
+  "autor": "Petrocchi 1941",
+  "desde": 23.04,
+  "hasta": 2.58,
+  "rango": "Aquitanian → Piacenzian",
+  "rank": 5,
+  "ocurrencias": 26,
+  "paises": [
+   "KE",
+   "ET",
+   "UG",
+   "TZ",
+   "LY",
+   "IT"
+  ]
+ },
+ "thylacosmilus": {
+  "pbdb": 40045,
+  "autor": "Riggs 1933",
+  "desde": 8,
+  "hasta": 2.58,
+  "rango": "Tortonian → Piacenzian",
+  "rank": 5,
+  "ocurrencias": 12,
+  "paises": [
+   "AR"
+  ]
+ },
+ "josephoartigasia": {
+  "pbdb": 283968,
+  "autor": "Mones 2007",
+  "desde": 5,
+  "hasta": 0.4,
+  "rango": "Zanclean → Chibanian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "UY"
+  ]
+ },
+ "sivatherium": {
+  "pbdb": 42709,
+  "autor": "Falconer and Cautley 1836",
+  "desde": 23.04,
+  "hasta": 0.0117,
+  "rango": "Aquitanian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 36,
+  "paises": [
+   "TD",
+   "TZ",
+   "ET",
+   "UG",
+   "ZA",
+   "KE",
+   "MW",
+   "MA",
+   "TJ",
+   "TN",
+   "IN",
+   "RU",
+   "ES",
+   "PK"
+  ]
+ },
+ "phorusrhacos": {
+  "pbdb": 39467,
+  "autor": "Ameghino 1887",
+  "desde": 29,
+  "hasta": 13.82,
+  "rango": "Rupelian → Langhian",
+  "rank": 5,
+  "ocurrencias": 21,
+  "paises": [
+   "AR"
+  ]
+ },
+ "pelagornis": {
+  "pbdb": 39666,
+  "autor": "Lartet 1857",
+  "desde": 41.03,
+  "hasta": 2.58,
+  "rango": "Bartonian → Piacenzian",
+  "rank": 5,
+  "ocurrencias": 40,
+  "paises": [
+   "US",
+   "PE",
+   "UK",
+   "PT",
+   "CL",
+   "FR",
+   "NZ",
+   "MA",
+   "AU",
+   "VE",
+   "EH"
+  ]
+ },
+ "otodus": {
+  "pbdb": 80603,
+  "autor": "(Agassiz 1835)",
+  "desde": 66,
+  "hasta": 0.34,
+  "rango": "Danian → Chibanian",
+  "rank": 3,
+  "ocurrencias": 350,
+  "paises": [
+   "ZA",
+   "PA",
+   "FR",
+   "PT",
+   "MX",
+   "IN",
+   "IT",
+   "SK",
+   "US",
+   "AU",
+   "JP",
+   "NZ",
+   "AR",
+   "MG",
+   "PE",
+   "AT",
+   "DE",
+   "VE",
+   "CV",
+   "PL",
+   "PR",
+   "LY",
+   "EC",
+   "AG",
+   "CU",
+   "ES",
+   "DK",
+   "UK",
+   "AO",
+   "CL",
+   "CO",
+   "MT",
+   "CZ",
+   "GD",
+   "JM",
+   "UY",
+   "CR",
+   "NL",
+   "GR",
+   "BE",
+   "BB",
+   "MM",
+   "CY",
+   "TR",
+   "EG",
+   "FJ",
+   "NG",
+   "BN",
+   "RO",
+   "TT",
+   "DZ",
+   "KR",
+   "UM",
+   "TZ",
+   "SN"
+  ]
+ },
+ "daeodon": {
+  "pbdb": 45514,
+  "autor": "Cope 1878",
+  "desde": 29.5,
+  "hasta": 16.3,
+  "rango": "Rupelian → Burdigalian",
+  "rank": 5,
+  "ocurrencias": 9,
+  "paises": [
+   "US"
+  ]
+ },
+ "gomphotherium": {
+  "pbdb": 43247,
+  "autor": "Burmeister 1837",
+  "desde": 33.9,
+  "hasta": 0.0117,
+  "rango": "Rupelian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 269,
+  "paises": [
+   "CN",
+   "US",
+   "MX",
+   "CA",
+   "NA",
+   "KE",
+   "FR",
+   "AT",
+   "RO",
+   "TN",
+   "CZ",
+   "PT",
+   "ES",
+   "RS",
+   "SA",
+   "LY",
+   "PL",
+   "DE",
+   "CH",
+   "KP",
+   "UK",
+   "IN",
+   "TR",
+   "TH",
+   "RU",
+   "PK",
+   "ET",
+   "KZ",
+   "UA",
+   "EG",
+   "NI",
+   "MT",
+   "MN",
+   "PA",
+   "MK",
+   "IT",
+   "BG",
+   "GT"
+  ]
+ },
+ "amphicyon": {
+  "pbdb": 41271,
+  "autor": "Lartet 1836",
+  "desde": 27.3,
+  "hasta": 2.58,
+  "rango": "Chattian → Piacenzian",
+  "rank": 5,
+  "ocurrencias": 131,
+  "paises": [
+   "PK",
+   "US",
+   "NA",
+   "FR",
+   "PT",
+   "ES",
+   "CN",
+   "AT",
+   "SA",
+   "NP",
+   "IN",
+   "DE",
+   "SK",
+   "TR",
+   "RU",
+   "GE",
+   "CH",
+   "BA",
+   "EG"
+  ]
+ },
+ "dinornis": {
+  "pbdb": 39297,
+  "autor": "Owen 1843",
+  "desde": 0.129,
+  "hasta": 0,
+  "rango": "Late Pleistocene → Holocene",
+  "rank": 5,
+  "ocurrencias": 18,
+  "paises": [
+   "NZ"
+  ]
+ },
+ "aepyornis": {
+  "pbdb": 39293,
+  "autor": "Geoffroy 1850",
+  "desde": 0.129,
+  "hasta": 0,
+  "rango": "Late Pleistocene → Holocene",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "MG"
+  ]
+ },
+ "aenocyon": {
+  "pbdb": 43787,
+  "autor": "(Merriam 1918)",
+  "desde": 2.58,
+  "hasta": 0.0117,
+  "rango": "Gelasian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 90,
+  "paises": [
+   "US",
+   "MX",
+   "BO",
+   "PE",
+   "VE",
+   "CL",
+   "CN",
+   "FR",
+   "AR",
+   "CA"
+  ]
+ },
+ "mammuthus": {
+  "pbdb": 43266,
+  "autor": "Brookes 1828",
+  "desde": 23.04,
+  "hasta": 0,
+  "rango": "Aquitanian → Holocene",
+  "rank": 5,
+  "ocurrencias": 693,
+  "paises": [
+   "RU",
+   "IL",
+   "MX",
+   "US",
+   "CA",
+   "ET",
+   "ZA",
+   "MW",
+   "DE",
+   "UG",
+   "UK",
+   "MA",
+   "RO",
+   "TJ",
+   "SY",
+   "KZ",
+   "UZ",
+   "KG",
+   "FR",
+   "CN",
+   "GR",
+   "ES",
+   "HU",
+   "SK",
+   "CZ",
+   "IN",
+   "TR",
+   "GE",
+   "HR",
+   "TM",
+   "IT",
+   "JP",
+   "NL",
+   "MN",
+   "AZ",
+   "UA",
+   "TW",
+   "NI",
+   "ID",
+   "BE",
+   "GT",
+   "HN",
+   "SV"
+  ]
+ },
+ "mammut": {
+  "pbdb": 43274,
+  "autor": "(Blumenbach 1799)",
+  "desde": 27.3,
+  "hasta": 0,
+  "rango": "Chattian → Holocene",
+  "rank": 5,
+  "ocurrencias": 617,
+  "paises": [
+   "US",
+   "MX",
+   "CA",
+   "AE",
+   "RO",
+   "HU",
+   "SK",
+   "PT",
+   "ES",
+   "RS",
+   "SI",
+   "CN",
+   "FR",
+   "IT",
+   "UA",
+   "MD",
+   "AO",
+   "AT",
+   "BG",
+   "BO",
+   "GE",
+   "RU",
+   "KZ",
+   "EG",
+   "TH",
+   "IN",
+   "BN",
+   "DZ",
+   "GR",
+   "AR",
+   "MM",
+   "PK",
+   "BR",
+   "TR",
+   "DE"
+  ]
+ },
+ "smilodon": {
+  "pbdb": 41079,
+  "autor": "Lund 1841",
+  "desde": 4.7,
+  "hasta": 0,
+  "rango": "Zanclean → Holocene",
+  "rank": 5,
+  "ocurrencias": 143,
+  "paises": [
+   "US",
+   "MX",
+   "DE",
+   "BR",
+   "VE",
+   "BO",
+   "UY",
+   "AR",
+   "PE",
+   "EC",
+   "CL",
+   "SV",
+   "UK",
+   "CA"
+  ]
+ },
+ "homotherium": {
+  "pbdb": 41056,
+  "autor": "Fabrini 1890",
+  "desde": 23.04,
+  "hasta": 0.0117,
+  "rango": "Aquitanian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 151,
+  "paises": [
+   "US",
+   "MX",
+   "KE",
+   "ET",
+   "TZ",
+   "ZA",
+   "UG",
+   "MA",
+   "RO",
+   "TJ",
+   "KZ",
+   "GR",
+   "ES",
+   "HU",
+   "DE",
+   "CZ",
+   "IT",
+   "RU",
+   "GE",
+   "FR",
+   "UK",
+   "AT",
+   "MD",
+   "UA",
+   "BG",
+   "CN",
+   "PT",
+   "CA",
+   "NL",
+   "SN"
+  ]
+ },
+ "ursus-spelaeus": {
+  "pbdb": 90654,
+  "autor": "Rosenmüller 1794",
+  "desde": 3.6,
+  "hasta": 0.0117,
+  "rango": "Piacenzian → Late Pleistocene",
+  "rank": 3,
+  "ocurrencias": 30,
+  "paises": [
+   "HU",
+   "IT",
+   "KZ",
+   "DE",
+   "FR",
+   "UK",
+   "GR",
+   "MC",
+   "ES"
+  ]
+ },
+ "megatherium": {
+  "pbdb": 43616,
+  "autor": "Cuvier 1796",
+  "desde": 27.3,
+  "hasta": 0,
+  "rango": "Chattian → Holocene",
+  "rank": 5,
+  "ocurrencias": 97,
+  "paises": [
+   "BR",
+   "AR",
+   "CL",
+   "BO",
+   "US",
+   "UY",
+   "PY",
+   "PE",
+   "GT",
+   "NI",
+   "EC",
+   "CO"
+  ]
+ },
+ "glyptodon": {
+  "pbdb": 43576,
+  "autor": "Owen 1839",
+  "desde": 27.3,
+  "hasta": 0,
+  "rango": "Chattian → Holocene",
+  "rank": 5,
+  "ocurrencias": 165,
+  "paises": [
+   "BR",
+   "AR",
+   "BO",
+   "UY",
+   "PY",
+   "VE",
+   "PE",
+   "CO",
+   "US"
+  ]
+ },
+ "doedicurus": {
+  "pbdb": 43572,
+  "autor": "Burmeister 1874",
+  "desde": 5,
+  "hasta": 0,
+  "rango": "Zanclean → Holocene",
+  "rank": 5,
+  "ocurrencias": 20,
+  "paises": [
+   "AR",
+   "UY",
+   "BR"
+  ]
+ },
+ "macrauchenia": {
+  "pbdb": 43497,
+  "autor": "Owen 1838",
+  "desde": 23.04,
+  "hasta": 0,
+  "rango": "Aquitanian → Holocene",
+  "rank": 5,
+  "ocurrencias": 61,
+  "paises": [
+   "AR",
+   "BO",
+   "UY",
+   "BR",
+   "VE",
+   "PY",
+   "PE",
+   "CL"
+  ]
+ },
+ "toxodon": {
+  "pbdb": 43405,
+  "autor": "Owen 1837",
+  "desde": 23.04,
+  "hasta": 0,
+  "rango": "Aquitanian → Holocene",
+  "rank": 5,
+  "ocurrencias": 87,
+  "paises": [
+   "BR",
+   "AR",
+   "BO",
+   "UY",
+   "PY",
+   "GT",
+   "PE"
+  ]
+ },
+ "coelodonta": {
+  "pbdb": 43197,
+  "autor": "Bronn 1831",
+  "desde": 7.246,
+  "hasta": 0,
+  "rango": "Messinian → Holocene",
+  "rank": 5,
+  "ocurrencias": 37,
+  "paises": [
+   "CN",
+   "RU",
+   "KZ",
+   "DE",
+   "FR",
+   "IN",
+   "MN",
+   "NL",
+   "UK",
+   "BE",
+   "HU",
+   "GR"
+  ]
+ },
+ "elasmotherium": {
+  "pbdb": 43203,
+  "autor": "Fischer 1808",
+  "desde": 5.333,
+  "hasta": 0,
+  "rango": "Zanclean → Holocene",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "CN",
+   "UZ",
+   "TM",
+   "RU",
+   "UA"
+  ]
+ },
+ "megaloceros": {
+  "pbdb": 42678,
+  "autor": "Brookes 1828",
+  "desde": 7.246,
+  "hasta": 0,
+  "rango": "Messinian → Holocene",
+  "rank": 5,
+  "ocurrencias": 81,
+  "paises": [
+   "GR",
+   "ES",
+   "HU",
+   "CN",
+   "DE",
+   "CZ",
+   "TR",
+   "IT",
+   "FR",
+   "UK",
+   "NL",
+   "JP"
+  ]
+ },
+ "gigantopithecus": {
+  "pbdb": 40894,
+  "autor": "von Koenigswald 1935",
+  "desde": 11.63,
+  "hasta": 0.129,
+  "rango": "Tortonian → Chibanian",
+  "rank": 5,
+  "ocurrencias": 10,
+  "paises": [
+   "CN",
+   "VN",
+   "IN"
+  ]
+ },
+ "diprotodon": {
+  "pbdb": 40187,
+  "autor": "Owen 1838",
+  "desde": 23.04,
+  "hasta": 0,
+  "rango": "Aquitanian → Holocene",
+  "rank": 5,
+  "ocurrencias": 72,
+  "paises": [
+   "AU"
+  ]
+ },
+ "thylacoleo": {
+  "pbdb": 40139,
+  "autor": "Owen 1852",
+  "desde": 5.333,
+  "hasta": 0,
+  "rango": "Zanclean → Holocene",
+  "rank": 5,
+  "ocurrencias": 35,
+  "paises": [
+   "AU"
+  ]
+ },
+ "procoptodon": {
+  "pbdb": 40161,
+  "autor": "Owen 1874",
+  "desde": 27.3,
+  "hasta": 0,
+  "rango": "Chattian → Holocene",
+  "rank": 5,
+  "ocurrencias": 121,
+  "paises": [
+   "AU"
+  ]
+ },
+ "megalochelys": {
+  "pbdb": 375518,
+  "autor": "Falconer and Cautley 1837",
+  "desde": 11.63,
+  "hasta": 0.0117,
+  "rango": "Tortonian → Late Pleistocene",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "IN",
+   "TH",
+   "ID",
+   "PK"
+  ]
+ }
+}

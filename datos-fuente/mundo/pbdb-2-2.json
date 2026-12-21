@@ -1,0 +1,728 @@
+{
+ "allosaurus": {
+  "pbdb": 38590,
+  "autor": "Marsh 1877",
+  "desde": 161.5,
+  "hasta": 137.05,
+  "rango": "Oxfordian → Berriasian",
+  "rank": 5,
+  "ocurrencias": 147,
+  "paises": [
+   "US",
+   "PT",
+   "FR",
+   "DE"
+  ]
+ },
+ "stegosaurus": {
+  "pbdb": 38814,
+  "autor": "Marsh 1877",
+  "desde": 161.5,
+  "hasta": 93.9,
+  "rango": "Oxfordian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 86,
+  "paises": [
+   "US",
+   "PT",
+   "CN"
+  ]
+ },
+ "diplodocus": {
+  "pbdb": 38669,
+  "autor": "Marsh 1878",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 66,
+  "paises": [
+   "US"
+  ]
+ },
+ "brachiosaurus": {
+  "pbdb": 38677,
+  "autor": "Riggs 1903",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 20,
+  "paises": [
+   "US",
+   "ZW",
+   "TZ",
+   "DE"
+  ]
+ },
+ "apatosaurus": {
+  "pbdb": 38665,
+  "autor": "Marsh 1877",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 67,
+  "paises": [
+   "US"
+  ]
+ },
+ "camarasaurus": {
+  "pbdb": 38697,
+  "autor": "Cope 1877",
+  "desde": 161.5,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 138,
+  "paises": [
+   "US",
+   "ZW",
+   "PT",
+   "DE"
+  ]
+ },
+ "ceratosaurus": {
+  "pbdb": 38600,
+  "autor": "Marsh 1884",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 29,
+  "paises": [
+   "PT",
+   "US",
+   "TZ",
+   "UY"
+  ]
+ },
+ "dilophosaurus": {
+  "pbdb": 38522,
+  "autor": "Welles 1970",
+  "desde": 201.4,
+  "hasta": 184.2,
+  "rango": "Hettangian → Pliensbachian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "US",
+   "IN"
+  ]
+ },
+ "compsognathus": {
+  "pbdb": 38538,
+  "autor": "Wagner 1861",
+  "desde": 154.8,
+  "hasta": 145.06,
+  "rango": "Kimmeridgian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "FR",
+   "PT",
+   "DE"
+  ]
+ },
+ "kentrosaurus": {
+  "pbdb": 38811,
+  "autor": "Hennig 1915",
+  "desde": 161.5,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 27,
+  "paises": [
+   "TZ"
+  ]
+ },
+ "giraffatitan": {
+  "pbdb": 67847,
+  "autor": "(Paul 1988)",
+  "desde": 161.5,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 42,
+  "paises": [
+   "TZ"
+  ]
+ },
+ "cetiosaurus": {
+  "pbdb": 38657,
+  "autor": "Owen 1841",
+  "desde": 174.7,
+  "hasta": 119.57,
+  "rango": "Aalenian → Aptian",
+  "rank": 5,
+  "ocurrencias": 30,
+  "paises": [
+   "UK",
+   "MA",
+   "ES",
+   "FR"
+  ]
+ },
+ "yangchuanosaurus": {
+  "pbdb": 38594,
+  "autor": "Dong et al. 1978",
+  "desde": 170.9,
+  "hasta": 113.2,
+  "rango": "Bajocian → Aptian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "CN"
+  ]
+ },
+ "mamenchisaurus": {
+  "pbdb": 38670,
+  "autor": "Young 1954",
+  "desde": 168.2,
+  "hasta": 113.2,
+  "rango": "Bathonian → Aptian",
+  "rank": 5,
+  "ocurrencias": 24,
+  "paises": [
+   "CN",
+   "MN",
+   "TH"
+  ]
+ },
+ "anchiornis": {
+  "pbdb": 155058,
+  "autor": "Xu et al. 2009",
+  "desde": 168.2,
+  "hasta": 152.21,
+  "rango": "Bathonian → Kimmeridgian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "CN"
+  ]
+ },
+ "torvosaurus": {
+  "pbdb": 38587,
+  "autor": "Galton and Jensen 1979",
+  "desde": 165.3,
+  "hasta": 143.1,
+  "rango": "Callovian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 28,
+  "paises": [
+   "US",
+   "TZ",
+   "PT",
+   "CN",
+   "UY",
+   "DE"
+  ]
+ },
+ "camptosaurus": {
+  "pbdb": 38748,
+  "autor": "Marsh 1885",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 42,
+  "paises": [
+   "US",
+   "DE",
+   "ES"
+  ]
+ },
+ "dryosaurus": {
+  "pbdb": 38731,
+  "autor": "Marsh 1894",
+  "desde": 154.8,
+  "hasta": 143.1,
+  "rango": "Kimmeridgian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 24,
+  "paises": [
+   "US",
+   "FR",
+   "PT",
+   "DE"
+  ]
+ },
+ "barosaurus": {
+  "pbdb": 38666,
+  "autor": "Marsh 1890",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 19,
+  "paises": [
+   "US",
+   "ZW"
+  ]
+ },
+ "shunosaurus": {
+  "pbdb": 38660,
+  "autor": "Dong et al. 1983",
+  "desde": 174.7,
+  "hasta": 154.8,
+  "rango": "Aalenian → Oxfordian",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "CN"
+  ]
+ },
+ "heterodontosaurus": {
+  "pbdb": 38725,
+  "autor": "Crompton and Charig 1962",
+  "desde": 201.4,
+  "hasta": 184.2,
+  "rango": "Hettangian → Pliensbachian",
+  "rank": 5,
+  "ocurrencias": 7,
+  "paises": [
+   "ZA",
+   "MX"
+  ]
+ },
+ "cryolophosaurus": {
+  "pbdb": 64371,
+  "autor": "Hammer and Hickerson 1994",
+  "desde": 199.5,
+  "hasta": 184.2,
+  "rango": "Sinemurian → Pliensbachian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AQ"
+  ]
+ },
+ "tuojiangosaurus": {
+  "pbdb": 38806,
+  "autor": "Dong et al. 1977",
+  "desde": 168.2,
+  "hasta": 161.5,
+  "rango": "Bathonian → Callovian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "archaeopteryx": {
+  "pbdb": 39240,
+  "autor": "Meyer 1861",
+  "desde": 149.2,
+  "hasta": 121.4,
+  "rango": "Tithonian → Barremian",
+  "rank": 5,
+  "ocurrencias": 10,
+  "paises": [
+   "DE",
+   "ES"
+  ]
+ },
+ "ornitholestes": {
+  "pbdb": 38529,
+  "autor": "Osborn 1903",
+  "desde": 157.9,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "US"
+  ]
+ },
+ "coelurus": {
+  "pbdb": 38528,
+  "autor": "Marsh 1879",
+  "desde": 157.9,
+  "hasta": 113.2,
+  "rango": "Oxfordian → Aptian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "US"
+  ]
+ },
+ "glacialisaurus": {
+  "pbdb": 117149,
+  "autor": "Smith and Pol 2007",
+  "desde": 199.5,
+  "hasta": 184.2,
+  "rango": "Sinemurian → Pliensbachian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AQ"
+  ]
+ },
+ "massospondylus": {
+  "pbdb": 38642,
+  "autor": "Owen 1854",
+  "desde": 237,
+  "hasta": 174.7,
+  "rango": "Carnian → Toarcian",
+  "rank": 5,
+  "ocurrencias": 80,
+  "paises": [
+   "ZA",
+   "ZW",
+   "LS",
+   "NA"
+  ]
+ },
+ "megalosaurus": {
+  "pbdb": 38583,
+  "autor": "Parkinson 1822",
+  "desde": 205.7,
+  "hasta": 66,
+  "rango": "Rhaetian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 60,
+  "paises": [
+   "UK",
+   "TZ",
+   "FR",
+   "PL",
+   "DE",
+   "CN",
+   "ES",
+   "BE",
+   "IN"
+  ]
+ },
+ "scelidosaurus": {
+  "pbdb": 38801,
+  "autor": "Owen 1859",
+  "desde": 205.7,
+  "hasta": 174.7,
+  "rango": "Rhaetian → Toarcian",
+  "rank": 5,
+  "ocurrencias": 13,
+  "paises": [
+   "UK",
+   "CN"
+  ]
+ },
+ "pterodactylus": {
+  "pbdb": 38494,
+  "autor": "Cuvier 1809",
+  "desde": 201.4,
+  "hasta": 132.6,
+  "rango": "Hettangian → Valanginian",
+  "rank": 5,
+  "ocurrencias": 12,
+  "paises": [
+   "PT",
+   "TZ",
+   "FR",
+   "UK",
+   "DE"
+  ]
+ },
+ "rhamphorhynchus": {
+  "pbdb": 38476,
+  "autor": "Meyer 1847",
+  "desde": 159,
+  "hasta": 143.1,
+  "rango": "Oxfordian → Tithonian",
+  "rank": 5,
+  "ocurrencias": 30,
+  "paises": [
+   "PT",
+   "DE",
+   "TZ",
+   "UK"
+  ]
+ },
+ "dimorphodon": {
+  "pbdb": 38464,
+  "autor": "Owen 1859",
+  "desde": 201.4,
+  "hasta": 184.2,
+  "rango": "Hettangian → Pliensbachian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "UK",
+   "MX"
+  ]
+ },
+ "ophthalmosaurus": {
+  "pbdb": 36566,
+  "autor": "Seeley 1874",
+  "desde": 201.4,
+  "hasta": 132.6,
+  "rango": "Hettangian → Valanginian",
+  "rank": 5,
+  "ocurrencias": 27,
+  "paises": [
+   "US",
+   "GL",
+   "AR",
+   "FR",
+   "UK",
+   "RU",
+   "MX"
+  ]
+ },
+ "stenopterygius": {
+  "pbdb": 36574,
+  "autor": "Jaekel 1904",
+  "desde": 184.2,
+  "hasta": 170.9,
+  "rango": "Toarcian → Aalenian",
+  "rank": 5,
+  "ocurrencias": 47,
+  "paises": [
+   "DE",
+   "UK",
+   "LU",
+   "FR"
+  ]
+ },
+ "liopleurodon": {
+  "pbdb": 36485,
+  "autor": "Sauvage 1873",
+  "desde": 165.3,
+  "hasta": 137.05,
+  "rango": "Callovian → Berriasian",
+  "rank": 5,
+  "ocurrencias": 13,
+  "paises": [
+   "DE",
+   "FR",
+   "UK",
+   "AR"
+  ]
+ },
+ "dakosaurus": {
+  "pbdb": 36588,
+  "autor": "Quenstedt 1856",
+  "desde": 165.3,
+  "hasta": 113.2,
+  "rango": "Callovian → Aptian",
+  "rank": 5,
+  "ocurrencias": 37,
+  "paises": [
+   "UK",
+   "AR",
+   "DE",
+   "FR",
+   "CH",
+   "MX",
+   "ES"
+  ]
+ },
+ "castorocauda": {
+  "pbdb": 72003,
+  "autor": "Ji et al. 2006",
+  "desde": 165.3,
+  "hasta": 161.5,
+  "rango": "Callovian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "juramaia": {
+  "pbdb": 196927,
+  "autor": "Luo et al. 2011",
+  "desde": 168.2,
+  "hasta": 152.21,
+  "rango": "Bathonian → Kimmeridgian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "leedsichthys": {
+  "pbdb": 35203,
+  "autor": "Woodward 1889",
+  "desde": 168.2,
+  "hasta": 157.9,
+  "rango": "Bathonian → Oxfordian",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "UK",
+   "FR"
+  ]
+ },
+ "dactylioceras": {
+  "pbdb": 14749,
+  "autor": "(Hyatt 1867)",
+  "desde": 201.4,
+  "hasta": 168.2,
+  "rango": "Hettangian → Bajocian",
+  "rank": 5,
+  "ocurrencias": 498,
+  "paises": [
+   "DE",
+   "CA",
+   "AR",
+   "JP",
+   "UK",
+   "US",
+   "RS",
+   "FR",
+   "ES",
+   "HU",
+   "RU",
+   "ID",
+   "IT",
+   "DZ",
+   "MA",
+   "BG",
+   "GL",
+   "TN",
+   "IR",
+   "SJ",
+   "SK",
+   "CL",
+   "CH",
+   "UA"
+  ]
+ },
+ "plesiosaurus": {
+  "pbdb": 36504,
+  "autor": "de la Beche and Conybeare 1821",
+  "desde": 205.7,
+  "hasta": 66,
+  "rango": "Rhaetian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 55,
+  "paises": [
+   "FR",
+   "UK",
+   "NZ",
+   "ZA",
+   "US",
+   "BE",
+   "MX",
+   "JP",
+   "CL",
+   "AU",
+   "RU"
+  ]
+ },
+ "ichthyosaurus": {
+  "pbdb": 36558,
+  "autor": "Koenig 1818",
+  "desde": 227.3,
+  "hasta": 100.5,
+  "rango": "Norian → Albian",
+  "rank": 5,
+  "ocurrencias": 101,
+  "paises": [
+   "CA",
+   "FR",
+   "CH",
+   "UK",
+   "US",
+   "AR",
+   "DE",
+   "BE",
+   "MX",
+   "GL",
+   "CL",
+   "RU"
+  ]
+ },
+ "gryphaea": {
+  "pbdb": 16691,
+  "autor": "Lamarck 1801",
+  "desde": 241.464,
+  "hasta": 33.9,
+  "rango": "Ladinian → Priabonian",
+  "rank": 5,
+  "ocurrencias": 1219,
+  "paises": [
+   "TT",
+   "MX",
+   "US",
+   "YE",
+   "CO",
+   "KG",
+   "FR",
+   "UK",
+   "CL",
+   "TN",
+   "IN",
+   "ES",
+   "PL",
+   "DE",
+   "IT",
+   "LU",
+   "CA",
+   "TZ",
+   "CN",
+   "RU",
+   "BE",
+   "JP",
+   "EG",
+   "LY",
+   "SA",
+   "AR",
+   "RS",
+   "SO",
+   "ET",
+   "MG",
+   "CU",
+   "NZ",
+   "RO",
+   "BG",
+   "HU",
+   "SK",
+   "DK",
+   "PT",
+   "GL",
+   "BA",
+   "CH",
+   "UA",
+   "AT",
+   "CM",
+   "SJ",
+   "SE",
+   "DZ"
+  ]
+ },
+ "williamsonia": {
+  "pbdb": 56244,
+  "autor": "Carruthers 1870",
+  "desde": 247,
+  "hasta": 100.5,
+  "rango": "Anisian → Albian",
+  "rank": 5,
+  "ocurrencias": 124,
+  "paises": [
+   "US",
+   "MX",
+   "UK",
+   "FR",
+   "CA",
+   "ES",
+   "RO",
+   "AF",
+   "AQ",
+   "AR",
+   "AU",
+   "CN",
+   "GE",
+   "IN",
+   "IR",
+   "IL",
+   "JP",
+   "KZ",
+   "RU",
+   "TJ",
+   "UA",
+   "UZ",
+   "DE"
+  ]
+ }
+}

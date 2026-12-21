@@ -1,0 +1,29 @@
+{
+ "nombre": "Moros",
+ "paginas": [
+  "de:Moros",
+  "fr:Moros",
+  "ru:Moros",
+  "zh:厄兆龙属"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Moros reconstruction.png",
+   "tipo": "interpretacion",
+   "ancho": 2400,
+   "alto": 1349,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Moros_reconstruction.png/330px-Moros_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Moros intrepidus.png",
+   "tipo": "fosil",
+   "ancho": 1329,
+   "alto": 667,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Moros_intrepidus.png/330px-Moros_intrepidus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  }
+ ]
+}

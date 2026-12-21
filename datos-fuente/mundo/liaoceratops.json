@@ -1,0 +1,66 @@
+[
+ {
+  "archivo": "Liaoceratops skull.png",
+  "tipo": "fosil",
+  "ancho": 3840,
+  "alto": 2160,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Liaoceratops_skull.png/330px-Liaoceratops_skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops skeletal.png",
+  "tipo": "fosil",
+  "ancho": 3840,
+  "alto": 2160,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Liaoceratops_skeletal.png/330px-Liaoceratops_skeletal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops skull.jpg",
+  "tipo": "fosil",
+  "ancho": 1358,
+  "alto": 1165,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Liaoceratops_skull.jpg/330px-Liaoceratops_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops yanzigouensis life reconstruction.png",
+  "tipo": "interpretacion",
+  "ancho": 2400,
+  "alto": 1600,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Liaoceratops_yanzigouensis_life_reconstruction.png/330px-Liaoceratops_yanzigouensis_life_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops life reconstruction new.png",
+  "tipo": "interpretacion",
+  "ancho": 1200,
+  "alto": 800,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Liaoceratops_life_reconstruction_new.png/330px-Liaoceratops_life_reconstruction_new.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops reconstruction with paleoenviroment.png",
+  "tipo": "interpretacion",
+  "ancho": 1200,
+  "alto": 600,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Liaoceratops_reconstruction_with_paleoenviroment.png/330px-Liaoceratops_reconstruction_with_paleoenviroment.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops BW.jpg",
+  "tipo": "interpretacion",
+  "ancho": 800,
+  "alto": 459,
+  "licencia": "CC BY 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Liaoceratops_BW.jpg/330px-Liaoceratops_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Liaoceratops BW transparent.png",
+  "tipo": "interpretacion",
+  "ancho": 800,
+  "alto": 459,
+  "licencia": "CC BY-SA 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Liaoceratops_BW_transparent.png/330px-Liaoceratops_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+]

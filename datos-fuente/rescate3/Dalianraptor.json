@@ -1,0 +1,18 @@
+{
+ "nombre": "Dalianraptor",
+ "paginas": [
+  "en:Dalianraptor",
+  "es:Dalianraptor"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Dalianraptor.jpg",
+   "tipo": "otra",
+   "ancho": 754,
+   "alto": 381,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dalianraptor.jpg/330px-Dalianraptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada en"
+  }
+ ]
+}

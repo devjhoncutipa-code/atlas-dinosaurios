@@ -1,0 +1,100 @@
+{
+ "nombre": "Shri",
+ "paginas": [
+  "ru:Shri",
+  "zh:吉祥龍屬",
+  "pl:Shri"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Shri rapax.jpg",
+   "tipo": "interpretacion",
+   "ancho": 4096,
+   "alto": 3484,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shri_rapax.jpg/330px-Shri_rapax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Size of the Shri rapax compared to a human.jpg",
+   "tipo": "interpretacion",
+   "ancho": 4096,
+   "alto": 2730,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Size_of_the_Shri_rapax_compared_to_a_human.jpg/330px-Size_of_the_Shri_rapax_compared_to_a_human.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Shri rapax.png",
+   "tipo": "interpretacion",
+   "ancho": 4000,
+   "alto": 1844,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Shri_rapax.png/330px-Shri_rapax.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Shri"
+  },
+  {
+   "archivo": "Shri ZPAL MgD-I 97 skull details.png",
+   "tipo": "fosil",
+   "ancho": 1805,
+   "alto": 1975,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shri_ZPAL_MgD-I_97_skull_details.png/330px-Shri_ZPAL_MgD-I_97_skull_details.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Shri ZPAL MgD-I 97 pes.png",
+   "tipo": "otra",
+   "ancho": 1678,
+   "alto": 1133,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Shri_ZPAL_MgD-I_97_pes.png/330px-Shri_ZPAL_MgD-I_97_pes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Shri Rapax 3D skeletal reconstruction.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1536,
+   "alto": 1672,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Shri_Rapax_3D_skeletal_reconstruction.jpg/330px-Shri_Rapax_3D_skeletal_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Skeletal reconstruction of Shri rapax (transparent background).png",
+   "tipo": "interpretacion",
+   "ancho": 1519,
+   "alto": 1574,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Skeletal_reconstruction_of_Shri_rapax_%28transparent_background%29.png/330px-Skeletal_reconstruction_of_Shri_rapax_%28transparent_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Velociraptorine skulls.png",
+   "tipo": "fosil",
+   "ancho": 1320,
+   "alto": 614,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Velociraptorine_skulls.png/330px-Velociraptorine_skulls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Shri"
+  },
+  {
+   "archivo": "Shri devi.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1287,
+   "alto": 729,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Shri_devi.jpg/330px-Shri_devi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Shri"
+  },
+  {
+   "archivo": "Shri skull reconstruction.png",
+   "tipo": "interpretacion",
+   "ancho": 1074,
+   "alto": 586,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Shri_skull_reconstruction.png/330px-Shri_skull_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

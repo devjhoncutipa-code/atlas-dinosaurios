@@ -1,0 +1,89 @@
+exec(open('datos-fuente/_h23.py.txt',encoding='utf8').read())
+
+add("concavenator","Concavenator","Dinosaurio carcarodontosaurio",
+ [[0,"fosil","Fósil casi completo de Concavenator en una losa."],[6,"interpretacion","Interpretación artística de Concavenator."],[1,"otra","Imagen de Concavenator."]],
+ "Un carnívoro mediano de España con una joroba o vela formada por espinas altas de las últimas vértebras de la espalda.",
+ ["Se describió en 2010 a partir de un esqueleto casi completo hallado en Las Hoyas, en la provincia de Cuenca (España).","Los fósiles vienen de la Formación La Huérguina y tienen unos 125 millones de años.","Su nombre significa «cazador de Cuenca».","Las espinas de las dos últimas vértebras de la espalda eran muy altas y formaban una estructura parecida a una vela."],
+ None,T("Concavenator",5,6),None,dino=True)
+
+add("altirhinus","Altirhinus","Dinosaurio hadrosauroide",
+ [[1,"fosil","Cráneo fósil de Altirhinus."],[7,"interpretacion","Interpretación artística de Altirhinus."],[0,"otra","Imagen de Altirhinus."]],
+ "Un herbívoro de Mongolia con el hocico alto y abultado. Su nombre significa «nariz alta».",
+ ["Todos los ejemplares se recogieron en 1981 en expediciones soviético-mongolas en la Formación Khuren Dukh, en Mongolia.","El ejemplar principal es un cráneo bien conservado con parte del esqueleto.","Hay ejemplares de distintos tamaños y edades, incluso dos jóvenes.","Se había incluido antes en la especie Iguanodon orientalis, de 1952.","Compartía esas rocas con Psittacosaurus y con el anquilosaurio Shamosaurus."],
+ None,None,None,dino=True)
+
+add("muttaburrasaurus","Muttaburrasaurus","Dinosaurio ornitópodo",
+ [[3,"fosil","Esqueleto fósil montado de Muttaburrasaurus."],[12,"interpretacion","Interpretación artística de Muttaburrasaurus."],[1,"otra","Fósil de Muttaburrasaurus."]],
+ "Un herbívoro de Queensland (Australia) y el fósil emblema de ese estado. Es de los dinosaurios australianos más completos.",
+ ["El ganadero Doug Langdon halló el primer esqueleto en 1963 cerca de Muttaburra, en Queensland.","Alan Bartholomai y Ralph Molnar lo nombraron en 1981.","El ejemplar principal viene de la Formación Mackunda.","Sus fósiles son de las edades Albiense y Cenomaniense.","Fue elegido entre doce candidatos como fósil emblema de Queensland."],
+ None,None,["Su clasificación entre los ornitópodos sigue en discusión.","Parte de su rango (Cenomaniense) ya es del Cretácico tardío; se puso aquí por su inicio en el Albiense."],dino=True)
+
+add("leaellynasaura","Leaellynasaura","Dinosaurio herbívoro pequeño",
+ [[2,"fosil","Fósil atribuido a Leaellynasaura."],[8,"interpretacion","Interpretación artística de Leaellynasaura."],[6,"otra","Imagen de Leaellynasaura."]],
+ "Un herbívoro pequeño, de unos 180 cm con la cola, de Australia. Tenía una cola larguísima, tres veces más larga que el resto del cuerpo.",
+ ["Se halló en Dinosaur Cove (Victoria, Australia) y se describió en 1989.","Lleva el nombre de Leaellyn Rich, hija de los paleontólogos Tom Rich y Patricia Vickers-Rich, que lo hallaron.","Se conoce por varios ejemplares, entre ellos dos esqueletos casi completos y dos cráneos fragmentarios.","Sus fósiles tienen entre 118 y 110 millones de años.","El nombre de la especie, amicagraphica, honra a los Amigos del Museo de Victoria y a la National Geographic Society."],
+ ["Un estudio propuso que su cola no tenía tendones osificados; no es una idea general."],
+ None,["No se pudo confirmar a qué ejemplar corresponde la foto de fósil."],dino=True)
+
+add("australovenator","Australovenator","Dinosaurio megaraptor",
+ [[4,"fosil","Esqueleto fósil montado de Australovenator."],[11,"interpretacion","Interpretación artística de Australovenator."],[2,"otra","Imagen de Australovenator."]],
+ "Un carnívoro ágil de unos 6 m de Australia, de los más grandes de ese continente, con garras enormes en las manos.",
+ ["Scott Hocknull y su equipo lo describieron en 2009.","El ejemplar principal se halló en 2006 cerca de la estación Elderslie, en Queensland, mezclado con huesos del saurópodo Diamantinasaurus.","Vienen de la Formación Winton, de hace unos 95 millones de años.","Pesaba entre 310 y 500 kg.","No se conoce el cráneo, pero se piensa que era largo y delgado."],
+ None,None,["Wikipedia lo ubica en el Cenomaniense (Cretácico tardío); aquí se pone en el Cretácico temprano por el rango de la base de datos. Queda por revisar."],dino=True)
+
+add("fukuiraptor","Fukuiraptor","Dinosaurio megaraptor",
+ [[4,"fosil","Esqueleto fósil montado de Fukuiraptor."],[11,"interpretacion","Interpretación artística de Fukuiraptor."],[5,"otra","Garra fósil de Fukuiraptor."]],
+ "Un carnívoro mediano de Japón, de complexión ligera. Su nombre significa «ladrón de Fukui».",
+ ["El ejemplar principal se halló en la cantera Kitadani, cerca de Katsuyama (prefectura de Fukui), en la Formación Kitadani.","En esa cantera hay restos de muchos otros individuos, casi todos jóvenes.","Sus fósiles son de la edad Barremiense o Aptiense.","Azuma y Currie lo describieron en 2000.","El ejemplar principal, aún inmaduro, se calculó en unos 4,2 m y 175 kg."],
+ None,None,None,dino=True)
+
+add("beipiaosaurus","Beipiaosaurus","Dinosaurio terizinosauroide emplumado",
+ [[0,"fosil","Fósil de Beipiaosaurus."],[8,"interpretacion","Interpretación artística de Beipiaosaurus."],[6,"otra","Imagen de Beipiaosaurus."]],
+ "Un terizinosauroide pequeño y emplumado de China, de unos 2,2 m. Sus plumas conservadas permitieron deducir un color pardo.",
+ ["Los primeros restos se hallaron en 1996 y se describieron en 1999. Vienen de la Formación Yixian.","Se conoce por tres ejemplares, con muchas huellas de estructuras de plumas.","Pesaba unos 27 kg.","Antes de Yutyrannus, fue de los dinosaurios más pesados con plumas comprobadas.","Tenía el cuello más corto que otros terizinosaurios y pies de tres dedos."],
+ ["Por las plumas se dedujo un color pardo."],
+ T("Beipiaosaurus",2.2,2.3),None,dino=True)
+
+add("sinornithosaurus","Sinornithosaurus","Dinosaurio dromeosáurido emplumado",
+ [[0,"fosil","Fósil de Sinornithosaurus con huellas de plumas."],[8,"interpretacion","Interpretación artística de Sinornithosaurus."],[6,"otra","Otro fósil de Sinornithosaurus."]],
+ "Uno de los dromeosáuridos más pequeños, de 1,2 m, con plumas en todo el cuerpo y en forma de alas.",
+ ["Xu Xing lo describió en 1999 con fósiles de Sihetun, en Liaoning (China).","Fue el quinto género de dinosaurio con plumas descubierto hasta 1999.","Los ejemplares vienen de la Formación Yixian y tienen entre 124,5 y 122 millones de años.","Su nombre significa «lagarto ave de China».","Pesaba entre 3 y 5 kg."],
+ None,None,None,dino=True)
+
+add("dilong","Dilong","Dinosaurio tiranosauroide emplumado",
+ [[2,"fosil","Fósil de Dilong paradoxus."],[8,"interpretacion","Interpretación artística de Dilong."],[0,"otra","Imagen de Dilong."]],
+ "Un tiranosauroide pequeño de China. Su hallazgo dio la primera prueba de plumas en tiranosaurios.",
+ ["Su nombre significa «dragón emperador» en chino.","La única especie, Dilong paradoxus, se halló en la Formación Yixian, en China.","Xu Xing y sus colegas lo describieron en 2004.","Sus fósiles tienen unos 125 a 120 millones de años según la base de datos."],
+ None,None,["Falta confirmar con más fuentes el tamaño y los detalles de las plumas."],dino=True,wiki="Dilong_paradoxus",wt="Dilong paradoxus")
+
+add("archaeoceratops","Archaeoceratops","Dinosaurio ceratopsio",
+ [[0,"fosil","Esqueleto fósil montado de Archaeoceratops."],[7,"interpretacion","Interpretación artística de Archaeoceratops."],[1,"otra","Imagen de Archaeoceratops."]],
+ "Un ceratopsio pequeño y sin cuernos, de unos 90 cm y 10 kg, con solo una pequeña gola ósea detrás de la cabeza.",
+ ["Dong Zhiming y Yoichi Azuma lo nombraron en 1997.","Se halló en la provincia de Gansu (China), en el grupo Xinminbao.","Fue el primer neoceratopsio basal hallado en esa zona.","Probablemente caminaba sobre dos patas.","Su nombre significa «cara con cuernos antigua»."],
+ None,None,None,dino=True)
+
+add("hypsilophodon","Hypsilophodon","Dinosaurio ornitópodo pequeño",
+ [[3,"fosil","Esqueleto fósil montado de Hypsilophodon."],[12,"interpretacion","Interpretación artística de Hypsilophodon."],[7,"otra","Fósil de Hypsilophodon en un museo."]],
+ "Un herbívoro pequeño y ágil de la isla de Wight, de 1,5 a 2 m y unos 20 kg, con pico afilado.",
+ ["Los primeros restos aparecieron en 1849 en la Formación Wessex; la especie se nombró en 1869.","Hay muchos fósiles en la isla de Wight.","Caminaba sobre dos patas y cortaba plantas con el pico.","Se creyó erróneamente que tenía armadura, que trepaba a los árboles y que se hallaba fuera de la isla de Wight; esas ideas fueron descartadas."],
+ None,T("Hypsilophodon",1.5,2),["La base de datos lo ubica desde hace 155 millones de años; aquí se puso en el Cretácico temprano."],dino=True)
+
+add("mantellisaurus","Mantellisaurus","Dinosaurio iguanodontio",
+ [[4,"fosil","Esqueleto fósil montado de Mantellisaurus."],[8,"interpretacion","Interpretación artística: modelo de Mantellisaurus en un museo."],[6,"otra","Cráneo fósil de Mantellisaurus."]],
+ "Un iguanodontio más esbelto que Iguanodon, antes llamado Iguanodon atherfieldensis. Se conoce por muchos esqueletos casi completos.",
+ ["Reginald Hooley halló el ejemplar principal en 1914 en la isla de Wight; Gregory Paul creó el género en 2007.","Su nombre honra a Gideon Mantell, el descubridor de Iguanodon.","Hay fósiles en Bélgica (Bernissart), Inglaterra, España y Alemania.","Sus fósiles son de las edades Barremiense y Aptiense temprano."],
+ None,None,["La imagen de interpretación es una escultura o modelo de museo."],dino=True)
+
+add("gastonia","Gastonia","Dinosaurio acorazado",
+ [[3,"interpretacion","Interpretación artística de Gastonia."],[2,"interpretacion","Otra interpretación artística de Gastonia."],[1,"otra","Imagen de Gastonia."]],
+ "Un anquilosaurio de Utah con un escudo sobre las caderas y grandes púas en los hombros. Es de los fósiles más comunes de su formación.",
+ ["James Kirkland lo describió en 1998 con fósiles de la cantera Yellow Cat, en la Formación Cedar Mountain (Utah, EE. UU.).","Su nombre honra al artista Robert Gaston; el de la especie, a Donald Burge.","Se encontró junto a restos de Utahraptor.","En 2014 ya se habían hallado diez cráneos.","Sus fósiles tienen entre 139 y 125,8 millones de años."],
+ None,None,["No hay foto libre de un fósil; las imágenes son interpretaciones artísticas."],dino=True,wiki="Gastonia_(dinosaur)",wt="Gastonia")
+
+add("sauropelta","Sauropelta","Dinosaurio nodosáurido",
+ [[1,"fosil","Esqueleto fósil montado de Sauropelta."],[6,"interpretacion","Interpretación artística de Sauropelta."],[3,"otra","Imagen de Sauropelta."]],
+ "Un anquilosaurio de 5 a 6 m con grandes púas en el cuello y una cola que ocupaba la mitad de su largo.",
+ ["Sus fósiles se hallaron en Wyoming y Montana, en la Formación Cloverly, y quizá en Utah.","Es de los nodosáuridos mejor conocidos y el más antiguo de su subgrupo.","Casi todos sus restos tienen unos 108,5 millones de años.","Pesaba de 1,5 a 2 toneladas, como un rinoceronte negro.","Su nombre significa «escudo de lagarto»."],
+ None,T("Sauropelta",5.2,6),None,dino=True)
+
+guardar()

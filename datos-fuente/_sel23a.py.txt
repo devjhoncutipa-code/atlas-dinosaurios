@@ -1,0 +1,121 @@
+exec(open('datos-fuente/_h23.py.txt',encoding='utf8').read())
+
+add("iguanodon","Iguanodon","Dinosaurio ornitópodo",
+ [[1,"fosil","Esqueleto fósil de Iguanodon en un museo."],[10,"interpretacion","Interpretación artística de Iguanodon."],[13,"otra","Dibujo antiguo de esqueletos de Iguanodon hallados en Bernissart."]],
+ "Un herbívoro grande, de hasta unos 10 m, con púas en los pulgares. Fue el segundo dinosaurio nombrado de la historia, en 1825.",
+ ["Gideon Mantell lo nombró en 1825 con fósiles de Inglaterra. Fue el segundo dinosaurio nombrado, después de Megalosaurus.","En 1878 se hallaron en Bernissart (Bélgica) esqueletos mucho más completos, que estudió Louis Dollo.","Hoy el nombre se usa sobre todo para la especie I. bernissartensis, con fósiles de Bélgica, Alemania y España, de hace unos 130 a 120 millones de años.","Tenía grandes púas en los pulgares y dedos meñiques largos con los que podía agarrar plantas.","Muchos restos hallados antes en Inglaterra se separaron después en otros géneros, como Mantellisaurus."],
+ ["Se cree que las púas del pulgar pudieron servir de defensa contra depredadores."],
+ T("Iguanodon",9,11),["La base de datos lo ubica en un rango muy amplio (155 a 66 millones de años) porque agrupa especies hoy separadas.","Se colocó aquí en el Cretácico temprano, aunque antes estaba entre los del Jurásico."],dino=True)
+
+add("utahraptor","Utahraptor","Dinosaurio dromeosáurido",
+ [[5,"fosil","Fósil de Utahraptor en un museo."],[10,"interpretacion","Interpretación artística de Utahraptor."],[7,"otra","Garra grande del segundo dedo del pie de Utahraptor."]],
+ "El dromeosáurido más grande que se conoce: de 6 a 7 m y unos 500 kg, con una gran garra en el segundo dedo del pie.",
+ ["James Kirkland y sus colegas lo describieron en 1993, con fósiles de la Formación Cedar Mountain, en Utah (EE. UU.).","Sus fósiles tienen entre 139 y 135 millones de años.","La pieza que da nombre a la especie es una garra grande del segundo dedo del pie.","Se han hallado restos de varios individuos de distintas edades juntos, lo que sugiere que andaban en grupo.","Su cráneo era largo y de forma de caja, con dientes pequeños y aserrados."],
+ ["Por la forma de sus patas se propone que cazaba por emboscada, a diferencia de otros dromeosáuridos."],
+ T("Utahraptor",6,7),None,dino=True)
+
+add("deinonychus","Deinonychus","Dinosaurio dromeosáurido",
+ [[3,"fosil","Esqueleto fósil montado de Deinonychus."],[10,"interpretacion","Interpretación artística de Deinonychus."],[2,"otra","Cráneo fósil de Deinonychus."]],
+ "Un cazador ágil de unos 3 m con una garra en forma de hoz en cada pie. Su estudio cambió la idea que se tenía de los dinosaurios.",
+ ["Sus fósiles se hallaron en Montana, Wyoming, Utah y Oklahoma (EE. UU.), en rocas de hace unos 115 a 98 millones de años.","John Ostrom lo estudió a fines de los años 1960 y mostró que era un animal pequeño, ágil y activo.","Ese trabajo impulsó el llamado «renacimiento de los dinosaurios» y el debate sobre si eran de sangre caliente.","Su nombre significa «garra terrible», por la gran garra curva del segundo dedo del pie.","Sus restos se han hallado junto a los de Tenontosaurus."],
+ ["Se piensa que la cola rígida servía de contrapeso, aunque un pariente cercano la tenía flexible de lado a lado."],
+ None,None,dino=True)
+
+add("acrocanthosaurus","Acrocanthosaurus","Dinosaurio carnívoro gigante",
+ [[3,"fosil","Esqueleto fósil montado de Acrocanthosaurus."],[8,"interpretacion","Interpretación artística de Acrocanthosaurus."],[4,"otra","Cráneo fósil de Acrocanthosaurus."]],
+ "Un gran carnívoro de hasta unos 11 m de Norteamérica, con una cresta de espinas altas en el cuello y la espalda.",
+ ["Wann Langston y J. Willis Stovall lo nombraron en 1950, con fósiles del condado de Atoka, en Oklahoma.","Su nombre significa «lagarto de espinas altas», por las espinas de sus vértebras, que sostendrían una cresta de músculo.","Sus restos se han hallado en Arizona, Oklahoma, Texas, Utah, Wyoming y Maryland.","Sus fósiles tienen entre 125 y 99,6 millones de años según Wikipedia.","Probablemente era el mayor depredador de su ecosistema."],
+ None,T("Acrocanthosaurus",11,11.5),["Algunos restos asignados a este género podrían ser de otras especies."],dino=True)
+
+add("spinosaurus","Spinosaurus","Dinosaurio espinosáurido",
+ [[1,"fosil","Esqueleto fósil montado de Spinosaurus."],[9,"interpretacion","Interpretación artística de Spinosaurus."],[5,"otra","Mandíbula y dientes fósiles de Spinosaurus."]],
+ "Uno de los carnívoros terrestres más grandes: hasta unos 14 m, con una vela en el lomo y un hocico largo parecido al de un cocodrilo.",
+ ["Ernst Stromer lo describió en 1915 con restos hallados en Egipto en 1912. Esos restos se destruyeron en la Segunda Guerra Mundial.","Después aparecieron más fósiles en Marruecos (lechos de Kem Kem) y Egipto (Formación Bahariya).","Su cráneo era largo y estrecho, con dientes cónicos casi sin dentado.","Comía presas acuáticas y terrestres; se discute mucho cuánto nadaba.","Sus huesos de las patas eran muy densos, lo que ayudaba a flotar y sumergirse."],
+ ["La vela del lomo estaría formada por espinas largas unidas por piel."],
+ None,["Wikipedia lo ubica hace unos 100 a 94 millones de años, ya en el Cretácico tardío; aquí se pone en el Cretácico temprano por el rango más amplio de la base de datos (125,8 a 72,2 millones de años). Queda por revisar.","No se sabe si hay una o dos especies."],dino=True)
+
+add("baryonyx","Baryonyx","Dinosaurio espinosáurido",
+ [[4,"fosil","Esqueleto fósil de Baryonyx en un museo."],[11,"interpretacion","Interpretación artística de Baryonyx."],[3,"otra","Garra fósil de Baryonyx."]],
+ "Un carnívoro de hocico largo como el de un gavial y una enorme garra de unos 31 cm en el primer dedo de la mano.",
+ ["El coleccionista aficionado William Walker halló el primer esqueleto en 1983 en Surrey (Inglaterra), en la Formación Weald Clay.","Alan Charig y Angela Milner lo nombraron en 1986.","Es uno de los esqueletos de terópodo más completos del Reino Unido y el más completo de un espinosáurido.","Sus fósiles tienen unos 130 a 125 millones de años.","Su nombre significa «garra pesada»."],
+ None,T("Baryonyx",7.5,10),["El ejemplar principal quizá no estaba adulto."],dino=True)
+
+add("suchomimus","Suchomimus","Dinosaurio espinosáurido",
+ [[4,"fosil","Esqueleto fósil montado de Suchomimus."],[8,"interpretacion","Interpretación artística de Suchomimus."],[7,"otra","Cráneo fósil de Suchomimus."]],
+ "Un espinosáurido de Níger con hocico de cocodrilo y una vela baja en el lomo, adaptado a pescar en aguas poco profundas.",
+ ["Paul Sereno y su equipo lo describieron en 1998 con fósiles hallados un año antes en la Formación Elrhaz, en Níger.","Su nombre significa «imitador de cocodrilo»; el de la especie recuerda el desierto del Ténéré.","Sus fósiles tienen unos 112 millones de años.","Tenía una garra grande en cada pulgar y dientes cónicos finamente aserrados.","Es uno de los espinosáuridos mejor documentados."],
+ ["Por el cráneo y las patas, se cree que comía sobre todo peces."],
+ None,["Algunos científicos lo consideran el mismo animal que Cristatusaurus o una especie africana de Baryonyx."],dino=True)
+
+add("ouranosaurus","Ouranosaurus","Dinosaurio ornitópodo",
+ [[0,"fosil","Esqueleto fósil montado de Ouranosaurus."],[9,"interpretacion","Interpretación artística de Ouranosaurus."],[6,"otra","Fósil de Ouranosaurus en un museo."]],
+ "Un herbívoro de 7 a 8 m del Sáhara, con espinas largas en la espalda que formaban una vela o joroba.",
+ ["Philippe Taquet lo halló en expediciones francesas en Gadoufaoua (Níger) entre 1965 y 1972, y lo nombró en 1976.","Hay dos esqueletos bastante completos de la Formación Elrhaz; otro resto dudoso viene de Camerún.","Sus fósiles son de la edad Aptiense, del Cretácico temprano.","Pesaba cerca de 2,2 toneladas."],
+ ["Se discute si las espinas sostenían una vela de piel o una joroba de grasa."],
+ T("Ouranosaurus",7,8.3),None,dino=True)
+
+add("psittacosaurus","Psittacosaurus","Dinosaurio ceratopsio",
+ [[5,"fosil","Fósil de Psittacosaurus en un museo."],[12,"interpretacion","Interpretación artística de Psittacosaurus."],[6,"otra","Cráneo fósil de Psittacosaurus."]],
+ "Un ceratopsio de pico de loro, el género de dinosaurio con más especies: hasta 13. Se conocen cientos de individuos.",
+ ["Sus fósiles se hallaron en China, Mongolia, Rusia y Tailandia, y tienen entre 125 y 105 millones de años.","De adulto caminaba sobre dos patas, con cráneo alto y un pico fuerte.","Hay ejemplares de todas las edades, desde crías hasta adultos, lo que permitió estudiar su crecimiento.","Un ejemplar conserva largos filamentos en la cola.","Su nombre significa «lagarto loro»."],
+ None,None,["Se conocen muchos ejemplares, pero la fecha varía según la especie."],dino=True)
+
+add("sinosauropteryx","Sinosauropteryx","Dinosaurio con plumas primitivas",
+ [[3,"fosil","Fósil de Sinosauropteryx con huellas de plumas."],[9,"interpretacion","Interpretación artística de Sinosauropteryx."],[7,"otra","Otro fósil de Sinosauropteryx en una losa."]],
+ "El primer dinosaurio no avialano hallado con pruebas de plumas, en 1996. Era pequeño, de cola muy larga y cubierto de filamentos.",
+ ["Ji Qiang y Ji Shu-An lo describieron en 1996 con fósiles de Liaoning (China).","Estaba cubierto de plumas simples en forma de filamentos.","Algunas plumas conservan estructuras que indican un cuerpo más claro abajo y una cola con bandas.","Medía hasta unos 1,07 m y pesaba cerca de 0,55 kg.","Tenía brazos cortos y una cola muy larga."],
+ ["Se pensó que era rojizo, pero ese color se basa en otro género, Huadanosaurus."],
+ None,None,dino=True)
+
+add("microraptor","Microraptor","Dinosaurio de cuatro alas",
+ [[2,"fosil","Fósil de Microraptor con huellas de plumas en las alas."],[12,"interpretacion","Interpretación artística de Microraptor."],[6,"otra","Otro fósil de Microraptor."]],
+ "Un dromeosáurido pequeño con plumas largas en brazos, cola y también en las patas, por lo que se lo llamó «de cuatro alas».",
+ ["Sus fósiles vienen de la Formación Jiufotang, en Liaoning (China), de hace unos 125 a 120 millones de años.","Xu Xing describió en 2003 el primer ejemplar con plumas en las patas.","Se conocen más de 300 ejemplares, más que de cualquier otro dromeosáurido.","Un ejemplar muestra muda de plumas parecida a la de las aves actuales."],
+ ["Se propuso que planeaba con las cuatro extremidades; estudios posteriores sugieren que pudo volar con aleteo."],
+ None,["Se han nombrado tres especies, pero quizá sean variaciones de una sola."],dino=True)
+
+add("caudipteryx","Caudipteryx","Dinosaurio oviraptorosaurio",
+ [[6,"fosil","Fósil de Caudipteryx con huellas de plumas."],[8,"interpretacion","Interpretación artística de Caudipteryx."],[5,"otra","Otro fósil de Caudipteryx."]],
+ "Un dinosaurio pequeño y emplumado, muy parecido a un ave, con plumas largas en la cola y patas de corredor.",
+ ["Se halló en 1997 en Sihetun (Liaoning, China) y se describió en 1998.","Su nombre significa «pluma de cola».","Los ejemplares conservan huellas de plumas y piedras del estómago (gastrolitos).","Tenía el tronco robusto y patas largas, así que probablemente corría rápido.","Sus fósiles tienen unos 125 millones de años."],
+ None,None,["Algunos científicos pensaron que podía ser un ave y no un dinosaurio."],dino=True)
+
+add("yutyrannus","Yutyrannus","Dinosaurio tiranosauroide emplumado",
+ [[0,"fosil","Fósil de Yutyrannus en una losa."],[12,"interpretacion","Interpretación artística de Yutyrannus."],[3,"otra","Fósil de Yutyrannus en un museo."]],
+ "El dinosaurio más grande con pruebas directas de plumas. Un tiranosauroide de China, descrito en 2012.",
+ ["Xu Xing y su equipo lo describieron en 2012.","Se conoce por tres esqueletos casi completos, de un adulto, un subadulto y un joven, de Liaoning (China).","Los ejemplares se compraron a un vendedor de fósiles, por lo que su lugar exacto es incierto; probablemente son de hace unos 125 millones de años.","Su nombre significa «tirano emplumado»; el de la especie, «hermoso»."],
+ None,None,["Como los fósiles pasaron por un vendedor, no se conoce con certeza dónde se hallaron."],dino=True)
+
+add("polacanthus","Polacanthus","Dinosaurio acorazado",
+ [[2,"fosil","Fósil de Polacanthus en un museo."],[11,"interpretacion","Interpretación artística de Polacanthus."],[5,"otra","Restos fósiles de Polacanthus."]],
+ "Un anquilosaurio de 4 a 5 m, cubierto de placas y púas, de la isla de Wight, en Inglaterra.",
+ ["El reverendo William Fox lo halló a comienzos de 1865 en la costa de la isla de Wight.","Richard Owen lo nombró Polacanthus foxii.","Su nombre significa «muchas espinas».","Sus fósiles tienen entre 130 y 125 millones de años.","Se conocen pocos restos y su cráneo es poco conocido."],
+ None,T("Polacanthus",4,5),["No está claro si pertenece a los nodosáuridos o a un grupo propio."],dino=True)
+
+add("sauroposeidon","Sauroposeidon","Dinosaurio saurópodo gigante",
+ [[3,"fosil","Vértebra fósil del cuello de Sauroposeidon en una figura."],[6,"interpretacion","Interpretación artística de Sauroposeidon."],[5,"otra","Esquema de los huesos conocidos de Sauroposeidon."]],
+ "Un saurópodo gigante de cuello larguísimo de Norteamérica. Sus vértebras se tomaron al principio por madera petrificada.",
+ ["Se halló en 1994 en Oklahoma, y también hay restos en Wyoming y Texas.","Sus huesos parecían tan inesperados que primero se confundieron con madera petrificada.","Un estudio de 1999 reveló qué eran y se publicó en 2000.","Sus fósiles tienen entre 113 y 110 millones de años.","Fue uno de los últimos saurópodos norteamericanos antes de una ausencia de unos 40 millones de años."],
+ ["Por comparación con Brachiosaurus, su cabeza llegaría a unos 17 m de altura con el cuello estirado."],
+ T("Sauroposeidon",27,34),["Se conoce por restos incompletos; la altura y el peso son cálculos.","La foto de fósil es una figura de vértebra y no un hueso exhibido."],dino=True)
+
+add("tenontosaurus","Tenontosaurus","Dinosaurio ornitópodo",
+ [[0,"fosil","Esqueleto fósil montado de Tenontosaurus."],[9,"interpretacion","Interpretación artística de Tenontosaurus."],[1,"otra","Otro fósil de Tenontosaurus."]],
+ "Un herbívoro con cola larga y ancha reforzada por tendones óseos, común en el oeste de Norteamérica.",
+ ["Su primer fósil se halló en 1903 en Montana (EE. UU.); John Ostrom lo describió en 1970.","Se conocen dos especies, T. tilletti y T. dossi.","Su espalda y su cola estaban rigidizadas por una red de tendones osificados.","Sus fósiles tienen entre 115 y 108 millones de años.","Aparece asociado a restos de Deinonychus."],
+ None,None,None,dino=True)
+
+add("amargasaurus","Amargasaurus","Dinosaurio saurópodo",
+ [[4,"fosil","Esqueleto fósil montado de Amargasaurus."],[11,"interpretacion","Interpretación artística de Amargasaurus."],[3,"otra","Fósil de Amargasaurus en un museo."]],
+ "Un saurópodo pequeño para su grupo, con dos hileras de espinas altas en el cuello y la espalda.",
+ ["Su único esqueleto se halló en 1984 en la Formación La Amarga (Argentina) y se describió en 1991.","Tiene un esqueleto casi completo, con un cráneo fragmentario.","Sus fósiles tienen entre 130 y 120 millones de años.","Probablemente comía a media altura, cerca del suelo."],
+ ["Las espinas pudieron servir para exhibirse, pelear o defenderse; no se sabe si sostenían una vela."],
+ T("Amargasaurus",9,13),None,dino=True)
+
+add("eotyrannus","Eotyrannus","Dinosaurio tiranosauroide",
+ [[7,"interpretacion","Interpretación artística de Eotyrannus."],[5,"interpretacion","Otra interpretación artística de Eotyrannus."],[0,"otra","Imagen de Eotyrannus."]],
+ "Un tiranosaurio primitivo y de brazos largos de la isla de Wight, en Inglaterra. Su nombre significa «tirano del alba».",
+ ["Se halló en la Formación Wessex, en la costa suroeste de la isla de Wight.","En 1995 el coleccionista Gavin Leng llevó una garra a Steve Hutt, quien excavó el sitio.","Hutt y sus colegas lo describieron en 2001.","El ejemplar es de un joven o subadulto.","Sus fósiles tienen entre 132 y 121 millones de años según la base de datos."],
+ None,None,["No hay foto libre de un fósil; las imágenes son interpretaciones artísticas."],dino=True)
+
+guardar()

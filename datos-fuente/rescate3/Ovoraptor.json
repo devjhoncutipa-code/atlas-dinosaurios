@@ -1,0 +1,38 @@
+{
+ "nombre": "Ovoraptor",
+ "paginas": [
+  "en:Velociraptor",
+  "es:Velociraptor",
+  "fr:Velociraptor",
+  "zh:伶盜龍屬"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Velociraptor Wyoming Dinosaur Center.jpg",
+   "tipo": "fosil",
+   "ancho": 3611,
+   "alto": 2095,
+   "licencia": "CC BY 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Velociraptor_Wyoming_Dinosaur_Center.jpg/330px-Velociraptor_Wyoming_Dinosaur_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada es"
+  },
+  {
+   "archivo": "Velociraptor skeleton.jpg",
+   "tipo": "fosil",
+   "ancho": 2448,
+   "alto": 1831,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Velociraptor_skeleton.jpg/330px-Velociraptor_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Velociraptor skeleton white background.jpg",
+   "tipo": "fosil",
+   "ancho": 2448,
+   "alto": 1831,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Velociraptor_skeleton_white_background.jpg/330px-Velociraptor_skeleton_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada fr"
+  }
+ ]
+}

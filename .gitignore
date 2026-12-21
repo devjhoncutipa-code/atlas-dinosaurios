@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.log
+.env*
+auditoria/
+*.tmp
+_restos/
+# Material de trabajo pesado (hojas de contacto y miniaturas de candidatas): se puede volver a generar con scripts/mundo.mjs y scripts/extras.mjs
+datos-fuente/**/*-m/
+datos-fuente/**/*.jpg
+datos-fuente/**/*.jpeg
+datos-fuente/**/*.png
+datos-fuente/**/*.webp
+datos-fuente/**/*.tmp
+_logo/

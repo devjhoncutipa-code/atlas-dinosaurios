@@ -1,0 +1,105 @@
+{
+ "nombre": "Yulong",
+ "paginas": [
+  "en:Yulong",
+  "es:Yulong",
+  "de:Yulong",
+  "fr:Xian autonome naxi de Yulong",
+  "pt:Yulong mini",
+  "ru:Юлун",
+  "zh:豫龍屬",
+  "it:Yulong"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Yulong, Lijiang - China.jpg",
+   "tipo": "otra",
+   "ancho": 7595,
+   "alto": 3985,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Yulong%2C_Lijiang_-_China.jpg/330px-Yulong%2C_Lijiang_-_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada es"
+  },
+  {
+   "archivo": "Yulong mini Shanghai.jpg",
+   "tipo": "fosil",
+   "ancho": 5932,
+   "alto": 3654,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Yulong_mini_Shanghai.jpg/330px-Yulong_mini_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yulong 01.jpg",
+   "tipo": "interpretacion",
+   "ancho": 2592,
+   "alto": 1944,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Yulong_01.jpg/330px-Yulong_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong 10.jpg",
+   "tipo": "interpretacion",
+   "ancho": 2592,
+   "alto": 1944,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Yulong_10.jpg/330px-Yulong_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong 04.jpg",
+   "tipo": "interpretacion",
+   "ancho": 2592,
+   "alto": 1944,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Yulong_04.jpg/330px-Yulong_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong 06.jpg",
+   "tipo": "interpretacion",
+   "ancho": 2592,
+   "alto": 1944,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Yulong_06.jpg/330px-Yulong_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong TD.png",
+   "tipo": "interpretacion",
+   "ancho": 2400,
+   "alto": 1400,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Yulong_TD.png/330px-Yulong_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Yulong 02.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1944,
+   "alto": 2592,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yulong_02.jpg/330px-Yulong_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong 03.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1944,
+   "alto": 2592,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Yulong_03.jpg/330px-Yulong_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  },
+  {
+   "archivo": "Yulong 07.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1944,
+   "alto": 2592,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Yulong_07.jpg/330px-Yulong_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Yulong"
+  }
+ ]
+}

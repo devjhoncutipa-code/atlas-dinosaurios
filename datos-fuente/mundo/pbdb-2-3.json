@@ -1,0 +1,720 @@
+{
+ "iguanodon": {
+  "pbdb": 38749,
+  "autor": "Mantell 1825",
+  "desde": 154.8,
+  "hasta": 66,
+  "rango": "Kimmeridgian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 133,
+  "paises": [
+   "BE",
+   "DE",
+   "UK",
+   "PT",
+   "SD",
+   "ES",
+   "FR",
+   "US",
+   "IN",
+   "CN"
+  ]
+ },
+ "utahraptor": {
+  "pbdb": 54557,
+  "autor": "Kirkland et al. 1993",
+  "desde": 137.05,
+  "hasta": 132.6,
+  "rango": "Valanginian → ",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "US"
+  ]
+ },
+ "deinonychus": {
+  "pbdb": 38562,
+  "autor": "Ostrom 1969",
+  "desde": 143.1,
+  "hasta": 93.9,
+  "rango": "Berriasian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 47,
+  "paises": [
+   "US",
+   "BR"
+  ]
+ },
+ "acrocanthosaurus": {
+  "pbdb": 38597,
+  "autor": "Stovall and Langston 1950",
+  "desde": 121.4,
+  "hasta": 93.9,
+  "rango": "Aptian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "US"
+  ]
+ },
+ "spinosaurus": {
+  "pbdb": 38598,
+  "autor": "Stromer 1915",
+  "desde": 125.77,
+  "hasta": 72.2,
+  "rango": "Barremian → Campanian",
+  "rank": 5,
+  "ocurrencias": 44,
+  "paises": [
+   "EG",
+   "MA",
+   "NE",
+   "TN",
+   "KE",
+   "DZ"
+  ]
+ },
+ "baryonyx": {
+  "pbdb": 58891,
+  "autor": "Charig and Milner 1986",
+  "desde": 139.1,
+  "hasta": 110.1,
+  "rango": "Berriasian → Albian",
+  "rank": 5,
+  "ocurrencias": 12,
+  "paises": [
+   "UK",
+   "ES",
+   "PT",
+   "TN"
+  ]
+ },
+ "suchomimus": {
+  "pbdb": 53367,
+  "autor": "Sereno et al. 1998",
+  "desde": 121.4,
+  "hasta": 100.5,
+  "rango": "Aptian → Albian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "NE"
+  ]
+ },
+ "ouranosaurus": {
+  "pbdb": 38751,
+  "autor": "Taquet 1972",
+  "desde": 121.4,
+  "hasta": 66,
+  "rango": "Aptian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "TN",
+   "SD",
+   "CM",
+   "NE"
+  ]
+ },
+ "psittacosaurus": {
+  "pbdb": 38844,
+  "autor": "Osborn 1923",
+  "desde": 137.05,
+  "hasta": 100.5,
+  "rango": "Valanginian → Albian",
+  "rank": 5,
+  "ocurrencias": 70,
+  "paises": [
+   "CN",
+   "RU",
+   "MN",
+   "TH"
+  ]
+ },
+ "sinosauropteryx": {
+  "pbdb": 54548,
+  "autor": "Ji and Ji 1996",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "CN"
+  ]
+ },
+ "microraptor": {
+  "pbdb": 68238,
+  "autor": "Xu et al. 2000",
+  "desde": 121.4,
+  "hasta": 113.2,
+  "rango": "Aptian → ",
+  "rank": 5,
+  "ocurrencias": 10,
+  "paises": [
+   "CN"
+  ]
+ },
+ "caudipteryx": {
+  "pbdb": 66065,
+  "autor": "Ji et al. 1998",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "yutyrannus": {
+  "pbdb": 230946,
+  "autor": "Xu et al. 2012",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "polacanthus": {
+  "pbdb": 52784,
+  "autor": "Fox 1866",
+  "desde": 139.1,
+  "hasta": 100.5,
+  "rango": "Berriasian → Albian",
+  "rank": 5,
+  "ocurrencias": 16,
+  "paises": [
+   "UK",
+   "ES"
+  ]
+ },
+ "sauroposeidon": {
+  "pbdb": 66616,
+  "autor": "Wedel et al. 2000",
+  "desde": 121.4,
+  "hasta": 93.9,
+  "rango": "Aptian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "US"
+  ]
+ },
+ "tenontosaurus": {
+  "pbdb": 38741,
+  "autor": "Ostrom 1970",
+  "desde": 121.4,
+  "hasta": 93.9,
+  "rango": "Aptian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 83,
+  "paises": [
+   "US"
+  ]
+ },
+ "amargasaurus": {
+  "pbdb": 53960,
+  "autor": "Bonaparte 1984",
+  "desde": 125.77,
+  "hasta": 121.4,
+  "rango": "Barremian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "AR"
+  ]
+ },
+ "eotyrannus": {
+  "pbdb": 68315,
+  "autor": "Hutt et al. 2001",
+  "desde": 132.6,
+  "hasta": 121.4,
+  "rango": "Hauterivian → Barremian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "UK"
+  ]
+ },
+ "concavenator": {
+  "pbdb": 170753,
+  "autor": "Ortega et al. 2010",
+  "desde": 125.77,
+  "hasta": 121.4,
+  "rango": "Barremian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "ES"
+  ]
+ },
+ "altirhinus": {
+  "pbdb": 58902,
+  "autor": "Norman 1998",
+  "desde": 110.1,
+  "hasta": 100.5,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "MN"
+  ]
+ },
+ "muttaburrasaurus": {
+  "pbdb": 38750,
+  "autor": "Bartholomai and Molnar 1981",
+  "desde": 106.3,
+  "hasta": 93.9,
+  "rango": "Albian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "AU"
+  ]
+ },
+ "leaellynasaura": {
+  "pbdb": 57101,
+  "autor": "Rich and Vickers-Rich 1989",
+  "desde": 113.2,
+  "hasta": 110.1,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "AU"
+  ]
+ },
+ "australovenator": {
+  "pbdb": 148972,
+  "autor": "Hocknull et al. 2009",
+  "desde": 125.77,
+  "hasta": 89.8,
+  "rango": "Barremian → Turonian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "AU"
+  ]
+ },
+ "fukuiraptor": {
+  "pbdb": 66356,
+  "autor": "Azuma and Currie 2000",
+  "desde": 132.6,
+  "hasta": 113.2,
+  "rango": "Hauterivian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "JP"
+  ]
+ },
+ "beipiaosaurus": {
+  "pbdb": 68240,
+  "autor": "Xu et al. 1999",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "sinornithosaurus": {
+  "pbdb": 68204,
+  "autor": "Xu et al. 1999",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "CN"
+  ]
+ },
+ "dilong": {
+  "pbdb": 58835,
+  "autor": "Xu et al. 2004",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "archaeoceratops": {
+  "pbdb": 55575,
+  "autor": "Dong and Azuma 1997",
+  "desde": 121.4,
+  "hasta": 110.1,
+  "rango": "Aptian → Albian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "CN"
+  ]
+ },
+ "hypsilophodon": {
+  "pbdb": 38736,
+  "autor": "Huxley 1870",
+  "desde": 154.8,
+  "hasta": 119.57,
+  "rango": "Kimmeridgian → Aptian",
+  "rank": 5,
+  "ocurrencias": 10,
+  "paises": [
+   "UK",
+   "ES",
+   "RO",
+   "JP",
+   "PT"
+  ]
+ },
+ "mantellisaurus": {
+  "pbdb": 104634,
+  "autor": "Paul 2007",
+  "desde": 143.1,
+  "hasta": 119.57,
+  "rango": "Berriasian → Aptian",
+  "rank": 5,
+  "ocurrencias": 17,
+  "paises": [
+   "DE",
+   "UK",
+   "FR",
+   "ES",
+   "BE",
+   "PT",
+   "RO"
+  ]
+ },
+ "gastonia": {
+  "pbdb": 63700,
+  "autor": "Kirkland 1998",
+  "desde": 137.05,
+  "hasta": 100.5,
+  "rango": "Valanginian → Albian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "US"
+  ]
+ },
+ "sauropelta": {
+  "pbdb": 38827,
+  "autor": "Ostrom 1970",
+  "desde": 121.4,
+  "hasta": 93.9,
+  "rango": "Aptian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 34,
+  "paises": [
+   "US"
+  ]
+ },
+ "nigersaurus": {
+  "pbdb": 57366,
+  "autor": "Sereno et al. 1999",
+  "desde": 121.4,
+  "hasta": 100.5,
+  "rango": "Aptian → Albian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "NE"
+  ]
+ },
+ "liaoceratops": {
+  "pbdb": 55581,
+  "autor": "Xu et al. 2002",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "jeholosaurus": {
+  "pbdb": 68236,
+  "autor": "Xu et al. 2000",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "protarchaeopteryx": {
+  "pbdb": 66067,
+  "autor": "Ji and Ji 1997",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "pelorosaurus": {
+  "pbdb": 38678,
+  "autor": "Mantell 1850",
+  "desde": 145.06,
+  "hasta": 110.1,
+  "rango": "Tithonian → Albian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "FR",
+   "UK"
+  ]
+ },
+ "liaoningosaurus": {
+  "pbdb": 68244,
+  "autor": "Xu et al. 2001",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "cedarosaurus": {
+  "pbdb": 64905,
+  "autor": "Tidwell et al. 1999",
+  "desde": 137.05,
+  "hasta": 110.1,
+  "rango": "Valanginian → Albian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "US"
+  ]
+ },
+ "animantarx": {
+  "pbdb": 63698,
+  "autor": "Carpenter et al. 1999",
+  "desde": 121.4,
+  "hasta": 100.5,
+  "rango": "Aptian → Albian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "US"
+  ]
+ },
+ "sinocalliopteryx": {
+  "pbdb": 98810,
+  "autor": "Ji et al. 2007",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "zhenyuanlong": {
+  "pbdb": 372130,
+  "autor": "Lü and Brusatte 2015",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "falcarius": {
+  "pbdb": 65779,
+  "autor": "Kirkland et al. 2005",
+  "desde": 143.1,
+  "hasta": 132.6,
+  "rango": "Berriasian → Valanginian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "US"
+  ]
+ },
+ "auroraceratops": {
+  "pbdb": 94031,
+  "autor": "You et al. 2005",
+  "desde": 113.2,
+  "hasta": 110.1,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "kunbarrasaurus": {
+  "pbdb": 371997,
+  "autor": "Leahey et al. 2015",
+  "desde": 106.3,
+  "hasta": 100.5,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "AU"
+  ]
+ },
+ "tupandactylus": {
+  "pbdb": 163702,
+  "autor": "Kellner and Campos 2007",
+  "desde": 119.57,
+  "hasta": 113.2,
+  "rango": "Aptian → ",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "BR"
+  ]
+ },
+ "kronosaurus": {
+  "pbdb": 36482,
+  "autor": "Longman 1924",
+  "desde": 121.4,
+  "hasta": 100.5,
+  "rango": "Aptian → Albian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "AU",
+   "CO"
+  ]
+ },
+ "sarcosuchus": {
+  "pbdb": 36607,
+  "autor": "de Broin and Taquet 1966",
+  "desde": 137.05,
+  "hasta": 93.9,
+  "rango": "Valanginian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 17,
+  "paises": [
+   "DZ",
+   "TN",
+   "MA",
+   "NE",
+   "BR",
+   "ML"
+  ]
+ },
+ "kaprosuchus": {
+  "pbdb": 157806,
+  "autor": "Sereno and Larsson 2009",
+  "desde": 100.5,
+  "hasta": 93.9,
+  "rango": "Cenomanian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "NE"
+  ]
+ },
+ "repenomamus": {
+  "pbdb": 67605,
+  "autor": "Li et al. 2000",
+  "desde": 125.77,
+  "hasta": 119.57,
+  "rango": "Barremian → Aptian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "xiphactinus": {
+  "pbdb": 35308,
+  "autor": "Leidy 1870",
+  "desde": 121.4,
+  "hasta": 66,
+  "rango": "Aptian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 62,
+  "paises": [
+   "US",
+   "CA",
+   "VE",
+   "DE"
+  ]
+ },
+ "cretoxyrhina": {
+  "pbdb": 34609,
+  "autor": "Glikman 1958",
+  "desde": 121.4,
+  "hasta": 66,
+  "rango": "Aptian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 197,
+  "paises": [
+   "US",
+   "RU",
+   "JO",
+   "SE",
+   "CA",
+   "BR",
+   "FR",
+   "KZ",
+   "DE",
+   "CG",
+   "UK",
+   "PL",
+   "VE",
+   "UA",
+   "IT",
+   "AU",
+   "IL",
+   "AO",
+   "BE",
+   "CD",
+   "MX",
+   "ES",
+   "JP"
+  ]
+ },
+ "archaefructus": {
+  "pbdb": 52852,
+  "autor": "Sun et al. 1998",
+  "desde": 125.77,
+  "hasta": 121.4,
+  "rango": "Barremian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "CN"
+  ]
+ },
+ "cycadeoidea": {
+  "pbdb": 56270,
+  "autor": "Buckland 1828",
+  "desde": 241.464,
+  "hasta": 93.9,
+  "rango": "Ladinian → Cenomanian",
+  "rank": 5,
+  "ocurrencias": 42,
+  "paises": [
+   "FR",
+   "IT",
+   "UA",
+   "US"
+  ]
+ }
+}

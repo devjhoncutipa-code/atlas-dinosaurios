@@ -1,0 +1,24 @@
+{
+ "nombre": "Dracopelta",
+ "paginas": [
+  "en:Dracopelta",
+  "es:Dracopelta zbyszewskii",
+  "de:Dracopelta",
+  "fr:Dracopelta",
+  "ru:Дракопельта",
+  "zh:龍冑龍屬",
+  "it:Dracopelta zbyszewskii",
+  "pl:Drakopelta"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  }
+ ]
+}

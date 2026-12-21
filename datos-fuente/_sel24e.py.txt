@@ -1,0 +1,81 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("alamosaurus","Alamosaurus","Dinosaurio saurópodo titanosaurio",
+ [[1,"fosil","Vértebras fósiles del cuello de Alamosaurus en un museo."],[9,"interpretacion","Interpretación artística de Alamosaurus."],[3,"otra","Hueso fósil de Alamosaurus con una escala."]],
+ "Un titanosaurio de unos 26 m del suroeste de Norteamérica, de los pocos saurópodos del continente tras una ausencia de casi 30 millones de años.",
+ ["Su nombre significa «lagarto de Ojo Alamo» (Nuevo México).","Sus fósiles son del Maastrichtiense, al final del Cretácico, y vienen del suroeste de EE. UU.","Pudo pesar de 30 a 35 toneladas, y algunos huesos aislados sugieren ejemplares aún mayores.","Probablemente llegó a Norteamérica desde Sudamérica o Asia."],
+ None,T("Alamosaurus",26,26.5),["Los ejemplares gigantes se deducen de huesos sueltos, no de esqueletos completos."],dino=True)
+
+add("saltasaurus","Saltasaurus","Dinosaurio saurópodo acorazado",
+ [[0,"fosil","Osteodermos fósiles de Saltasaurus en una exposición."],[6,"interpretacion","Interpretación artística de Saltasaurus."],[1,"otra","Esquema de vértebras de saltasáuridos."]],
+ "Un saurópodo pequeño de Argentina, de cuello corto, y el primero conocido con placas óseas en la piel.",
+ ["José Bonaparte, Martín Vince y Juan Leal excavaron los fósiles entre 1975 y 1977 en la estancia El Brete (Salta).","Bonaparte y Jaime Powell lo describieron en 1980.","Su nombre viene de la provincia de Salta; el de la especie, «protegido por pequeñas placas».","Esas pequeñas placas se llaman osteodermos y luego se hallaron en otros titanosaurios."],
+ None,None,None,dino=True)
+
+add("dreadnoughtus","Dreadnoughtus","Dinosaurio saurópodo titanosaurio gigante",
+ [[3,"fosil","Vértebras de la cola de Dreadnoughtus en una figura."],[6,"interpretacion","Interpretación artística: reconstrucción del esqueleto de Dreadnoughtus."],[0,"otra","Esquema del esqueleto de Dreadnoughtus."]],
+ "Un titanosaurio de unos 26 m y hasta 49 toneladas, de Santa Cruz (Argentina). Su nombre significa «no teme a nada».",
+ ["Se conoce por dos esqueletos parciales de la Formación Cerro Fortaleza.","Sus fósiles tienen unos 76 a 70 millones de años.","Kenneth Lacovara, de la Universidad Drexel, lo halló y lo nombró.","Es uno de los vertebrados terrestres más grandes conocidos con restos razonablemente completos."],
+ None,T("Dreadnoughtus",26,26.1),["El ejemplar principal es joven; no se conoce el tamaño adulto.","No hay una foto limpia del fósil sin personas; se usó una figura y un esquema."],dino=True)
+
+add("rapetosaurus","Rapetosaurus","Dinosaurio saurópodo titanosaurio",
+ [[1,"fosil","Esqueleto fósil montado de Rapetosaurus."],[10,"interpretacion","Interpretación artística de Rapetosaurus."],[4,"otra","Cráneo fósil de Rapetosaurus."]],
+ "Un titanosaurio de Madagascar, de unos 15 m de adulto, con cabeza de diplodócido y dientes finos como lápices.",
+ ["Sus fósiles tienen entre 70 y 66 millones de años.","Se conoce una sola especie, R. krausei.","Era mediano para un titanosaurio: un joven medía 8 m y un adulto sería el doble.","Tenía las fosas nasales en lo alto del cráneo y dientes para arrancar hojas, no para masticar."],
+ None,T("Rapetosaurus",15,15.1),None,dino=True)
+
+add("opisthocoelicaudia","Opisthocoelicaudia","Dinosaurio saurópodo",
+ [[0,"fosil","Esqueleto fósil montado de Opisthocoelicaudia."],[5,"interpretacion","Interpretación artística de Opisthocoelicaudia."],[2,"otra","Pelvis fósil de Opisthocoelicaudia."]],
+ "Un saurópodo de unos 11 a 13 m del desierto de Gobi, conocido por un esqueleto casi completo sin cabeza ni cuello.",
+ ["Científicos polacos y mongoles lo hallaron en 1965; es de los saurópodos del Cretácico tardío mejor conocidos.","Marcas de dientes en el esqueleto indican que carnívoros grandes comieron el cadáver y quizá se llevaron las partes que faltan.","Solo se conocen otros dos ejemplares, mucho menos completos.","Su nombre significa «cola con cavidad posterior», por sus vértebras de la cola."],
+ None,T("Opisthocoelicaudia",11.4,13),None,dino=True)
+
+add("futalognkosaurus","Futalognkosaurus","Dinosaurio saurópodo titanosaurio gigante",
+ [[3,"fosil","Vértebras fósiles de Futalognkosaurus."],[11,"interpretacion","Interpretación artística de Futalognkosaurus."],[1,"otra","Fósil de Futalognkosaurus en el sitio de excavación."]],
+ "Un titanosaurio gigante de Neuquén, en la Patagonia. Su nombre significa «lagarto jefe gigante» en mapuche.",
+ ["Los fósiles se hallaron en 2000 en la provincia de Neuquén y se describieron en 2007.","Vienen de la Formación Portezuelo, del Coniaciense, de hace 93,5 a 85,8 millones de años.","El ejemplar principal estaba en el borde de un río; peces y fósiles de hojas sugieren un clima tropical cálido.","El cadáver pudo desviar el cauce del río."],
+ None,None,None,dino=True)
+
+add("hesperornis","Hesperornis","Ave marina sin vuelo",
+ [[3,"fosil","Esqueleto fósil de Hesperornis en un museo."],[10,"interpretacion","Interpretación artística antigua de Hesperornis."],[1,"otra","Esqueleto de Hesperornis en una vitrina."]],
+ "Un ave marina parecida a un cormorán, de 1,5 a 2 m, casi sin alas, que nadaba con sus fuertes patas.",
+ ["Los fósiles vienen de calizas marinas de Kansas y lutitas de Canadá, de la edad Campaniense.","O. C. Marsh la estudió a fines del siglo XIX, en la «Guerra de los huesos».","Se reconocen nueve especies: ocho de Norteamérica y una de Rusia.","Pesaba unos 10,6 kg."],
+ None,T("Hesperornis",1.5,2),None,dino=True)
+
+add("ichthyornis","Ichthyornis","Ave marina con dientes",
+ [[3,"fosil","Cráneo fósil de Ichthyornis con dientes."],[8,"interpretacion","Interpretación artística de Ichthyornis."],[7,"otra","Dibujo antiguo del esqueleto de Ichthyornis."]],
+ "Un ave marina con dientes, parecida a una gaviota. Fue la primera ave prehistórica hallada con dientes.",
+ ["Sus fósiles vienen de las calizas del Mar Interior Occidental: Alberta, Alabama, Kansas, Nuevo México, Saskatchewan y Texas.","Su nombre significa «ave pez», por sus vértebras.","Charles Darwin destacó su importancia para la teoría de la evolución.","Es de las pocas aves del Mesozoico conocidas por muchos ejemplares."],
+ None,None,None,dino=True)
+
+add("dakotaraptor","Dakotaraptor","Dinosaurio dromeosáurido",
+ [[3,"fosil","Esqueleto fósil montado de Dakotaraptor."],[4,"otra","Garra fósil atribuida a Dakotaraptor."]],
+ "Uno de los dromeosáuridos más grandes, de 4,4 a 6 m, de Dakota del Sur. Quizá fue de los últimos de su familia.",
+ ["Sus restos vienen de la Formación Hell Creek, del Maastrichtiense, justo antes de la extinción.","D. steini se halló en un yacimiento con varias especies.","Pesaba entre 220 y 350 kg.","Su nombre significa «ladrón de Dakota»."],
+ None,T("Dakotaraptor",4.35,6),["Partes del ejemplar tipo resultaron ser de tortugas; el material está en una colección privada y no se puede reestudiar.","Su clasificación como dromeosáurido se discute.","Solo hay dos imágenes libres y ninguna interpretación artística."],dino=True)
+
+add("zuul","Zuul","Dinosaurio anquilosáurido",
+ [[4,"fosil","Fósil de Zuul con su coraza."],[8,"interpretacion","Interpretación artística de Zuul."],[0,"otra","Esqueleto fósil montado de Zuul."]],
+ "Un anquilosaurio de Montana con el cráneo y la cola con maza completos, además de piel y queratina conservadas.",
+ ["Se halló en 2014 cerca de Havre (Montana), cuando una pala mecánica topó con una maza de cola.","El esqueleto estaba casi completo y boca arriba; se sacó en dos bloques, uno de más de 15 toneladas.","Es el anquilosaurino conocido con el cráneo y la maza completos.","Conservó osteodermos, queratina y restos de piel.","Es de la Formación Judith River, del Campaniense."],
+ None,None,None,dino=True,wiki="Zuul_crurivastator",wt="Zuul")
+
+add("carcharodontosaurus","Carcharodontosaurus","Dinosaurio carcarodontosáurido gigante",
+ [[3,"fosil","Cráneo fósil de Carcharodontosaurus."],[8,"interpretacion","Interpretación artística de Carcharodontosaurus."],[5,"otra","Cráneo fósil de Carcharodontosaurus en un museo."]],
+ "Un carnívoro gigante del norte de África con dientes como los de un tiburón. Su nombre significa «lagarto de dientes de tiburón».",
+ ["Depéret y Savornin lo describieron en 1925 como Megalosaurus saharicus, con dos dientes de Argelia.","Ernst Stromer fundó el género en 1931 con un esqueleto parcial hallado en Egipto en 1914.","Ese esqueleto se destruyó en la Segunda Guerra Mundial y en 2025 se lo redescribió como otro género, Tameryraptor.","En 1995 se halló un cráneo grande atribuido a la especie.","Sus fósiles tienen entre 100 y 94 millones de años."],
+ None,None,["Aquí se pone en el Cretácico tardío porque Wikipedia lo ubica en el Cenomaniense; la base de datos da un rango muy amplio."],dino=True)
+
+add("giganotosaurus","Giganotosaurus","Dinosaurio carcarodontosáurido gigante",
+ [[5,"fosil","Esqueleto fósil montado de Giganotosaurus."],[1,"otra","Cráneo fósil de Giganotosaurus."],[4,"otra","Cráneo y esqueleto de Giganotosaurus en una exposición."]],
+ "Uno de los mayores carnívoros terrestres, de entre 12 y 13 m, de la Patagonia argentina.",
+ ["El ejemplar tipo se halló en 1993 en la Formación Candeleros (Argentina) y está completo en casi un 70 %.","Se nombró en 1995 como Giganotosaurus carolinii, en honor a su descubridor, Rubén Carolini.","Su nombre significa «lagarto gigante del sur».","Sus fósiles tienen entre 111 y 106 millones de años, del Albiense.","Su tamaño exacto es difícil de saber porque el esqueleto no está completo."],
+ None,T("Giganotosaurus",12,13),["Es del Albiense, Cretácico temprano; se hizo aquí porque se dejó fuera de la 2.3.","No hay interpretación artística libre elegida."],dino=True,periodo="Cretácico temprano")
+
+add("patagotitan","Patagotitan","Dinosaurio saurópodo titanosaurio gigante",
+ [[4,"fosil","Esqueleto fósil montado de Patagotitan."],[11,"interpretacion","Interpretación artística de Patagotitan."],[5,"otra","Esqueleto fósil de Patagotitan en una exposición."]],
+ "Uno de los dinosaurios más grandes que se conocen, de la Patagonia argentina: de 31 a 37 m, según el cálculo.",
+ ["Se conoce por al menos seis individuos jóvenes adultos de la Formación Cerro Barcino (Chubut).","Se anunció en 2014 y lo nombró en 2017 José Carballido y su equipo.","Las primeras cifras daban 37 m y 69 toneladas; luego se revisaron a unos 31 m y de 50 a 60 toneladas.","Es de la edad Albiense, del Cretácico temprano."],
+ None,T("Patagotitan",31,37),["Las cifras de tamaño cambiaron al revisarse.","Se hizo aquí porque se dejó fuera de la 2.3."],dino=True,periodo="Cretácico temprano")
+
+guardar()

@@ -1,0 +1,32 @@
+{
+ "nombre": "Muyelensaurus",
+ "paginas": [
+  "en:Muyelensaurus",
+  "es:Muyelensaurus pecheni",
+  "de:Muyelensaurus",
+  "fr:Muyelensaurus",
+  "zh:穆耶伦龙属",
+  "it:Muyelensaurus pecheni",
+  "pl:Mujelenzaur"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Barapasaurus1.jpg",
+   "tipo": "interpretacion",
+   "ancho": 2000,
+   "alto": 993,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Barapasaurus1.jpg/330px-Barapasaurus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  },
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  }
+ ]
+}

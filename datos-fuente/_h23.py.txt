@@ -1,0 +1,20 @@
+import json
+P=json.load(open('datos-fuente/mundo/pbdb-2-3.json',encoding='utf8'))
+def T(n,a,b,u="m"): return {"min":a,"max":b,"unidad":u,"fuente":{"titulo":f"Wikipedia: {n}","url":f"https://en.wikipedia.org/wiki/{n.split(' ')[0]}"}}
+E=[]
+def add(id,nombre,grupo,imgs,resumen,sabido,supuesto=None,tamano=None,sin=None,dino=False,wiki=None,wt=None,periodo="Cretácico temprano"):
+    p=P[id]
+    d={"id":id,"nombre":nombre,"periodo":periodo,"autor":p.get("autor",""),"wiki":wiki or nombre,"grupo":grupo,"imagenes":imgs,"resumen":resumen,"sabido":sabido}
+    if wt: d["wikiTitulo"]=wt
+    if dino: d["dino"]=True
+    if supuesto: d["supuesto"]=supuesto
+    if tamano: d["tamano"]=tamano
+    if sin: d["sinConfirmar"]=sin
+    d.update({"desde":p["desde"],"hasta":p["hasta"],"paises":[("GB" if c=="UK" else c) for c in p["paises"]],"pbdb":p["pbdb"]})
+    E.append(d)
+def guardar():
+    old=json.load(open('datos-fuente/mundo-seleccion.json',encoding='utf8'))
+    ids={e['id'] for e in E}
+    old=[x for x in old if x['id'] not in ids]
+    json.dump(old+E,open('datos-fuente/mundo-seleccion.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=1)
+    print(len(old+E),len(E))

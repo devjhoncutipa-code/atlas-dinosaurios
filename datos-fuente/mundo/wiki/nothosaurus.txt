@@ -1,0 +1,37 @@
+Nothosaurus ('false lizard', from the Ancient Greek νόθος, nothos, 'illegitimate' and σαῦρος, sauros, 'lizard') is an extinct genus of sauropterygian reptile from the Triassic period, approximately 245–228 million years ago, with fossils being distributed throughout the former Tethys Ocean, from North Africa and Europe to China. It is the best known member of the nothosaur order.
+
+
+== Description ==
+ 
+
+Nothosaurus was a semi-oceanic animal which most likely had a lifestyle similar to that of today's seals. It was about 4 metres (13 ft), with long, webbed toes and possibly a fin on its tail. However, some species such as N. zhangi and N. giganteus were larger, up to 5–7 metres (16–23 ft). When swimming, Nothosaurus would use its tail, legs, and webbed feet to propel and steer it through the water. The skull was broad and flat, with long jaws, lined with needle teeth, it probably caught fish and other marine creatures. Trackways attributed, partly by process of elimination, to a nothosaur that was reported from Yunnan, China in June 2014, were interpreted as the paddle impressions left as the animals dug into soft seabed with rowing motions of their paddles, churning up hidden benthic creatures that they snapped up. Once caught, few animals would be able to shake themselves free from the mouth of Nothosaurus.
+
+In many respects its body structure resembled that of the much later plesiosaurs, but it was not as well adapted to an aquatic environment. It is thought that one branch of the nothosaurs may have evolved into pliosaurs such as Liopleurodon, a short-necked plesiosaur that grew up to 6.4 metres (21 ft), and the long-necked Cryptoclidus, a fish eater with a neck as long as 1.3 metres (4.3 ft).
+
+
+== Species ==
+
+There are nearly a dozen known species of Nothosaurus. The type species is N. mirabilis, named in 1834 from the Germanic Muschelkalk. Other species include N. giganteus (previously known as Paranothosaurus) from Osnabrück, Germany; N. juvenilis, also from Germany; N. edingerae from the Upper Muschelkalk and Lower Keuper; N. haasi and N. tchernovi from Makhtesh Ramon, Israel; N. cymatosauroides from the Spanish Muschelkalk; N. jagisteus from the Upper Muschelkalk of Hohenlohe, Germany; and N. youngi, N. yangjuanensis (and its junior synonym N. rostellatus) and the recently named N. zhangi from Guizhou, China. Several species have been described from the Lower Muschelkalk in Winterswijk, the Netherlands, including N. marchicus (and its junior synonym N. winterswijkensis) and N. winkelhorsti. Recently, the long considered lost type material of N. schimperi Meyer, 1842 from the Lower Muschelkalk of Soultz-les-Bains, Alsace, France, has been rediscovered and a lectotype has been designated.
+Klein and Albers (2009) conducted a phylogenetic analysis, but did not test the monophyly of Nothosaurus, as other nothosaurids were not included in their analysis.
+
+Several other species have been named but are now generally considered invalid. One such species, N. procerus, is now considered a junior subjective synonym of N. marchicus. Other species now considered junior synonyms of N. marchicus include N. crassus, N. oldenburgi, N. raabi, N. schroderi, N. venustus and the recently named N. winterswijkensis. Junior synonyms of  N. giganteus, the second largest Nothosaurus species, include N. andriani, N. angustifronis, N. aduncidens, N. baruthicus and N. chelydrops.
+A species level phylogenetic analysis of Nothosauridae was performed by Liu et al. (2014), and included all known valid species of the family and Nothosaurus apart from Lariosaurus stensioi (type of Micronothosaurus), Nothosaurus cymatosauroides, and Ceresiosaurus lanzi. Due to the inclusion of other nothosaurids other than Nothosaurus, the monophyly of Nothosaurus was tested for the first time. The analysis found both Lariosaurus and Nothosaurus to be polyphyletic in regard to each other and all the other genera of the family, making a systematic revision of these two genera necessary. Below, their results are shown with type species of named nothosaurid genera noted. Later, in 2017, the species N. juvenilis, N. youngi, and N. winkelhorsti were formally moved to Lariosaurus.
+
+
+== Palaeobiology ==
+
+
+=== Distribution and paleoenvironment ===
+Nothosaurus was a primarily coastal genus that inhabited shallow marine environments around the Paleo-Tethys Ocean. In Europe, Nothosaurus has historically been noted to be very rare in formations from the Alpine arch, such as the Besano Formation, which has produced only a single complete Nothosaurus skeleton, in contrast to more abundant remains of placodonts and pachypleurosaurs. The primary exception to this trend is the Swiss S-charl Formation, where nothosaurs are locally abundant, although the reptile remains there are also believed to have been carcasses carried into a depositional basin from elsewhere by currents rather than representing the paleoenvironment's native fauna. In contrast, fossil-bearing strata further north, such the German Muschelkalk and sites in the Bohemian Massif, contain much larger quantities of Nothosaurus remains. A 2026 analysis of the S-charl nothosaur fossils interpreted this to reflect local environmental differences and habitat preferences. The German areas were deposited in open, well-oxygenated coastal settings, while the Alpine formations were formed in a number of isolated basins and lagoon environments. Consequently, nothosaurs seem to have preferred areas of more open water along coastlines, while avoiding both deeper oceanic environments, which were primarily inhabited by pistosaurs and ichthyosaurs, and isolated side basins, where pachypleurosaurs appear to have been more common.
+Environmental preferences also appear to have differed across species. Nothosaurus giganteus, one of the largest species, was also among the most widely distributed, having been recovered from Alpine, German, Iberian, and potentially Negev sites, suggesting more migratory habits and a preference for more open marine environments. In contrast, the remains of smaller species are usually found in smaller, more restricted ranges within particular basins. Additionally, a common pattern of nothosaur distribution consists of a large-bodied species and a small-bodied species coexisting within a common area, such as an unnamed large species and the small-bodied Nothosaurus marchicus in the Lower Muschelkalk, the large N. giganteus and an unnamed small species in the S-charl area, the large N. tchernovi and small N. haasi in the Levant, or the large N. zhangi and small N. luopingensis in the Louping Biota, indicating the presence of a widespread pattern of niche partitioning among different Nothosaurus species through different dietary requirements and microhabitat preferences. In other areas, Nothosaurus coexisted in a similar manner with the smaller nothosaur genus Lariosaurus.
+
+
+=== Life history ===
+Nothosaurus had a high degree of developmental plasticity. Seven specimens in a studied sample of twenty-four Nothosaurus showed evidence of vivipary. Vivipary may have been an adaptation for increasing survival early in an individual's life history to compensate for high mortality ates at later life stages.
+
+
+== References ==
+Parker, Steve. Dinosaurus: the complete guide to dinosaurs. Firefly Books Inc, 2003. Pg. 384
+
+
+== General references ==

@@ -1,0 +1,85 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("tyrannosaurus","Tyrannosaurus","Dinosaurio carnívoro gigante",
+ [[1,"fosil","Esqueleto fósil montado de Tyrannosaurus rex en un museo."],[10,"interpretacion","Interpretación artística de Tyrannosaurus rex."],[7,"otra","Corte de un hueso fósil de Tyrannosaurus rex."]],
+ "El «rey de los lagartos tiranos»: un depredador de más de 12 m con una cabeza enorme y brazos cortos pero muy fuertes.",
+ ["Sus fósiles se hallaron en el oeste de Norteamérica, en rocas de hace 69 a 66 millones de años, del final del Cretácico.","Fue de los últimos dinosaurios no aviares antes de la extinción de hace 66 millones de años.","El esqueleto más completo mide entre 12,3 y 12,4 m; las estimaciones modernas dicen que pudo pasar de 13 m.","Tenía las patas traseras potentes y brazos cortos con dos dedos con garra.","Su rango de distribución fue más amplio que el de otros tiranosáuridos."],
+ None,T("Tyrannosaurus",12.3,13),["Wikipedia indica que algunos restos aislados podrían ser más antiguos, de mediados del Campaniense."],dino=True)
+
+add("triceratops","Triceratops","Dinosaurio ceratopsio",
+ [[1,"fosil","Esqueleto fósil montado de Triceratops en un museo."],[12,"interpretacion","Interpretación artística antigua de Triceratops frente a un tiranosaurio."],[3,"otra","Cráneo fósil de Triceratops con sus cuernos y su gola."]],
+ "Un herbívoro de 8 a 9 m con tres cuernos y una gran gola ósea, uno de los dinosaurios más conocidos.",
+ ["Sus fósiles vienen del oeste de Norteamérica y tienen entre 69 y 66 millones de años.","Su nombre significa «cara de tres cuernos».","Pudo pesar de 6 a 10 toneladas, comparable a un rinoceronte en el aspecto de su cuerpo.","Fue de los últimos dinosaurios no aviares que se conocen.","Convivió con Tyrannosaurus, que probablemente lo cazaba."],
+ ["Se ha discutido mucho si la gola y los cuernos servían para defensa, para exhibirse o para reconocerse."],
+ T("Triceratops",8,9),None,dino=True)
+
+add("velociraptor","Velociraptor","Dinosaurio dromeosáurido",
+ [[3,"fosil","Esqueleto fósil montado de Velociraptor."],[12,"interpretacion","Interpretación artística de Velociraptor con plumas."],[7,"otra","Cráneo fósil de Velociraptor."]],
+ "Un dromeosáurido pequeño, de 1,5 a 2 m y menos de 20 kg, emplumado, con una garra en hoz en cada pie. Mucho más chico que el de las películas.",
+ ["La especie V. mongoliensis se describió en 1924 con fósiles de la Formación Djadochta (Mongolia).","Sus fósiles tienen entre 75 y 71 millones de años.","Tenía un cráneo largo y bajo con el hocico levantado.","Era un carnívoro de dos patas, emplumado, con una cola larga.","Se reconocen cuatro especies; dos se describieron en 2026."],
+ ["Se cree que la garra de hoz servía para sujetar a las presas."],
+ T("Velociraptor",1.5,2.07),["La relación entre especies sigue cambiando; las dos últimas son muy recientes."],dino=True)
+
+add("ankylosaurus","Ankylosaurus","Dinosaurio acorazado",
+ [[5,"fosil","Cráneo fósil de Ankylosaurus en un museo."],[2,"interpretacion","Interpretación artística: dibujo lineal oficial de Ankylosaurus."],[1,"otra","Maza fósil de la cola de Ankylosaurus."]],
+ "Quizá el anquilosaurio más grande: de 6 a 8 m, acorazado y con una maza ósea en la cola.",
+ ["Barnum Brown lo nombró en 1908.","Sus fósiles vienen del oeste de Norteamérica y tienen entre 70 y 66 millones de años.","Su nombre significa «lagarto fusionado» o «curvado»; la especie, «gran vientre».","Se han hallado pocos ejemplares y nunca un esqueleto completo.","Tenía un cráneo ancho y bajo con cuatro cuernos y las fosas nasales a los lados."],
+ None,T("Ankylosaurus",6,8),None,dino=True)
+
+add("parasaurolophus","Parasaurolophus","Dinosaurio hadrosáurido con cresta",
+ [[0,"fosil","Esqueleto fósil de Parasaurolophus en una losa."],[11,"interpretacion","Interpretación artística de Parasaurolophus."],[3,"otra","Cráneo fósil de Parasaurolophus con su larga cresta."]],
+ "Un hadrosáurido de más de 9 m con una larga cresta curva en la cabeza, formada por tubos huecos.",
+ ["William Parks lo describió en 1922 con un cráneo y un esqueleto parcial hallados en Alberta (Canadá).","Se conocen tres especies seguras: P. walkeri, P. tubicen y P. cyrtocristatus.","Sus fósiles tienen entre 76,5 y 73 millones de años, de Alberta, Nuevo México y Utah.","Pudo pesar más de 5 toneladas y moverse en dos o cuatro patas."],
+ ["La cresta pudo servir para comunicarse y mejorar el oído."],
+ T("Parasaurolophus",9,10),["Una cuarta especie, P. jiayinensis, suele ponerse en otro género (Charonosaurus)."],dino=True)
+
+add("pachycephalosaurus","Pachycephalosaurus","Dinosaurio paquicefalosaurio",
+ [[0,"fosil","Cráneo fósil de Pachycephalosaurus con su cúpula gruesa."],[10,"interpretacion","Interpretación artística de Pachycephalosaurus."],[7,"otra","Otro cráneo fósil de Pachycephalosaurus."]],
+ "El mayor paquicefalosaurio conocido: unos 4,5 m, con un techo del cráneo de hasta 22 cm de espesor.",
+ ["Se conoce sobre todo por un cráneo y por techos de cráneo muy gruesos; después se hallaron fósiles más completos.","Sus restos vienen de Montana, Dakota del Sur, Wyoming y Alberta.","Fue de los últimos dinosaurios no aviares, del Maastrichtiense.","Pesaba de 370 a 450 kg.","Era un herbívoro de dos patas con piernas fuertes y brazos pequeños de cinco dedos."],
+ ["Se propuso que usaba el cráneo como ariete, para defenderse o pelear, como las ovejas de montaña actuales."],
+ None,["Una de las fotos de esqueleto montado en la hoja podía ser de otro género; no se usó."],dino=True)
+
+add("edmontosaurus","Edmontosaurus","Dinosaurio hadrosáurido",
+ [[1,"fosil","Esqueleto fósil montado de Edmontosaurus."],[10,"interpretacion","Interpretación artística: reconstrucción del esqueleto de Edmontosaurus annectens."],[3,"otra","Cráneo fósil de Edmontosaurus."]],
+ "Un hadrosáurido «pico de pato» de hasta 12 m, conocido por varios esqueletos y por impresiones de piel.",
+ ["Tiene dos especies: E. regalis (de hace unos 73 millones de años) y E. annectens (de hace unos 66).","Su nombre significa «lagarto de Edmonton» (Canadá).","Se conocen ejemplares con huesos y con impresiones de piel.","Convivió con Triceratops, Tyrannosaurus, Ankylosaurus y Pachycephalosaurus."],
+ None,T("Edmontosaurus",12,15),["El rango de largo es de E. annectens: 12 m típico y hasta unos 15 m en ejemplares excepcionales."],dino=True)
+
+add("albertosaurus","Albertosaurus","Dinosaurio tiranosáurido",
+ [[1,"fosil","Esqueleto fósil montado de Albertosaurus."],[10,"interpretacion","Interpretación artística de Albertosaurus."],[0,"otra","Cráneo fósil de un tiranosáurido de la misma zona."]],
+ "Un tiranosáurido de 8 a 9 m del oeste de Canadá, de hace unos 71 millones de años.",
+ ["El primer hallazgo fue en 1884; hoy hay más de 30 individuos conocidos.","Su nombre significa «lagarto de Alberta».","Tenía brazos cortos de dos dedos, una cabeza grande con docenas de dientes y buen olfato y visión.","Pesaba entre 1,7 y 3 toneladas.","Pudo ser el depredador principal de su ecosistema."],
+ None,T("Albertosaurus",8,9),["Algunos científicos consideran que Gorgosaurus es otra especie de Albertosaurus.","El cráneo «otra vista» no está identificado con certeza como Albertosaurus."],dino=True)
+
+add("gorgosaurus","Gorgosaurus","Dinosaurio tiranosáurido",
+ [[6,"fosil","Esqueleto fósil montado de Gorgosaurus."],[9,"interpretacion","Interpretación artística de Gorgosaurus."],[1,"otra","Cráneo fósil de Gorgosaurus."]],
+ "Un tiranosáurido de 8 a 9 m del oeste de Canadá y Montana, muy parecido a Albertosaurus.",
+ ["Sus fósiles tienen entre 76,5 y 73 millones de años, del Campaniense.","Su nombre significa «lagarto terrible».","Se reconoce una sola especie, G. libratus.","Pesaba de 2 a 3 toneladas y tenía docenas de dientes grandes.","Era un depredador de llanuras inundables junto a un mar interior, que cazaba ceratópsidos y hadrosáuridos."],
+ None,T("Gorgosaurus",8,9),["Se diferencia de Albertosaurus solo en detalles de dientes y cráneo, y algunos lo unen a ese género."],dino=True)
+
+add("daspletosaurus","Daspletosaurus","Dinosaurio tiranosáurido",
+ [[3,"fosil","Esqueleto fósil montado de Daspletosaurus."],[10,"interpretacion","Interpretación artística de Daspletosaurus."],[6,"otra","Cráneo fósil de Daspletosaurus."]],
+ "Un tiranosáurido robusto de 8,5 a 9 m, pariente cercano del Tyrannosaurus, de Alberta y Montana.",
+ ["Sus fósiles tienen entre 79 y 74,4 millones de años.","Se han nombrado tres especies: D. torosus, D. horneri y D. wilsoni.","Su nombre significa «lagarto espantoso».","Pesaba de 2 a 3 toneladas y tenía brazos pequeños, típicos de los tiranosáurios."],
+ None,T("Daspletosaurus",8.5,9),["Hay ejemplares que podrían ser especies nuevas, aún sin describir."],dino=True)
+
+add("tarbosaurus","Tarbosaurus","Dinosaurio tiranosáurido",
+ [[4,"fosil","Esqueleto fósil montado de Tarbosaurus."],[10,"interpretacion","Interpretación artística de Tarbosaurus."],[3,"otra","Cráneo fósil de Tarbosaurus."]],
+ "El gran tiranosáurido de Asia, de Mongolia, con docenas de ejemplares, entre ellos cráneos y esqueletos completos.",
+ ["Su especie, T. bataar, viene de la Formación Nemegt, en Mongolia; hay restos más fragmentarios en China.","Es del Maastrichtiense, al final del Cretácico.","Su nombre significa «lagarto alarmante».","Se lo ha estudiado mucho: su filogenia, su cráneo y su cerebro."],
+ None,None,["Algunos científicos lo consideran una especie asiática de Tyrannosaurus."],dino=True)
+
+add("alioramus","Alioramus","Dinosaurio tiranosáurido de hocico largo",
+ [[4,"fosil","Esqueleto fósil montado de Alioramus."],[8,"interpretacion","Interpretación artística de Alioramus."],[0,"otra","Cráneo fósil de Alioramus."]],
+ "Un tiranosáurido de Mongolia de hocico largo y bajo, con crestas óseas. Su nombre significa «rama distinta».",
+ ["Sergei Kurzanov lo describió en 1976 con un cráneo parcial y tres huesos del pie de la Formación Nemegt.","En 2009 Stephen Brusatte y su equipo describieron una segunda especie, A. altai, con un esqueleto mucho más completo.","Pertenece a una rama distinta de tiranosáuridos, la tribu Alioramini.","Era más pequeño que Tarbosaurus y Tyrannosaurus."],
+ None,None,["Los dos ejemplares son jóvenes o casi adultos, así que el tamaño adulto es incierto."],dino=True)
+
+add("lythronax","Lythronax","Dinosaurio tiranosáurido",
+ [[5,"fosil","Esqueleto fósil montado de Lythronax."],[10,"interpretacion","Interpretación artística de Lythronax."],[1,"otra","Cráneo fósil de un tiranosáurido."]],
+ "Un tiranosáurido de Utah de hace unos 82 millones de años, con ojos que miraban hacia adelante. Su nombre significa «rey de la sangre».",
+ ["El único ejemplar se halló en 2009 en la Formación Wahweap, en el monumento nacional Grand Staircase-Escalante (Utah).","Se describió en 2013.","Se calcula entre 5 y 8 m de largo.","Tenía un cráneo robusto y muy ancho atrás, con órbitas que miraban hacia adelante como en Tyrannosaurus."],
+ None,T("Lythronax",5,8),["El cráneo de «otra vista» no está confirmado como Lythronax."],dino=True)
+
+guardar()

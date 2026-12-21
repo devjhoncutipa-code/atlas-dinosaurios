@@ -1,0 +1,47 @@
+{
+ "nombre": "Ingenia",
+ "paginas": [
+  "es:Ajancingenia yanshini",
+  "de:Ajancingenia",
+  "fr:Ajancingenia",
+  "pl:Ajancingenia"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Ajancingenia Museum of Ancient Life 4.jpg",
+   "tipo": "interpretacion",
+   "ancho": 5472,
+   "alto": 3648,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ajancingenia_Museum_of_Ancient_Life_4.jpg/330px-Ajancingenia_Museum_of_Ancient_Life_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Ingenia Museum of Ancient Life 1.jpg",
+   "tipo": "interpretacion",
+   "ancho": 5036,
+   "alto": 2176,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ingenia_Museum_of_Ancient_Life_1.jpg/330px-Ingenia_Museum_of_Ancient_Life_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Heyuannia yanshini skeleton.jpg",
+   "tipo": "fosil",
+   "ancho": 2400,
+   "alto": 1187,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Heyuannia_yanshini_skeleton.jpg/330px-Heyuannia_yanshini_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  },
+  {
+   "archivo": "Ingenia yanshini.JPG",
+   "tipo": "fosil",
+   "ancho": 1222,
+   "alto": 871,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ingenia_yanshini.JPG/330px-Ingenia_yanshini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada de"
+  }
+ ]
+}

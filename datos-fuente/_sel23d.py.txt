@@ -1,0 +1,60 @@
+exec(open('datos-fuente/_h23.py.txt',encoding='utf8').read())
+
+add("tupandactylus","Tupandactylus","Pterosaurio tapejárido",
+ [[0,"fosil","Fósil de Tupandactylus."],[10,"interpretacion","Interpretación artística de Tupandactylus con su gran cresta."],[1,"otra","Imagen de Tupandactylus."]],
+ "Un pterosaurio de Brasil con una enorme cresta en la cabeza, hecha de fibras de queratina sobre un soporte óseo.",
+ ["Sus fósiles vienen de la Formación Crato, en Brasil.","Se conocen dos especies, T. imperator y T. navigans, aunque se ha propuesto que sea una sola con grandes diferencias entre sexos.","T. imperator se describió en 1997 (Campos y Kellner) y T. navigans en 2003; el género Tupandactylus se creó en 2007.","Su nombre recuerda a Tupã, divinidad suprema de los tupíes.","Tenía además una cresta menor en la punta de la mandíbula inferior."],
+ None,T("Tupandactylus",3,4,"m de envergadura"),["El rango de 3 a 4 m es la envergadura estimada de T. imperator."])
+
+add("kronosaurus","Kronosaurus","Reptil marino (pliosaurio)",
+ [[3,"fosil","Restos fósiles de Kronosaurus."],[8,"interpretacion","Interpretación artística de Kronosaurus."],[5,"otra","Imagen de Kronosaurus."]],
+ "Un pliosaurio grande, de cuello corto, de Australia. Su nombre recuerda al titán griego Cronos.",
+ ["El primer ejemplar llegó en 1899: parte de una mandíbula, que se creyó de un ictiosaurio.","Albert Heber Longman lo describió en 1924; la especie lleva el nombre de Queensland.","A inicios de los años 1930, el Museo de Zoología Comparada de Harvard recogió dos ejemplares en Australia.","Un esqueleto de esa expedición se exhibe muy restaurado con yeso.","Sus fósiles son de las edades Aptiense y Albiense, y la base de datos los cita también en Colombia."],
+ None,None,["El ejemplar tipo no tiene rasgos que lo separen con certeza de otros pliosáuridos.","La imagen «otra» puede ser un modelo o un montaje de museo."])
+
+add("sarcosuchus","Sarcosuchus","Cocodriliforme gigante",
+ [[6,"fosil","Cráneo fósil de Sarcosuchus."],[10,"interpretacion","Interpretación artística: modelo de Sarcosuchus en un museo."],[2,"otra","Cráneo de Sarcosuchus en otra vista."]],
+ "Uno de los cocodrilomorfos más grandes: hasta unos 9 m y 4 toneladas. Su nombre significa «carne de Sobek».",
+ ["Frances de Broin y Philippe Taquet lo describieron en 1966 con un cráneo incompleto hallado en Gadoufaoua, Níger.","Los mejores restos los recogió Paul Sereno en 1997 y 2000.","Sus fósiles tienen entre 133 y 101 millones de años, de África del Norte y Brasil.","No es un cocodrilo actual: pertenece a la familia extinta Pholidosauridae."],
+ None,T("Sarcosuchus",9,9.5),["La imagen de interpretación es un modelo de museo."])
+
+add("kaprosuchus","Kaprosuchus","Cocodriliforme con colmillos",
+ [[1,"fosil","Cráneo fósil de Kaprosuchus."],[7,"interpretacion","Interpretación artística de Kaprosuchus."],[5,"otra","Cráneo y mandíbula de Kaprosuchus."]],
+ "Un cocodriliforme terrestre de Níger con tres pares de colmillos como los de un jabalí. Se lo apodó «BoarCroc».",
+ ["Se conoce por un cráneo casi completo de 507 mm, de la Formación Echkar (Níger).","Paul Sereno y Hans Larsson lo describieron en 2009.","Su nombre significa «cocodrilo jabalí».","Tenía cuernos óseos hacia atrás en el cráneo y colmillos que encajaban en muescas.","Su largo se calcula entre 2,4 y 3,8 m."],
+ None,T("Kaprosuchus",2.42,3.77),["Wikipedia lo ubica en el Cretácico tardío; aquí se puso en el temprano por la edad que da la base de datos (100,5 a 93,9 millones de años). Queda por revisar."])
+
+add("repenomamus","Repenomamus","Mamífero mesozoico carnívoro",
+ [[0,"fosil","Fósil de Repenomamus en una losa."],[10,"interpretacion","Interpretación artística de Repenomamus."],[3,"otra","Otro fósil de Repenomamus en un museo."]],
+ "Un mamífero del tamaño de una zarigüeya a un tejón. Un ejemplar conserva en el vientre restos de un dinosaurio joven.",
+ ["Hay dos especies: R. robustus (2001) y R. giganticus (2005), de la Formación Yixian, en Liaoning (China).","Sus fósiles tienen unos 125 a 123 millones de años.","R. giganticus es de los mamíferos mesozoicos más grandes que se conocen.","Es un eutriconodonto, un grupo sin parientes actuales.","Un ejemplar mostró restos de un Psittacosaurus, indicio de que comía vertebrados."],
+ ["No está claro si cazaba dinosaurios vivos o carroñeaba."],
+ None,None)
+
+add("xiphactinus","Xiphactinus","Pez depredador gigante",
+ [[0,"fosil","Esqueleto fósil de Xiphactinus en un museo."],[8,"interpretacion","Interpretación artística de Xiphactinus."],[2,"otra","Esqueleto fósil de Xiphactinus en una losa."]],
+ "Un pez depredador de 5 a 6 m, parecido a un sábalo gigante con colmillos. Su nombre significa «rayo de espada».",
+ ["Sus fósiles se hallaron en Kansas (Niobrara Chalk), en la costa este de EE. UU., Europa, Australia, Canadá, Venezuela y Argentina.","Era un depredador voraz: hay al menos doce ejemplares con presas sin digerir en el vientre.","Un ejemplar famoso, el «pez dentro de un pez», tiene otro pez de 1,9 m en el estómago.","Pertenece a los ictiodectiformes, parientes de los peces óseos actuales."],
+ None,T("Xiphactinus",5,6),["Wikipedia lo ubica de fines del Albiense al Maastrichtiense; aquí se puso en el Cretácico temprano por su inicio. Queda por revisar."])
+
+add("cretoxyrhina","Cretoxyrhina","Tiburón gigante",
+ [[2,"fosil","Restos fósiles de Cretoxyrhina."],[9,"interpretacion","Interpretación artística de Cretoxyrhina."],[4,"otra","Mandíbula con dientes de Cretoxyrhina."]],
+ "Un tiburón de hasta 8 m y unas 5 toneladas, parecido al gran tiburón blanco. Se lo llama «tiburón Ginsu».",
+ ["Sus fósiles, según Wikipedia, tienen entre 107 y 73 millones de años (del Albiense tardío al Campaniense tardío).","Se alimentaba de mosasaurios, plesiosaurios, otros tiburones y peces grandes.","Sus dientes llegaban a 8 cm, con esmalte grueso para perforar y cortar.","Los cálculos dan ráfagas de hasta 70 km/h."],
+ ["Se propone que cazaba lanzándose a gran velocidad contra su presa, como el gran tiburón blanco."],
+ None,["Su rango se extiende al Cretácico tardío; aquí se puso en el temprano por su inicio. Queda por revisar."])
+
+add("archaefructus","Archaefructus","Planta con flor primitiva",
+ [[0,"fosil","Fósil de Archaefructus en una losa."],[7,"otra","Otro fósil de Archaefructus en un museo."]],
+ "Una planta acuática de China, de hace unos 125 millones de años, propuesta como una de las plantas con flor más antiguas.",
+ ["Hay tres especies conocidas, todas de la Formación Yixian (Liaoning, China).","Se creyó del Jurásico tardío, pero hoy se sabe que tiene unos 125 millones de años.","No tenía pétalos ni sépalos, y sus órganos reproductores estaban en un tallo alargado.","Era una planta acuática herbácea."],
+ ["Se discute si su tallo es una flor o una inflorescencia, y por eso si es la más primitiva de las plantas con flor."],
+ None,["Solo hay dos imágenes libres; no hay interpretación artística libre."])
+
+add("cycadeoidea","Cycadeoidea","Planta bennettital (parecida a una cícada)",
+ [[2,"fosil","Tronco fósil de Cycadeoidea en un museo."],[0,"otra","Tronco fósil de Cycadeoidea en una vitrina."],[8,"otra","Lámina antigua con troncos fósiles de Cycadeoidea."]],
+ "Una planta extinta de tronco corto y barril, con una corona de hojas, parecida a las cícadas.",
+ ["William Buckland la nombró en 1828 con dos especies, y le dio un nombre que alude a las cícadas.","Se conoce por troncos fósiles hallados en América del Norte, Europa y Asia.","Los troncos están cubiertos por bases de hojas superpuestas, como en las cícadas.","Sus estructuras reproductoras tenían órganos masculinos y femeninos juntos, hundidos en el tronco."],
+ None,None,["Wikipedia la ubica en el Cretácico (quizá también el Jurásico); la base de datos da 241 a 94 millones de años. Queda por revisar.","No hay interpretación artística libre; las imágenes son de fósiles y una lámina."])
+
+guardar()

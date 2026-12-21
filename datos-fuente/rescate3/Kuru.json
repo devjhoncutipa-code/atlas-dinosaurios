@@ -1,0 +1,38 @@
+{
+ "nombre": "Kuru",
+ "paginas": [
+  "fr:Kuru",
+  "ru:Kuru",
+  "zh:作明龙属",
+  "it:Kuru"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Kuru TD.png",
+   "tipo": "interpretacion",
+   "ancho": 2800,
+   "alto": 800,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kuru_TD.png/330px-Kuru_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Kuru UDL (flipped).png",
+   "tipo": "interpretacion",
+   "ancho": 2800,
+   "alto": 800,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kuru_UDL_%28flipped%29.png/330px-Kuru_UDL_%28flipped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Kuru Kulla.png",
+   "tipo": "interpretacion",
+   "ancho": 1750,
+   "alto": 1250,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kuru_Kulla.png/330px-Kuru_Kulla.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

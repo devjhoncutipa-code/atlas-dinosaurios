@@ -1,0 +1,1129 @@
+{
+ "tyrannosaurus": {
+  "pbdb": 38613,
+  "autor": "Osborn 1905",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 85,
+  "paises": [
+   "CA",
+   "US",
+   "MX"
+  ]
+ },
+ "triceratops": {
+  "pbdb": 38862,
+  "autor": "Marsh 1889",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 166,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "velociraptor": {
+  "pbdb": 38564,
+  "autor": "Osborn 1924",
+  "desde": 89.8,
+  "hasta": 66,
+  "rango": "Coniacian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 20,
+  "paises": [
+   "CA",
+   "MN",
+   "CN",
+   "KZ"
+  ]
+ },
+ "ankylosaurus": {
+  "pbdb": 38837,
+  "autor": "Brown 1908",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 16,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "parasaurolophus": {
+  "pbdb": 38766,
+  "autor": "Parks 1922",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 20,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "pachycephalosaurus": {
+  "pbdb": 38786,
+  "autor": "Brown and Schlaikjer 1943",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 34,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "edmontosaurus": {
+  "pbdb": 38761,
+  "autor": "Lambe 1917",
+  "desde": 89.8,
+  "hasta": 66,
+  "rango": "Coniacian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 85,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "albertosaurus": {
+  "pbdb": 38607,
+  "autor": "Osborn 1905",
+  "desde": 85.7,
+  "hasta": 66,
+  "rango": "Santonian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 32,
+  "paises": [
+   "CA",
+   "US",
+   "MX"
+  ]
+ },
+ "gorgosaurus": {
+  "pbdb": 53193,
+  "autor": "Lambe 1914",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 20,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "daspletosaurus": {
+  "pbdb": 38608,
+  "autor": "Russell 1970",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 21,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "tarbosaurus": {
+  "pbdb": 53224,
+  "autor": "Maleev 1955",
+  "desde": 89.8,
+  "hasta": 66,
+  "rango": "Coniacian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 56,
+  "paises": [
+   "MN",
+   "CN",
+   "RU"
+  ]
+ },
+ "alioramus": {
+  "pbdb": 38609,
+  "autor": "Kurzanov 1976",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "MN",
+   "CN"
+  ]
+ },
+ "lythronax": {
+  "pbdb": 294659,
+  "autor": "Loewen et al. 2013",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "US"
+  ]
+ },
+ "majungasaurus": {
+  "pbdb": 38582,
+  "autor": "Lavocat 1955",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 25,
+  "paises": [
+   "MG"
+  ]
+ },
+ "carnotaurus": {
+  "pbdb": 54533,
+  "autor": "Bonaparte 1985",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "abelisaurus": {
+  "pbdb": 53946,
+  "autor": "Bonaparte 1984",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "megaraptor": {
+  "pbdb": 65424,
+  "autor": "Novas 1998",
+  "desde": 93.9,
+  "hasta": 85.7,
+  "rango": "Turonian → Coniacian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "AR"
+  ]
+ },
+ "unenlagia": {
+  "pbdb": 65421,
+  "autor": "Novas and Puerta 1997",
+  "desde": 93.9,
+  "hasta": 85.7,
+  "rango": "Turonian → Coniacian",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "AR"
+  ]
+ },
+ "austroraptor": {
+  "pbdb": 138547,
+  "autor": "Novas et al. 2008",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "AR"
+  ]
+ },
+ "deinocheirus": {
+  "pbdb": 38551,
+  "autor": "Kielan-Jaworowska 1969",
+  "desde": 100.5,
+  "hasta": 66,
+  "rango": "Cenomanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "MN"
+  ]
+ },
+ "gallimimus": {
+  "pbdb": 38547,
+  "autor": "Osmólska et al. 1972",
+  "desde": 93.9,
+  "hasta": 66,
+  "rango": "Turonian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 30,
+  "paises": [
+   "MN",
+   "UZ"
+  ]
+ },
+ "struthiomimus": {
+  "pbdb": 38545,
+  "autor": "Osborn 1916",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 18,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "therizinosaurus": {
+  "pbdb": 38553,
+  "autor": "Maleev 1954",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "MN"
+  ]
+ },
+ "oviraptor": {
+  "pbdb": 38559,
+  "autor": "Osborn 1924",
+  "desde": 89.8,
+  "hasta": 72.2,
+  "rango": "Coniacian → Campanian",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "KZ",
+   "MN"
+  ]
+ },
+ "citipati": {
+  "pbdb": 57023,
+  "autor": "Clark et al. 2001",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "MN"
+  ]
+ },
+ "gigantoraptor": {
+  "pbdb": 103707,
+  "autor": "Xu et al. 2007",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "CN"
+  ]
+ },
+ "troodon": {
+  "pbdb": 38572,
+  "autor": "Leidy 1856",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 103,
+  "paises": [
+   "US",
+   "CA",
+   "RU",
+   "CN"
+  ]
+ },
+ "saurornitholestes": {
+  "pbdb": 38567,
+  "autor": "Sues 1978",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 148,
+  "paises": [
+   "RO",
+   "US",
+   "CA",
+   "RU",
+   "FR"
+  ]
+ },
+ "dromaeosaurus": {
+  "pbdb": 38566,
+  "autor": "Matthew and Brown 1922",
+  "desde": 110.1,
+  "hasta": 66,
+  "rango": "Albian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 48,
+  "paises": [
+   "US",
+   "CA",
+   "RU",
+   "UZ"
+  ]
+ },
+ "mononykus": {
+  "pbdb": 53210,
+  "autor": "Perle et al. 1993",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 6,
+  "paises": [
+   "MN"
+  ]
+ },
+ "balaur": {
+  "pbdb": 170642,
+  "autor": "Csiki et al. 2010",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "RO"
+  ]
+ },
+ "protoceratops": {
+  "pbdb": 38848,
+  "autor": "Granger and Gregory 1923",
+  "desde": 121.4,
+  "hasta": 72.2,
+  "rango": "Aptian → Campanian",
+  "rank": 5,
+  "ocurrencias": 38,
+  "paises": [
+   "MN",
+   "CN"
+  ]
+ },
+ "centrosaurus": {
+  "pbdb": 38854,
+  "autor": "Lambe 1905",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 57,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "styracosaurus": {
+  "pbdb": 38860,
+  "autor": "Lambe 1913",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 10,
+  "paises": [
+   "CA"
+  ]
+ },
+ "chasmosaurus": {
+  "pbdb": 38855,
+  "autor": "Lambe 1914",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 21,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "pachyrhinosaurus": {
+  "pbdb": 38858,
+  "autor": "Sternberg 1950",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 16,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "torosaurus": {
+  "pbdb": 38861,
+  "autor": "Marsh 1891",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 12,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "kosmoceratops": {
+  "pbdb": 243366,
+  "autor": "Sampson et al. 2010",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "US"
+  ]
+ },
+ "leptoceratops": {
+  "pbdb": 38849,
+  "autor": "Brown 1914",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "stegoceras": {
+  "pbdb": 38787,
+  "autor": "Lambe 1902",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 46,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "euoplocephalus": {
+  "pbdb": 38838,
+  "autor": "Lambe 1910",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 18,
+  "paises": [
+   "US",
+   "CA",
+   "CN"
+  ]
+ },
+ "edmontonia": {
+  "pbdb": 63919,
+  "autor": "Sternberg 1928",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 16,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "saichania": {
+  "pbdb": 38834,
+  "autor": "Maryanska 1977",
+  "desde": 100.5,
+  "hasta": 72.2,
+  "rango": "Cenomanian → Campanian",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "MN",
+   "CN"
+  ]
+ },
+ "pinacosaurus": {
+  "pbdb": 38833,
+  "autor": "Gilmore 1933",
+  "desde": 89.8,
+  "hasta": 72.2,
+  "rango": "Coniacian → Campanian",
+  "rank": 5,
+  "ocurrencias": 24,
+  "paises": [
+   "CN",
+   "MN"
+  ]
+ },
+ "maiasaura": {
+  "pbdb": 38765,
+  "autor": "Horner and Makela 1979",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 7,
+  "paises": [
+   "US"
+  ]
+ },
+ "corythosaurus": {
+  "pbdb": 38760,
+  "autor": "Brown 1914",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 29,
+  "paises": [
+   "CA",
+   "US"
+  ]
+ },
+ "lambeosaurus": {
+  "pbdb": 38763,
+  "autor": "Parks 1923",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 19,
+  "paises": [
+   "CA"
+  ]
+ },
+ "olorotitan": {
+  "pbdb": 72094,
+  "autor": "Godefroit et al. 2003",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "RU"
+  ]
+ },
+ "saurolophus": {
+  "pbdb": 38768,
+  "autor": "Brown 1912",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 38,
+  "paises": [
+   "MN",
+   "US",
+   "CA"
+  ]
+ },
+ "brachylophosaurus": {
+  "pbdb": 38757,
+  "autor": "Sternberg 1953",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "shantungosaurus": {
+  "pbdb": 38776,
+  "autor": "Hu 1973",
+  "desde": 100.5,
+  "hasta": 66,
+  "rango": "Cenomanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "CN"
+  ]
+ },
+ "thescelosaurus": {
+  "pbdb": 38742,
+  "autor": "Gilmore 1913",
+  "desde": 93.9,
+  "hasta": 66,
+  "rango": "Turonian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 55,
+  "paises": [
+   "US",
+   "CA"
+  ]
+ },
+ "alamosaurus": {
+  "pbdb": 38683,
+  "autor": "Gilmore 1922",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 38,
+  "paises": [
+   "US",
+   "MX"
+  ]
+ },
+ "saltasaurus": {
+  "pbdb": 38693,
+  "autor": "Bonaparte and Powell 1980",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "dreadnoughtus": {
+  "pbdb": 304823,
+  "autor": "Lacovara et al. 2014",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "AR"
+  ]
+ },
+ "rapetosaurus": {
+  "pbdb": 57532,
+  "autor": "Curry Rogers and Forster 2001",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "MG"
+  ]
+ },
+ "opisthocoelicaudia": {
+  "pbdb": 38698,
+  "autor": "Borsuk-Bialynicka 1977",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "MN"
+  ]
+ },
+ "futalognkosaurus": {
+  "pbdb": 109004,
+  "autor": "Calvo et al. 2007",
+  "desde": 93.9,
+  "hasta": 85.7,
+  "rango": "Turonian → Coniacian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "hesperornis": {
+  "pbdb": 36620,
+  "autor": "Marsh 1872",
+  "desde": 89.8,
+  "hasta": 66,
+  "rango": "Coniacian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 65,
+  "paises": [
+   "US",
+   "CA",
+   "RU",
+   "SE"
+  ]
+ },
+ "ichthyornis": {
+  "pbdb": 36624,
+  "autor": "Marsh 1872",
+  "desde": 100.5,
+  "hasta": 72.2,
+  "rango": "Cenomanian → Campanian",
+  "rank": 5,
+  "ocurrencias": 33,
+  "paises": [
+   "US",
+   "CA",
+   "UZ",
+   "MX"
+  ]
+ },
+ "dakotaraptor": {
+  "pbdb": 331109,
+  "autor": "DePalma et al. 2015",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "US"
+  ]
+ },
+ "zuul": {
+  "pbdb": 363977,
+  "autor": "Arbour and Evans 2017",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "US"
+  ]
+ },
+ "carcharodontosaurus": {
+  "pbdb": 38576,
+  "autor": "(Stromer 1931)",
+  "desde": 143.1,
+  "hasta": 72.2,
+  "rango": "Berriasian → Campanian",
+  "rank": 5,
+  "ocurrencias": 44,
+  "paises": [
+   "DZ",
+   "NE",
+   "TN",
+   "EG",
+   "MA",
+   "BR"
+  ]
+ },
+ "giganotosaurus": {
+  "pbdb": 54540,
+  "autor": "Coria and Salgado 1995",
+  "desde": 113.2,
+  "hasta": 106.3,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "AR"
+  ]
+ },
+ "patagotitan": {
+  "pbdb": 358623,
+  "autor": "Carballido et al. 2017",
+  "desde": 113.2,
+  "hasta": 100.5,
+  "rango": "Albian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "pteranodon": {
+  "pbdb": 38502,
+  "autor": "Marsh 1876",
+  "desde": 89.8,
+  "hasta": 72.2,
+  "rango": "Coniacian → Campanian",
+  "rank": 5,
+  "ocurrencias": 43,
+  "paises": [
+   "US"
+  ]
+ },
+ "quetzalcoatlus": {
+  "pbdb": 38504,
+  "autor": "Lawson 1975",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 8,
+  "paises": [
+   "US"
+  ]
+ },
+ "hatzegopteryx": {
+  "pbdb": 148380,
+  "autor": "Buffetaut et al. 2002",
+  "desde": 72.2,
+  "hasta": 66,
+  "rango": "Maastrichtian → ",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "RO"
+  ]
+ },
+ "elasmosaurus": {
+  "pbdb": 36469,
+  "autor": "Cope 1868",
+  "desde": 93.9,
+  "hasta": 72.2,
+  "rango": "Turonian → Campanian",
+  "rank": 5,
+  "ocurrencias": 9,
+  "paises": [
+   "US",
+   "JP"
+  ]
+ },
+ "mosasaurus": {
+  "pbdb": 36402,
+  "autor": "Parkinson 1822",
+  "desde": 100.5,
+  "hasta": 61.66,
+  "rango": "Cenomanian → Danian",
+  "rank": 5,
+  "ocurrencias": 130,
+  "paises": [
+   "US",
+   "CA",
+   "RU",
+   "UK",
+   "TR",
+   "MA",
+   "NZ",
+   "BG",
+   "SE",
+   "MX",
+   "PL",
+   "SY",
+   "JP",
+   "NL",
+   "DK",
+   "AO",
+   "FR",
+   "BE",
+   "CD",
+   "IT",
+   "JO",
+   "ZA",
+   "NE",
+   "AR",
+   "AQ",
+   "ES",
+   "DE",
+   "CU",
+   "BR"
+  ]
+ },
+ "tylosaurus": {
+  "pbdb": 36418,
+  "autor": "Marsh 1872",
+  "desde": 93.9,
+  "hasta": 66,
+  "rango": "Turonian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 67,
+  "paises": [
+   "CA",
+   "US",
+   "SE",
+   "AO",
+   "BE",
+   "ES",
+   "MX",
+   "JO",
+   "DE",
+   "FR"
+  ]
+ },
+ "archelon": {
+  "pbdb": 36327,
+  "autor": "Wieland 1896",
+  "desde": 83.6,
+  "hasta": 66,
+  "rango": "Campanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "US"
+  ]
+ },
+ "deinosuchus": {
+  "pbdb": 38442,
+  "autor": "Holland 1909",
+  "desde": 83.6,
+  "hasta": 72.2,
+  "rango": "Campanian → ",
+  "rank": 5,
+  "ocurrencias": 19,
+  "paises": [
+   "US",
+   "MX"
+  ]
+ },
+ "parapuzosia": {
+  "pbdb": 15347,
+  "autor": "(Nowak 1913)",
+  "desde": 100.5,
+  "hasta": 72.2,
+  "rango": "Cenomanian → Campanian",
+  "rank": 5,
+  "ocurrencias": 49,
+  "paises": [
+   "US",
+   "RU",
+   "ES",
+   "FR",
+   "UK",
+   "HT",
+   "PR",
+   "TN",
+   "CU",
+   "BR",
+   "DE",
+   "AT",
+   "AQ",
+   "MX",
+   "GL"
+  ]
+ },
+ "baculites": {
+  "pbdb": 14603,
+  "autor": "Lamarck 1799",
+  "desde": 137.05,
+  "hasta": 56,
+  "rango": "Valanginian → Thanetian",
+  "rank": 5,
+  "ocurrencias": 1127,
+  "paises": [
+   "US",
+   "CH",
+   "NZ",
+   "FR",
+   "AR",
+   "DE",
+   "CA",
+   "JO",
+   "ZA",
+   "MX",
+   "IN",
+   "EG",
+   "AT",
+   "JP",
+   "RU",
+   "ES",
+   "NL",
+   "DK",
+   "NG",
+   "GL",
+   "SE",
+   "RO",
+   "BE",
+   "UA",
+   "AQ",
+   "CL",
+   "AU",
+   "AO",
+   "HT",
+   "VE",
+   "TR",
+   "TN",
+   "MZ",
+   "UK",
+   "BR",
+   "TM",
+   "UZ",
+   "TJ",
+   "CM",
+   "SJ"
+  ]
+ },
+ "belemnitella": {
+  "pbdb": 15842,
+  "autor": "d'Orbigny 1840",
+  "desde": 85.7,
+  "hasta": 66,
+  "rango": "Santonian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 92,
+  "paises": [
+   "US",
+   "DE",
+   "DK",
+   "BG",
+   "SE",
+   "NL",
+   "BE",
+   "RU",
+   "PL"
+  ]
+ },
+ "hippurites": {
+  "pbdb": 18582,
+  "autor": "Lamarck 1801",
+  "desde": 100.5,
+  "hasta": 66,
+  "rango": "Cenomanian → Maastrichtian",
+  "rank": 5,
+  "ocurrencias": 392,
+  "paises": [
+   "ES",
+   "RS",
+   "FR",
+   "BG",
+   "PE",
+   "IT",
+   "TM",
+   "AT",
+   "OM",
+   "IR",
+   "AF",
+   "TR",
+   "SO",
+   "HR",
+   "CZ",
+   "MX",
+   "GR",
+   "AE",
+   "CU",
+   "DE",
+   "TN",
+   "AL",
+   "HU",
+   "DZ",
+   "SK",
+   "RO",
+   "JM",
+   "SI",
+   "JO",
+   "IQ"
+  ]
+ },
+ "uintacrinus": {
+  "pbdb": 32678,
+  "autor": "Grinnell 1876",
+  "desde": 89.8,
+  "hasta": 83.6,
+  "rango": "Coniacian → Santonian",
+  "rank": 5,
+  "ocurrencias": 4,
+  "paises": [
+   "FR",
+   "US",
+   "CA",
+   "JM"
+  ]
+ }
+}

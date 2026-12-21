@@ -1,0 +1,73 @@
+Lepidodendron, from Ancient Greek λεπίς (lepís), meaning "scale", and δένδρον (déndron), meaning "tree", is an extinct genus of primitive lycopodian vascular plants belonging to the order Lepidodendrales (also called "arborescent lycophytes"). Like other Lepidodendrales, species of Lepidodendron grew as large-tree-like plants in wetland coal forest environments. They sometimes reached heights of 50 metres (160 feet), and the trunks were often over 1 m (3 ft 3 in) in diameter. They are often known as "scale trees", due to their bark having been covered in diamond-shaped leaf-bases which spiraled around the trunk and branches, from which the needle-like leaves attached before being shed from the lower parts of the plant as the tree grew.  
+Sometimes erroneously called "giant club mosses", the closest living relatives of Lepidodendron are quillworts rather than modern club mosses. In the form classification system used in paleobotany, Lepidodendron is both used for the whole plant as well as specifically the stems and leaves.
+Lepidodendron and other Lepidodendrales thrived during the Carboniferous period (358.9 to 298.9 million years ago), particularly during the Late Carboniferous (Pennsylvanian), when they dominated the biomass of the coal forests across tropical regions globally, with their decayed remains contributing in significant part to coal deposits that were later mined to power the Industrial Revolution.
+Lepidodendron declined and became extinct in Europe and North America (Euramerica) towards the end of the Late Carboniferous, the precise reasons of which are unclear, though ecological and climatic change have been implicated. Lepidodendron persisted until the end of the Permian around 252 million years ago in Cathaysia in what is now China (though Permian remains may be better assigned to other lepiodendralean genera).
+
+
+== Description and biology ==
+
+
+=== Overview ===
+
+Lepidodendron species were comparable in size to modern trees. The plants had tapering trunks as wide as 2 m (6.6 ft) at their base that rose to about 40 m (130 ft) and even 50 m (160 ft), arising from an underground system of horizontally spreading branches that were covered with many rootlets. Though the height of the lycopsids make the plants similar to modern trees, the repeatedly dichotomising (division into two equal parts) of branches created a habit that contrasts with that of modern trees. At the ends of branches were oval-shaped strobili called Lepidostrobus that had a similar shape to modern cones of a spruce or fir that housed the spores with which the plant reproduced.
+
+
+=== Stem ===
+
+The stem of the lycopsids had a unifacial vascular cambium, contrasting with the bifacial vascular cambium of modern trees. Though the bifacial cambium of modern trees produces both secondary phloem and xylem, the unifacial cambium of Lepidodendron lycopsid produced only secondary xylem. As the lycopods aged, the wood produced by the unifacial cambium decreased towards the top of the plant such that terminal twigs resembled young Lepidodendron stems. Compared to modern trees, the stems and branches of the lycopsids contained little wood with the majority of mature stems consisting of a massive cortical meristem. The nearly-uniform growth of this cortical tissue indicates no difference in growth during changing seasons, and the absence of dormant buds further indicates the lack of seasonality in Lepidodendron species. The outermost cortex of oldest stems developed into the bark-like lycopodiopsid periderm. The bark of the lycopsid was somewhat similar to that of Picea species, as leaf scars formed peg-like projections that stretched and tore as the bark stretched. To resist the bending force of wind, Lepidodendron depended on their outer bark rather than their vascular tissues, as compared to modern trees that rely mostly on their central mass of wood.
+
+
+=== Leaves ===
+
+The leaves of Lepidodendron were needle-like, reaching several tens of centimetres in length and were densely spiraled about young shoots, each possessing only a single vein. The leaves were similar to those of a fir in some species and similar to those of Pinus roxburghii in others, though in general the leaves of Lepidodendron species are indistinguishable from those of Sigillaria species. The leaves formed a cylindrical shell around branches. The leaves were only present on thin and young branches, indicating that, though the lycopsid were evergreen, they did not retain their needles for as long as modern conifers. The leaf-cushions were fusiform and elongated, growing at most to a length of 8 cm (3 in) and a width of 2 cm (3⁄4 in). The middle of leaf-cushions were smooth, diamond-shaped, longer than wide (as opposed to hexagonal in Sigillaria) leaf scars were created when an abscission layer cut a leaf from its base. Each leaf scar was composed of a central circular or triangular scar and two lateral scars that were smaller and oval-shaped. This central scar marks where the main vascular bundle of the leaf connected to the vascular system of the stem. This xylem bundle was composed only of primary trachea. The two outer scars mark the forked branches of a strand of vascular tissue that passed from the cortex of the stem into the leaf. This forked strand is sometimes referred to as the "parichnos". Surrounding this strand were parenchyma cells and occasionally thick-walled elements. Surrounding both conducting tissues was a broad sheath of transfusion tracheids. Below the leaf scar the leaf-cushion tapered to a basal position. In this tapering area, circular impressions with fine pits were present. These impressions were continuous with the parichnos scars near the top of the tapering portion. This is because the impressions are formed by aerenchyma tissue that developed in closely with the parichnos. Above the leaf scar was a deep triangular impression known as the "ligular pit" for its similarities to the ligule of Isoetes. In some leaf-cushions a second depression was present above the ligular pit. Though its purpose is unclear, it has been suggested that the depression may mark the position of a sporangium. As the branch of a Lepidodendron lycopsid grew the leaf-cushion only grew to a certain extent, past which the leaf-cushion stretched. This stretching widened the groove that separated the leaf-cushions, creating a broad, flat channel.
+
+
+=== Underground structures ===
+
+The underground structures of Lepidodendron and similar lycopsid species known from the fossil record including Sigillaria are assigned to the form taxon, Stigmaria. The rootlets were dichotomously branched from the rhizomes similar to Isoetes. These rhizomorphic axes were shoot-like, and dichotomous branching of the rootlets structured the stigmarian systems. Rootlet scars can be seen from Stigmaria fossils where the root hairs used to be attached. Hyphae are occasionally present in the tissues of Lepidodendron lycopsids, indicating the presence of mycorrhizal associations.
+
+
+=== Decay ===
+Different fossil genera have been described to name the various levels of decay in Lepidodendron bark fossils. The name Bergeria describes stems that have lost their epidermises, Aspidiaria is used when cushions have been removed by deep decay, and Knorria is used when the leaf cushions and the majority of cortical tissues has decayed, with a shallow "fluted" surface remaining. However, it has been suggested that these are more likely growth forms than preserved bark types, as entire fossilized trunks have been discovered with dissimilar forms; if decay is assumed to be constant throughout the trunk, then different forms indicate growth rather than levels of decay. It is likely that the trunk of Lepidodendron lycopsids were subject to the growth forms Knorria, Aspidiaria, and Bergeria progressing up the trunk, respectively.
+
+
+== Growth and reproduction ==
+
+During the early stages of growth, Lepidodendron grew as single, unbranched trunk, with leaves growing out of the scale leaf bases (cushions). As the plant grew, the leaves on the lower part of the trunk became dry and withered before being shed, and near maturity, the upper part of the trunk repeatedly dichotomously (into two equally sized subdivisions) branched into a crown. It has been disputed as to how far the leaf loss went in mature Lepidodendron, with some authors suggesting that the uppermost unbranched portion of the trunk and the inner canopy of the crown remained leafy, while others suggest that only the outer branches of the crown were covered in leaves. In mature trees, the leaf scars on the lower trunk were also sloughed off, leaving the periderm exposed. The rate of growth of arborescent lycophytes is disputed, some authors contended that they had a rapid life cycle, growing to their maximum size and dying in only 10 to 15 years, while other authors argue that these growth rates were overestimated. Rather than reproduce with seeds, Lepidodendron lycopsids reproduced with spores. The spores were stored in sporangia situated on fertile stems that grew on or near the main trunk. The fertile stems grew together in conifer cone-like strobili (Lepidostrobus) that clustered at the tips of branches, with the plants spores being attached to the scale-like sporophylls. Unlike some other arborescent lycophytes such as Lepidophloios and Diaphorodendron, Lepidodendron proper probably only reproduced via spores at the very end of their life cycles (monocarpic), as opposed to over a broad span of their lifespan. It is unclear whether Lepidodendron proper was heterosporous, that is having the microspores and megaspores being produced on the different sporophylls within the same strobilus cone, as is known from Diaphorodendron species formerly assigned to Lepidodendron as opposed to homosporous (the microspores and megaspores being produced on the same sporophylls).
+
+
+== Distribution and prevalence ==
+
+The lack of growth rings and dormant buds indicates no seasonal growth patterns, and modern plants with similar characteristics tend to grow in tropical conditions. Lepidodendron is interpreted as an indicator of low latitude tropical rainforest environments. At their height during the Bashkirian–Moscovian stages of the Late Carboniferous, arborescent lycophytes like Lepidodendron may have accounted for 70-80% of the biomass of Euramerican coal swamp forests. Their density within the forests has been disputed, with estimates varying from 150 to over 570 plants per hectare. In modern times, the Carboniferous coal largely produced from the remains of Lepidodendron and other lepidodendraleans played a major role in facilitating industrialisation in areas such as Belgium, Germany and Britain.
+
+
+== Extinction ==
+In Euramerica, Lepidodendron became extinct at the end of the Carboniferous, with the disappearance of arborescent lycophytes from the region largely complete by the end of Moscovian, as part of a broader pattern of ecological change, including the increasing dominance of seed ferns (Medullosales) and tree ferns (Marattiales) in lowland wetland forests, and increasingly arid-adapted vegetation across the region as result of climatic changes brought by collision of Euramerica and Gondwana during the formation of Pangaea (Variscan orogeny), resulting in the disappearance of coal swamp forests in the region by the Early Permian. However, in the Cathaysia region comprising what is now China, wet tropical environmental conditions continued to prevail, with Lepidodendron (in its broad sense, perhaps actually assignable to Synchysidendron and Diaphorodendron) only becoming extinct around the end of the Permian, around 252 million years ago, as a result of the extreme environmental disturbance caused by the Permian-Triassic extinction event, though by end of the Permian arborescent lycophytes were marginal and rare elements of Cathaysian ecosystems.
+
+
+== Research history and taxonomy ==
+Lepidodendron was originally described in 1820 by Kaspar Maria von Sternberg based on the characteristic leaf base-covered stem fossils found in Central Europe. The type species (retrospectively declared by S. A. Miller in 1889)  Lepidodendron aculeatum was named in the study based on remains found in Radnice in what is now the Plzeň Region of the Czech Republic. Sternberg originally also named the family that the genus belonged to "Lepidodendron", in violation of modern taxonomic rules, dividing the family into two tribes "Lepidotae" and "Alveolariae" (the former divided into two subtribes). Shortly after in 1822, Alexandre Brongniart split off the "Alveolariae" into its own genus, Sigillaria. One of species that von Sternberg had described in the "Lepidotidae" later turned out to be the stem of a Mesozoic tree fern. In his first subtribe of  "Lepidotae"  von Sternberg named the species Lepidodendron aculeatum, L. crenatum, L. dichotomum, L. laricinum, L. obovatum, L. rimosum, and L. undulatum . The scope of these species has been subject of confusion by later scholars. Later study in the late 20th century suggested that some Lepidodendron species should be spit into additional genera based on morphological differences in the shape of the leaf bases, including Diaphorodendron, Synchysidendron and Hizemodendron based on petrifaction specimens. The order to which Lepidodendron and other "scale trees" belong, Lepidodendrales belongs to the Lycopodiopsida, and is widely agreed to be most closely related to quillworts (Isoetes) among living lycophytes, with Lepidodendrales sometimes being included within the quillwort order Isoetales.
+
+
+== See also ==
+Archaeopteris
+Carboniferous
+Evolutionary history of plants
+Fossil Grove
+Glossopteris
+Lepidodendrales
+Lycophytes
+Lycopsid
+Stigmaria
+Sigillaria
+
+
+== References ==
+
+
+== Further reading ==
+
+Davis, Paul; Kenrick, Paul (2004). Fossil Plants. Washington, DC: Smithsonian Books. ISBN 1-58834-181-X.
+Morran, Robin C. (2004). A Natural History of Ferns. Portland: Timber Press. ISBN 0-88192-667-1.
+"Plant fossils of the British Coal Measures" by Christopher J.Cleal and Barry A.Thomas, publ. The Palaeontological Association, London, 1994, 222 pages, ISBN 0-901702-53-6
+J. M. Anderson and H. M. Anderson. 1985. Palaeoflora of Southern Africa. Prodromus of South African Megafloras Devonian to Lower Cretaceous 1-423

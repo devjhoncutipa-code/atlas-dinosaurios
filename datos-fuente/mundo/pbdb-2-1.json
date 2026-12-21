@@ -1,0 +1,370 @@
+{
+ "eoraptor": {
+  "pbdb": 57453,
+  "autor": "Sereno et al. 1993",
+  "desde": 233.6,
+  "hasta": 227.3,
+  "rango": "Carnian → undefined",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "herrerasaurus": {
+  "pbdb": 38511,
+  "autor": "Reig 1963",
+  "desde": 237,
+  "hasta": 227.3,
+  "rango": "Carnian → undefined",
+  "rank": 5,
+  "ocurrencias": 11,
+  "paises": [
+   "AR"
+  ]
+ },
+ "staurikosaurus": {
+  "pbdb": 38508,
+  "autor": "Colbert 1970",
+  "desde": 237,
+  "hasta": 227.3,
+  "rango": "Carnian → undefined",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "BR"
+  ]
+ },
+ "eodromaeus": {
+  "pbdb": 174878,
+  "autor": "Martinez et al. 2011",
+  "desde": 237,
+  "hasta": 227.3,
+  "rango": "Carnian → undefined",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "saturnalia": {
+  "pbdb": 68123,
+  "autor": "Langer et al. 1999",
+  "desde": 237,
+  "hasta": 227.3,
+  "rango": "Carnian → undefined",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "BR",
+   "ZW"
+  ]
+ },
+ "coelophysis": {
+  "pbdb": 38520,
+  "autor": "Cope 1889",
+  "desde": 227.3,
+  "hasta": 192.9,
+  "rango": "Norian → Sinemurian",
+  "rank": 5,
+  "ocurrencias": 30,
+  "paises": [
+   "US",
+   "JP"
+  ]
+ },
+ "plateosaurus": {
+  "pbdb": 38644,
+  "autor": "Meyer 1837",
+  "desde": 227.3,
+  "hasta": 199.5,
+  "rango": "Norian → Hettangian",
+  "rank": 5,
+  "ocurrencias": 36,
+  "paises": [
+   "DE",
+   "FR",
+   "CH",
+   "GL",
+   "GB",
+   
+   "ZA",
+   "AR"
+  ]
+ },
+ "eudimorphodon": {
+  "pbdb": 38467,
+  "autor": "Zambelli 1973",
+  "desde": 227.3,
+  "hasta": 201.4,
+  "rango": "Norian → Rhaetian",
+  "rank": 5,
+  "ocurrencias": 13,
+  "paises": [
+   "IT",
+   "CH",
+   "LU",
+   "FR"
+  ]
+ },
+ "shonisaurus": {
+  "pbdb": 36572,
+  "autor": "Camp 1976",
+  "desde": 233.6,
+  "hasta": 201.4,
+  "rango": "Carnian → Rhaetian",
+  "rank": 5,
+  "ocurrencias": 5,
+  "paises": [
+   "US",
+   "IT",
+   "DE"
+  ]
+ },
+ "nothosaurus": {
+  "pbdb": 36442,
+  "autor": "Münster 1834",
+  "desde": 250.8,
+  "hasta": 201.4,
+  "rango": "Olenekian → Rhaetian",
+  "rank": 5,
+  "ocurrencias": 103,
+  "paises": [
+   "DE",
+   "IL",
+   "CN",
+   "NL",
+   "IT",
+   "ES",
+   "PL",
+   "FR",
+   "SA",
+   "CH",
+   "BG",
+   "HU",
+   "JO",
+   "US"
+  ]
+ },
+ "placodus": {
+  "pbdb": 36538,
+  "autor": "Agassiz 1833",
+  "desde": 250.8,
+  "hasta": 227.3,
+  "rango": "Olenekian → Carnian",
+  "rank": 5,
+  "ocurrencias": 34,
+  "paises": [
+   "DE",
+   "IL",
+   "PL",
+   "NL",
+   "IT",
+   "CN"
+  ]
+ },
+ "tanystropheus": {
+  "pbdb": 38196,
+  "autor": "von Meyer 1852",
+  "desde": 247,
+  "hasta": 201.4,
+  "rango": "Anisian → Rhaetian",
+  "rank": 5,
+  "ocurrencias": 19,
+  "paises": [
+   "DE",
+   "CH",
+   "IL",
+   "GB",
+   "CN",
+   "IT",
+   "RO",
+   "CA"
+  ]
+ },
+ "postosuchus": {
+  "pbdb": 38264,
+  "autor": "Chatterjee 1985",
+  "desde": 237,
+  "hasta": 201.4,
+  "rango": "Carnian → Rhaetian",
+  "rank": 5,
+  "ocurrencias": 31,
+  "paises": [
+   "US"
+  ]
+ },
+ "desmatosuchus": {
+  "pbdb": 38275,
+  "autor": "Case 1920",
+  "desde": 237,
+  "hasta": 205.7,
+  "rango": "Carnian → Norian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "US"
+  ]
+ },
+ "lystrosaurus": {
+  "pbdb": 39049,
+  "autor": "Cope 1870",
+  "desde": 264.28,
+  "hasta": 247,
+  "rango": "Capitanian → Olenekian",
+  "rank": 5,
+  "ocurrencias": 124,
+  "paises": [
+   "ZA",
+   "IN",
+   "CN",
+   "AQ",
+   "RU"
+  ]
+ },
+ "cynognathus": {
+  "pbdb": 39186,
+  "autor": "Seeley 1895",
+  "desde": 247,
+  "hasta": 233.6,
+  "rango": "Anisian → Carnian",
+  "rank": 5,
+  "ocurrencias": 19,
+  "paises": [
+   "ZA",
+   "NA",
+   "AR",
+   "AQ",
+   "ZM",
+   "TZ"
+  ]
+ },
+ "thrinaxodon": {
+  "pbdb": 39179,
+  "autor": "Seeley 1894",
+  "desde": 251.902,
+  "hasta": 247,
+  "rango": "Induan → Olenekian",
+  "rank": 5,
+  "ocurrencias": 18,
+  "paises": [
+   "ZA",
+   "AQ"
+  ]
+ },
+ "morganucodon": {
+  "pbdb": 39753,
+  "autor": "Kuehne 1949",
+  "desde": 205.7,
+  "hasta": 165.3,
+  "rango": "Rhaetian → Bathonian",
+  "rank": 5,
+  "ocurrencias": 14,
+  "paises": [
+   "GB",
+   "CN",
+   "CH",
+   "FR",
+   "US"
+  ]
+ },
+ "araucarioxylon": {
+  "pbdb": 161941,
+  "autor": "Kraus 1870",
+  "desde": 358.86,
+  "hasta": 5.333,
+  "rango": "Tournaisian → Messinian",
+  "rank": 5,
+  "ocurrencias": 70,
+  "paises": [
+   "IN",
+   "US",
+   "AU",
+   "MX",
+   "FR",
+   "CA",
+   "AR",
+   "GE",
+   "RU",
+   "UY",
+   "DK",
+   "CL"
+  ]
+ },
+ "cladophlebis": {
+  "pbdb": 56111,
+  "autor": "Brongniart 1849",
+  "desde": 298.9,
+  "hasta": 56,
+  "rango": "Asselian → Thanetian",
+  "rank": 5,
+  "ocurrencias": 2433,
+  "paises": [
+   "RU",
+   "CN",
+   "KZ",
+   "TJ",
+   "IN",
+   "JP",
+   "RO",
+   "US",
+   "CA",
+   "AR",
+   "UZ",
+   "GB",
+   "AU",
+   "MN",
+   "GE",
+   "UA",
+   "NZ",
+   "ZA",
+   "AQ",
+   "MX",
+   "KG",
+   "SE",
+   "PL",
+   "CL",
+   "KR",
+   "IT",
+   "AF",
+   "DE",
+   "BY",
+   "IR",
+   "FR",
+   "MG",
+   "LK",
+   "PT",
+   "SJ",
+   "ES",
+   "CO",
+   "IL",
+   "LY",
+   "MY",
+   "TM",
+   "SA",
+   "AZ",
+   "EG",
+   "PE",
+   "ZW",
+   "AM",
+   "PG",
+   "SY",
+   "TR",
+   "VN",
+   "NO",
+   "BE"
+  ]
+ },
+ "liliensternus": {
+  "pbdb": 55542,
+  "autor": "Welles 1984",
+  "desde": 227.3,
+  "hasta": 201.4,
+  "rango": "Norian → Rhaetian",
+  "ocurrencias": 5,
+  "paises": [
+   "DE",
+   "CH"
+  ]
+ }
+}

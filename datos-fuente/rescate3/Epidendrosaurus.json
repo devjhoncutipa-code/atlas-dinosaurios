@@ -1,0 +1,51 @@
+{
+ "nombre": "Epidendrosaurus",
+ "paginas": [
+  "en:Scansoriopteryx",
+  "es:Epidendrosaurus ninchengensis",
+  "de:Epidendrosaurus",
+  "fr:Scansoriopteryx",
+  "pt:Epidendrosaurus",
+  "zh:擅攀鳥龍屬",
+  "it:Scansoriopteryx",
+  "pl:Epidendrozaur"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Scansoriopteryx heilmanni.jpg",
+   "tipo": "otra",
+   "ancho": 1200,
+   "alto": 504,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Scansoriopteryx_heilmanni.jpg/330px-Scansoriopteryx_heilmanni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Epidendrosaurus ninchengensis.jpg",
+   "tipo": "otra",
+   "ancho": 1200,
+   "alto": 491,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Epidendrosaurus_ninchengensis.jpg/330px-Epidendrosaurus_ninchengensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Scansoriopteryx.png",
+   "tipo": "interpretacion",
+   "ancho": 977,
+   "alto": 751,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Scansoriopteryx.png/330px-Scansoriopteryx.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Scansor chick.png",
+   "tipo": "interpretacion",
+   "ancho": 716,
+   "alto": 1206,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Scansor_chick.png/330px-Scansor_chick.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada fr"
+  }
+ ]
+}

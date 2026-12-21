@@ -1,0 +1,38 @@
+{
+ "nombre": "Fenestrosaurus",
+ "paginas": [
+  "en:Oviraptor",
+  "es:Oviraptor philoceratops",
+  "fr:Oviraptor",
+  "zh:偷蛋龍屬"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Oviraptor philoceratops skeleton.jpg",
+   "tipo": "fosil",
+   "ancho": 2400,
+   "alto": 1275,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Oviraptor_philoceratops_skeleton.jpg/330px-Oviraptor_philoceratops_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada fr"
+  },
+  {
+   "archivo": "Oviraptor holotype.jpg",
+   "tipo": "fosil",
+   "ancho": 1990,
+   "alto": 1769,
+   "licencia": "Public domain",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Oviraptor_holotype.jpg/330px-Oviraptor_holotype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Oviraptor digital1.jpg",
+   "tipo": "interpretacion",
+   "ancho": 500,
+   "alto": 550,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Oviraptor_digital1.jpg/330px-Oviraptor_digital1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada es"
+  }
+ ]
+}

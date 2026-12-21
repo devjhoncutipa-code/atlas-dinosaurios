@@ -1,0 +1,40 @@
+{
+ "nombre": "Texasetes",
+ "paginas": [
+  "en:Texasetes",
+  "es:Texasetes pleurohalio",
+  "de:Texasetes",
+  "zh:德克薩斯龍屬",
+  "it:Texasetes pleurohalio",
+  "pl:Teksaset"
+ ],
+ "candidatas": [
+  {
+   "archivo": "NMNH-USNM337987 1.jpg",
+   "tipo": "fosil",
+   "ancho": 2164,
+   "alto": 1641,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NMNH-USNM337987_1.jpg/330px-NMNH-USNM337987_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Spinosaurus BW2.png",
+   "tipo": "interpretacion",
+   "ancho": 800,
+   "alto": 356,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Spinosaurus_BW2.png/330px-Spinosaurus_BW2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  }
+ ]
+}

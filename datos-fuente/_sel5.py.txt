@@ -1,0 +1,32 @@
+exec(open('datos-fuente/_h5.py.txt',encoding='utf8').read())
+add("alwalkeria","Alwalkeria","Arosaurio de linaje de aves y dinosaurios (posición incierta)",
+ [[0,"interpretacion","Interpretación artística de Alwalkeria."]],
+ "Un animal pequeño del Triásico de la India que durante años se tuvo por un dinosaurio terópodo; hoy se sabe que sus huesos son una mezcla de animales distintos.",
+ ["Sus fósiles se hallaron en la Formación Maleri, en Andhra Pradesh (India), y son de la edad Carniense, hace unos 235 a 228 millones de años.","Sankar Chatterjee la describió en 1987 con el nombre Walkeria; como ese nombre ya estaba ocupado, en 1994 se propuso Alwalkeria, en honor a Alick Walker.","El material incluye parte de un cráneo, unas 28 vértebras y huesos de la pata trasera.","Estudios posteriores vieron que esos restos pertenecen a varios animales no emparentados: el cráneo parece de un pseudosuquio y algunos huesos podrían ser de dinosaurio."],
+ ["Hoy se la ubica, sin certeza, entre los avemetatarsales (el linaje que lleva a dinosaurios y pterosaurios)."],
+ None,["Es una especie «quimera»: no se sabe qué huesos son realmente de Alwalkeria ni si fue un dinosaurio.","No hay una medida fiable del animal."],dino=True,rango=(237,227.3))
+add("guaibasaurus","Guaibasaurus","Dinosaurio saurisquio primitivo (probable sauropodomorfo)",
+ [[0,"fosil","Esqueleto de Guaibasaurus tal como se halló, en una exposición de Candelária (Brasil)."],[4,"interpretacion","Interpretación artística de Guaibasaurus."]],
+ "Un dinosaurio pequeño y ágil del Triásico de Brasil, de unos 2 a 3 m; los expertos discuten si fue un sauropodomorfo o un terópodo primitivo.",
+ ["Sus fósiles se hallaron cerca de Candelária y Faxinal do Soturno, en Rio Grande do Sul (Brasil), en la Formación Caturrita, de hace unos 225 millones de años (Noriense temprano).","Bonaparte y sus colegas lo nombraron en 1999 a partir de un esqueleto bastante completo; después se sumaron otros dos ejemplares.","La mayoría de los análisis lo ponen entre los sauropodomorfos, pero algunos sugieren que fue un terópodo."],
+ ["Por su tamaño pequeño, se supone que corría sobre dos patas."],
+ None,["La posición en el árbol de los dinosaurios sigue en discusión.","Las estimaciones de peso varían mucho: de unos 10 kg (Paul, 2016) a unos 35 kg (Molina-Pérez y Larramendi, 2020)."],dino=True,rango=(227.3,205.7))
+add("huayracursor","Huayracursor","Dinosaurio sauropodomorfo primitivo",
+ [[2,"fosil","Fósil holotipo de Huayracursor (CRILAR-Pv 151)."],[6,"interpretacion","Interpretación artística de Huayracursor, de Jorge Blanco."]],
+ "Un dinosaurio primitivo de cuello largo del Triásico de Argentina; su nombre significa «corredor del viento».",
+ ["Se halló un esqueleto casi completo y articulado, con cráneo, en la Formación Santo Domingo, cerca de Vinchina (La Rioja, Argentina), de la edad Carniense.","Hechenleitner y su equipo lo describieron en 2025; el nombre une «huayra» (viento, en quechua) y el latín «cursor» (corredor).","Su análisis lo coloca como hermano de Bagualosaurus, en la rama más antigua del grupo Bagualosauria."],
+ ["El nombre sugiere que corría con rapidez, pero esa característica no se ha medido."],
+ None,["Es una especie descrita hace poco (2025): su clasificación puede cambiar.","La fuente consultada no da una medida del animal."],dino=True,rango=(237,205.7))
+add("issi","Issi","Dinosaurio sauropodomorfo (plateosáurido)",
+ [[1,"fosil","Cráneo del paratipo de Issi saaneq."],[4,"interpretacion","Interpretación artística de Issi saaneq."]],
+ "El primer dinosaurio no aviano descrito de Groenlandia: un sauropodomorfo del Triásico cuyo nombre significa «hueso frío» en groenlandés.",
+ ["Sus fósiles se hallaron en la Formación Fleming Fjord, en Jameson Land (costa este de Groenlandia), y son del Triásico tardío.","El primer cráneo lo halló en 1991 un equipo de la Universidad de Harvard; en 2012 se excavaron tres esqueletos más.","Antes se asignaba a Plateosaurus; en 2021 Beccari y su equipo lo separaron como género propio, con la especie Issi saaneq.","Comparte rasgos con sauropodomorfos de Brasil, como Unaysaurus y Macrocollum."],
+ ["El nombre hace referencia al frío de Groenlandia de hoy, no al clima de entonces."],
+ None,["La fuente consultada no da una medida del animal."],dino=True,rango=(227.3,205.7))
+add("macrocollum","Macrocollum","Dinosaurio sauropodomorfo (unaysáurido)",
+ [[3,"interpretacion","Interpretación artística de Macrocollum."]],
+ "Un dinosaurio de cuello largo y marcha bípeda del Triásico de Brasil; es uno de los más antiguos que se conocen.",
+ ["Sus fósiles se hallaron en el sitio Wachholz de la Formación Candelária, en Rio Grande do Sul (Brasil), de hace unos 225 millones de años.","Se descubrió en 2012 y se presentó en 2018; el nombre significa «cuello largo» (del griego y el latín).","El ejemplar principal es un esqueleto casi completo y articulado; hay otros dos esqueletos.","Muestra señales de un sistema de sacos de aire, lo más antiguo conocido en un dinosaurio.","Se agrupa con Unaysaurus y Jaklapallisaurus en los unaysáuridos."],
+ ["Como la mayoría de los dinosaurios primitivos, caminaría sobre dos patas."],
+ None,["La fuente consultada no da una medida del animal."],dino=True,rango=(227.3,205.7))
+guardar()

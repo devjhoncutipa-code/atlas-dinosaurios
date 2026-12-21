@@ -1,0 +1,50 @@
+titanoboa f0 i4(modelo) o1
+gastornis f3 i8 o2
+icaronycteris f4 i1(NPS dibujo) o2
+darwinius f0 i8(boceto) o1
+pakicetus f0 i9 o3
+ambulocetus f0 i9(modelo con esqueleto, identidad dudosa) o1
+basilosaurus f0 f7(otra mandibula) o14 (sin interp)
+uintatherium f0 i11 o4
+arsinoitherium f0 i8 o7
+andrewsarchus f0 i12 o5
+megacerops f4 i10 o2
+paraceratherium f1 i11 o4
+hyracotherium f4 i8 o7
+kelenken f0 i12 o1(esqueleto sin rotulo claro, dudoso)
+argentavis f1 i5 o0 (esqueleto de museo sin rotulo visible, dudoso)
+livyatan f0 i10 o7(replica craneo)
+chalicotherium f0 i8 o3
+deinotherium f2 i11 o0
+platybelodon f4 i8 o3
+stegotetrabelodon f3 i6 o0
+thylacosmilus f6 i9 o4
+josephoartigasia f0 i1 (solo 2)
+sivatherium f2 i9 o5
+phorusrhacos f2 i9 o6
+pelagornis f1 i13 o3
+otodus f5 i11 o6 (mandibula reconstruida/dientes; identidad dudosa)
+daeodon f0 i12 o4
+gomphotherium f3 i10 o0
+amphicyon f4 i9 o1
+dinornis f3(ejemplar conservado, no fosil) i11 o6
+aepyornis f5 o1(huevo) o3 (sin interp)
+aenocyon f6 i9 o5
+mammuthus f2 i15(modelo) o6
+mammut f4 i10 o3
+smilodon f0 i8 o1
+homotherium f1 i8 o3
+ursus-spelaeus f5 o15 o2 (sin interp)
+megatherium f1 i10 o6
+glyptodon f1 i8 o0
+doedicurus f4 i8 o6
+macrauchenia f2 i9 o3
+toxodon f2 i12 o5
+coelodonta f0 i9 o6
+elasmotherium f1 i10(modelo) o0
+megaloceros f15 i10 o4
+gigantopithecus f3 i9 o7
+diprotodon f1 i8 o0
+thylacoleo f1 i12 o6
+procoptodon f0 i1 (solo 2)
+megalochelys f4 o2 (solo 2, sin interp)

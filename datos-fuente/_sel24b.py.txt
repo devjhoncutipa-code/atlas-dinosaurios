@@ -1,0 +1,82 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("majungasaurus","Majungasaurus","Dinosaurio abelisáurido",
+ [[0,"fosil","Esqueleto fósil montado de Majungasaurus."],[8,"interpretacion","Interpretación artística de Majungasaurus."],[6,"otra","Cráneo fósil de Majungasaurus."]],
+ "Un abelisáurido de unos 7 m de Madagascar, con un solo cuerno redondo sobre el cráneo. Fue de los últimos dinosaurios no aviares.",
+ ["Sus fósiles vienen de Madagascar y tienen entre 70 y 66 millones de años.","Se conoce una sola especie, M. crenatissimus.","Tenía un cráneo ancho, hocico corto y rugoso y más dientes que casi todos los abelisáuridos.","Su cuerno se tomó al principio por la cúpula de un paquicefalosaurio; por eso se llamó Majungatholus.","Pesaba más de una tonelada."],
+ None,T("Majungasaurus",6.5,7),None,dino=True)
+
+add("carnotaurus","Carnotaurus","Dinosaurio abelisáurido con cuernos",
+ [[0,"fosil","Esqueleto fósil montado de Carnotaurus."],[10,"interpretacion","Interpretación artística de Carnotaurus."],[1,"otra","Cráneo fósil de Carnotaurus."]],
+ "Un carnívoro ligero de 7,5 a 8 m de Argentina, con dos cuernos gruesos sobre los ojos, único entre los carnívoros.",
+ ["El único esqueleto se halló en 1984 en la provincia de Chubut, en la Formación La Colonia.","Sus fósiles tienen entre 69 y 66 millones de años.","Pesaba entre 1,3 y 2,1 toneladas.","Es de los terópodos del hemisferio sur mejor conocidos.","Pertenece a los abelisáuridos, depredadores grandes de Gondwana."],
+ None,T("Carnotaurus",7.5,8),None,dino=True)
+
+add("abelisaurus","Abelisaurus","Dinosaurio abelisáurido",
+ [[0,"fosil","Cráneo fósil de Abelisaurus."],[11,"interpretacion","Interpretación artística: dibujo de Abelisaurus."],[4,"otra","Cráneo fósil de Abelisaurus en otra vista."]],
+ "Un carnívoro de unos 7,4 m de Argentina, conocido solo por un cráneo parcial. Da nombre a la familia de los abelisáuridos.",
+ ["José Bonaparte y Fernando Novas lo describieron en 1985.","El ejemplar principal se halló en 1983 en las canteras del lago Pellegrini (Patagonia).","Su nombre honra a Roberto Abel, descubridor y director del museo de Cipolletti.","Es de la edad Campaniense."],
+ None,T("Abelisaurus",7.4,7.5),["Solo se conoce un cráneo parcial, así que el largo es un cálculo incierto."],dino=True)
+
+add("megaraptor","Megaraptor","Dinosaurio megaraptor",
+ [[0,"fosil","Esqueleto fósil montado de Megaraptor."],[9,"interpretacion","Interpretación artística de la cabeza de Megaraptor."],[11,"otra","Garra fósil de Megaraptor."]],
+ "Un gran carnívoro de la Patagonia con una garra enorme en la mano. Da nombre al grupo de los megaraptores.",
+ ["Fernando Novas halló el ejemplar principal en 1996 en la Formación Portezuelo (Argentina) y lo nombró en 1998.","Sus fósiles tienen unos 90 a 88 millones de años.","Primero se creyó que la garra grande era del pie y que era un dromeosáurido gigante; otro ejemplar mostró que era de la mano.","Se conoce por siete esqueletos parciales."],
+ None,None,None,dino=True)
+
+add("unenlagia","Unenlagia","Dinosaurio unenlagino",
+ [[7,"fosil","Fósil de Unenlagia."],[8,"interpretacion","Interpretación artística de Unenlagia."],[5,"otra","Esqueleto fósil montado de un terópodo parecido."]],
+ "Un terópodo patagónico emparentado con las aves. Su nombre significa «medio pájaro» en mapuche.",
+ ["Fernando Novas y Pablo Puerta lo describieron en 1997 con un esqueleto hallado en 1996 en Neuquén.","Viene de la Formación Portezuelo, del Coniaciense.","Se han descrito dos especies: U. comahuensis y U. paynemili.","Su nombre viene de «uñùm» (pájaro) y «llag» (mitad) en mapuche."],
+ None,None,["No se confirmó que la foto de fósil sea del ejemplar original.","El cráneo no se conoce en el ejemplar principal."],dino=True)
+
+add("austroraptor","Austroraptor","Dinosaurio unenlagino",
+ [[0,"fosil","Esqueleto fósil montado de Austroraptor."],[10,"interpretacion","Interpretación artística de Austroraptor."],[7,"otra","Mandíbula fósil de Austroraptor en una figura."]],
+ "Un carnívoro de 5 a 6 m y hasta 520 kg, de Argentina, uno de los paravianos más grandes que se conocen.",
+ ["El ejemplar principal se recogió en 2002 en la Formación Allen, en Río Negro (Argentina).","Es una sola especie, A. cabazai, de las edades Campaniense y Maastrichtiense.","Pesaba entre 300 y 520 kg.","Es un carnívoro de dos patas, de complexión moderada."],
+ None,T("Austroraptor",5,6),None,dino=True)
+
+add("deinocheirus","Deinocheirus","Dinosaurio ornitomimosaurio gigante",
+ [[6,"fosil","Brazos fósiles de Deinocheirus."],[8,"interpretacion","Interpretación artística de Deinocheirus."],[1,"otra","Cráneo y cuello fósiles de Deinocheirus."]],
+ "El mayor ornitomimosaurio: 11 m y 6,5 toneladas, con brazos de 2,4 m. Se conoció durante casi 50 años solo por sus brazos.",
+ ["En 1965 se hallaron los brazos y huesos del hombro en la Formación Nemegt (Mongolia); el género se nombró en 1970.","Dos ejemplares más completos se describieron en 2014.","Partes de esos ejemplares habían sido saqueadas y se devolvieron a Mongolia.","Su nombre significa «mano horrible».","Tenía muchos huesos huecos y garras grandes y romas en tres dedos."],
+ None,T("Deinocheirus",11,11.1),["Se conoció sobre todo por los brazos; los demás datos son de los ejemplares de 2014."],dino=True)
+
+add("gallimimus","Gallimimus","Dinosaurio ornitomimosaurio",
+ [[1,"fosil","Fósil de Gallimimus u ornitomimosaurio parecido."],[8,"interpretacion","Interpretación artística de Gallimimus."],[2,"otra","Cráneo fósil de un ornitomimosaurio."]],
+ "El mayor de los ornitomímidos conocidos: unos 6 m, de largo cuello y pico sin dientes, parecido a un avestruz.",
+ ["Expediciones polaco-mongolas lo hallaron en el desierto de Gobi en los años 1960; la especie se nombró en 1972.","Su nombre significa «imitador de gallina», por las vértebras del cuello.","Pesaba unos 400 a 490 kg y medía 1,9 m de alto en la cadera.","Hay ejemplares de varias edades de crecimiento."],
+ None,T("Gallimimus",6,6.1),["No se pudo confirmar con certeza a qué especie corresponden las fotos de fósil."],dino=True)
+
+add("struthiomimus","Struthiomimus","Dinosaurio ornitomimosaurio",
+ [[7,"fosil","Fósil de Struthiomimus."],[8,"interpretacion","Interpretación artística de Struthiomimus."],[12,"otra","Cráneo fósil de un ornitomimosaurio."]],
+ "Un dinosaurio parecido a un avestruz, de patas largas y pico sin dientes, común en el Parque Provincial de los Dinosaurios (Alberta).",
+ ["Lawrence Lambe halló restos incompletos en 1901 y los nombró Ornithomimus altus.","Su nombre significa «imitador de avestruz».","Sus fósiles vienen del oeste de Norteamérica.","Probablemente era herbívoro u omnívoro: comía plantas y pequeños animales."],
+ None,None,["El cráneo de «otra vista» no está confirmado como de este género."],dino=True)
+
+add("therizinosaurus","Therizinosaurus","Dinosaurio terizinosáurido gigante",
+ [[1,"fosil","Garras fósiles de Therizinosaurus."],[8,"interpretacion","Interpretación artística de Therizinosaurus."],[4,"otra","Brazo fósil de un terizinosáurido."]],
+ "Un terizinosáurido enorme de Mongolia, famoso por sus garras de más de medio metro. Su nombre significa «lagarto guadaña».",
+ ["Una expedición mongola halló los primeros restos en 1948 en el desierto de Gobi; Evgeny Maleev lo describió en 1954.","Viene de la Formación Nemegt, del Maastrichtiense.","Se conoce por pocos huesos, sobre todo garras gigantes de las manos.","Se calcula de 9 a 10 m de largo, 4 a 5 m de alto y más de 5 toneladas.","Tenía cuello largo, pico y un torso ancho para procesar plantas."],
+ None,T("Therizinosaurus",9,10),["Se conoce por pocos huesos, así que las medidas son cálculos."],dino=True)
+
+add("oviraptor","Oviraptor","Dinosaurio oviraptorosaurio",
+ [[7,"fosil","Esqueleto fósil montado de un oviraptorosaurio."],[9,"interpretacion","Interpretación artística de Oviraptor."],[0,"otra","Esquema del esqueleto de Oviraptor."]],
+ "Un dinosaurio emplumado de pico sin dientes. Su nombre, «ladrón de huevos», se basó en un error: lo hallaron sobre un nido que era suyo.",
+ ["Una expedición de Roy Chapman Andrews recogió los primeros restos en 1923 en la Formación Djadokhta (Mongolia).","Henry Fairfield Osborn lo nombró en 1924.","Se creyó que robaba huevos de ceratopsios, por eso el nombre; esa idea cambió después.","Medía de 1,6 a 2 m y pesaba de 33 a 40 kg.","Solo se conoce un esqueleto parcial y un nido de unos quince huevos."],
+ None,T("Oviraptor",1.6,2),["La foto de fósil es un montaje de museo de un oviraptorosaurio; no se confirmó que sea de este género."],dino=True)
+
+add("citipati","Citipati","Dinosaurio oviraptorosaurio",
+ [[4,"fosil","Fósil de Citipati sobre su nido de huevos."],[11,"interpretacion","Interpretación artística de Citipati."],[2,"otra","Otro fósil de Citipati en posición de nido."]],
+ "Un oviraptorosaurio de unos 2,5 a 2,9 m, famoso por ejemplares fosilizados cubriendo sus nidos de huevos como las aves.",
+ ["Se halló en Ukhaa Tolgod, en la Formación Djadochta (Mongolia), en los años 1990; se describió en 2001.","Sus fósiles tienen entre 75 y 71 millones de años.","Su nombre significa «señor de la pira funeraria».","Los ejemplares en posición de incubar ayudaron a entender la relación entre dinosaurios y aves.","Antes se asignaban a Oviraptor."],
+ None,T("Citipati",2.5,2.9),None,dino=True)
+
+add("gigantoraptor","Gigantoraptor","Dinosaurio oviraptorosaurio gigante",
+ [[2,"fosil","Esqueleto fósil montado de Gigantoraptor."],[9,"interpretacion","Interpretación artística de Gigantoraptor."],[1,"otra","Esqueleto montado de Gigantoraptor en un museo."]],
+ "El mayor oviraptorosaurio conocido: 8 m y 1,4 a 2 toneladas, de piernas y brazos largos y pico sin dientes.",
+ ["Sus primeros restos se hallaron en 2005 en la Formación Iren Dabasu, en Mongolia Interior (China).","El fémur y la tibia miden más de 1 m.","Su columna tenía muchos huecos de aire.","Hoy se lo clasifica como cenagnátido, aunque antes se lo tomó por un oviráptórido primitivo.","Su nombre significa «ladrón gigante»."],
+ ["Por su tamaño pudo perder parte de las plumas que tenían sus parientes pequeños."],
+ T("Gigantoraptor",8,8.6),None,dino=True)
+
+guardar()

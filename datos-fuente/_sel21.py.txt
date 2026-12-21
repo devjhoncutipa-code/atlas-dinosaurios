@@ -1,0 +1,160 @@
+import json
+P=json.load(open('datos-fuente/mundo/pbdb-2-1.json',encoding='utf8'))
+def T(n,a,b,u="m"): return {"min":a,"max":b,"unidad":u,"fuente":{"titulo":f"Wikipedia: {n}","url":f"https://en.wikipedia.org/wiki/{n.split(' ')[0]}"}}
+E=[]
+def add(id,nombre,grupo,imgs,resumen,sabido,supuesto=None,tamano=None,sin=None,dino=False,wiki=None,wt=None):
+    p=P[id]
+    d={"id":id,"nombre":nombre,"periodo":"Triásico","autor":p.get("autor",""),"wiki":wiki or nombre,"grupo":grupo,"imagenes":imgs,"resumen":resumen,"sabido":sabido}
+    if wt: d["wikiTitulo"]=wt
+    if dino: d["dino"]=True
+    if supuesto: d["supuesto"]=supuesto
+    if tamano: d["tamano"]=tamano
+    if sin: d["sinConfirmar"]=sin
+    d.update({"desde":p["desde"],"hasta":p["hasta"],"paises":p["paises"],"pbdb":p["pbdb"]})
+    E.append(d)
+
+# ---------- Dinosaurios ----------
+add("eoraptor","Eoraptor","Dinosaurio sauropodomorfo primitivo",
+ [[1,"fosil","Esqueleto montado de Eoraptor lunensis en un museo."],[11,"interpretacion","Interpretación artística de Eoraptor, un dinosaurio pequeño y ligero."],[3,"otra","Cráneo de Eoraptor lunensis en un museo."]],
+ "Un dinosaurio pequeño y ligero, de los más antiguos que se conocen, hallado en el noroeste de Argentina. Medía poco más de un metro.",
+ ["Los primeros huesos los hallaron en 1991 Ricardo Martínez y Paul Sereno, en la Formación Ischigualasto (Argentina). Se describió en 1993.","Su nombre significa «ladrón del amanecer del Valle de la Luna». Se conoce por un esqueleto casi completo y bien conservado, y por otros fragmentarios.","Medía de 1,2 a 1,3 m y pesaba unos 10 kg o menos. Corría erguido sobre las patas traseras. Las manos tenían cinco dedos, y los tres más largos terminaban en garras grandes.","Tenía dientes de varias formas, lo que sugiere que comía de todo: carne y plantas."],
+ ["Por sus dientes se supone que era omnívoro. Las garras de las manos se habrían usado para sujetar presas."],
+ T("Eoraptor",1.2,1.3),["Al describirlo se le tomó por un dinosaurio carnívoro (terópodo). Hoy se considera un sauropodomorfo primitivo, pero su clasificación se ha discutido.","Wikipedia da una edad de 231 a 228 millones de años; la base de datos, de 234 a 227. Se usa el de la base de datos."],dino=True)
+
+add("herrerasaurus","Herrerasaurus","Dinosaurio carnívoro primitivo (herrerasáurido)",
+ [[0,"fosil","Esqueleto montado de Herrerasaurus en un museo."],[8,"interpretacion","Interpretación artística de Herrerasaurus: depredador ágil con cola larga."],[6,"otra","Cráneo de Herrerasaurus en el Museo Field (Chicago): se ven los dientes curvos."]],
+ "Un depredador primitivo de unos 6 m, de los dinosaurios más antiguos del registro fósil. Todos sus fósiles vienen de una misma formación del noroeste de Argentina.",
+ ["Medía unos 6 m y pesaba cerca de 350 kg. Era carnívoro. Osvaldo Reig lo describió en 1963 y lo nombró en honor de Victorino Herrera, el cabrero que vio los primeros huesos.","Todos los fósiles vienen de la Formación Ischigualasto (Argentina), de hace unos 231 millones de años. Allí también se halló Eoraptor.","Durante años se le clasificó de muchas formas por tener restos fragmentarios. En 1988 un equipo dirigido por Paul Sereno halló un cráneo completo y un esqueleto casi entero, y desde entonces se le considera un dinosaurio saurisquio primitivo.","Ischisaurus y Frenguellisaurus, nombres que se usaron antes, hoy se consideran el mismo animal (uno es un ejemplar joven)."],
+ None,None,["Wikipedia dice que es «probablemente» un dinosaurio saurisquio: su lugar exacto en el árbol sigue discutido. Algunos investigadores lo han considerado un arcosaurio que no era dinosaurio.","Wikipedia da dos fechas para el hallazgo de Herrera: 1958 y 1959."],dino=True)
+
+add("staurikosaurus","Staurikosaurus","Dinosaurio carnívoro primitivo (herrerasáurido)",
+ [[2,"fosil","Esqueleto montado de Staurikosaurus pricei en un museo."],[8,"interpretacion","Interpretación artística de Staurikosaurus."],[1,"otra","Cráneo de Staurikosaurus en el museo Eça (Santa María, Brasil)."]],
+ "Un pequeño dinosaurio carnívoro del Triásico de Brasil, ágil y de cola larga. Se conoce por restos incompletos.",
+ ["Su nombre significa «lagarto de la Cruz del Sur». Edwin Colbert lo describió en 1970 con fósiles de la Formación Santa María (Brasil).","Medía unos 2,1 a 2,25 m. Se conoce parte de la columna, las patas y una mandíbula grande. Los dientes eran aserrados y curvos hacia atrás, propios de un carnívoro.","Tenía solo dos vértebras uniendo la cadera con la columna, un rasgo muy primitivo. La cola tenía más de 40 vértebras y se mantenía recta al correr.","Por la forma de sus patas se piensa que corría rápido para su tamaño."],
+ ["Aunque no se conocen todos sus huesos, se supone que tenía cinco dedos en manos y pies, como otros dinosaurios primitivos."],
+ T("Staurikosaurus",2.1,2.25),["Wikipedia da una edad de unos 225 millones de años; la base de datos, de 237 a 227. Se usa el de la base de datos.","Un cálculo de peso (12 kg) es de Gregory Paul y no está confirmado."],dino=True)
+
+add("eodromaeus","Eodromaeus","Dinosaurio terópodo primitivo (probable)",
+ [[4,"fosil","Esqueleto montado de Eodromaeus murphi en un museo."],[7,"interpretacion","Interpretación artística de Eodromaeus: un depredador pequeño y veloz."],[1,"otra","Esqueleto de Eodromaeus en una sala de exposición."]],
+ "Un dinosaurio pequeño y veloz de Argentina, de unos 1,2 m. Se le ha comparado con el antepasado común de todos los dinosaurios.",
+ ["Los primeros fósiles se hallaron en 1996 en la Formación Ischigualasto (Argentina), por Ricardo Martínez y el voluntario Jim Murphy. Al principio se creyó que era una especie de Eoraptor.","Se describió en 2011 y su nombre significa «corredor del amanecer». Se conoce por seis ejemplares; el más completo está aplastado, pero casi entero.","Medía unos 1,2 m, pesaba entre 4,5 y 7 kg, tenía el cráneo de unos 12 cm y las patas traseras largas.","Al describirlo se dijo que era uno de los terópodos más antiguos, y que Eoraptor era un sauropodomorfo."],
+ ["Paul Sereno calculó que podía correr a unos 32 km por hora. Lo ha citado como parecido al «Eva» de los dinosaurios, el antepasado común que se predice."],
+ None,["Wikipedia dice que es un terópodo «probable»: su clasificación puede cambiar.","Las estimaciones de peso varían: 4,5 a 6,8 kg en una nota de prensa y 7,1 kg en un estudio de 2018."],dino=True)
+
+add("saturnalia","Saturnalia","Dinosaurio sauropodomorfo primitivo",
+ [[0,"interpretacion","Interpretación artística de Saturnalia tupiniquim."],[1,"interpretacion","Otra interpretación artística de Saturnalia."],[2,"otra","Reconstrucción dibujada del esqueleto de Saturnalia tupiniquim, hecha con los huesos conocidos."]],
+ "Un dinosaurio pequeño y primitivo, de unos 1,5 m, del sur de Brasil. Es de los más antiguos que se conocen y de los sauropodomorfos del Carniense mejor estudiados.",
+ ["Los primeros fósiles se recogieron en el verano austral de 1998 en Santa María (Rio Grande do Sul, Brasil). Algunos se hallaron durante el Carnaval.","En 1999 Max Langer, Fernando Abdala, Martha Richter y Michael Benton lo describieron con tres esqueletos. El nombre viene de la fiesta romana de las Saturnales, por el Carnaval, y «tupiniquim» es una palabra para lo brasileño.","Era pequeño y bípedo. Los fósiles vienen de un solo sitio de la Formación Santa María; la edad máxima de la roca es de unos 233 millones de años.","Es uno de los sauropodomorfos del Carniense mejor estudiados."],
+ None,None,["No encontré una foto de fósil con licencia libre en Wikimedia Commons: las tres imágenes son reconstrucciones hechas por personas.","La base de datos lista también Zimbabue; Wikipedia solo menciona Brasil.","Otro fósil, descrito como Nhandumirim, podría ser un ejemplar joven de Saturnalia."],dino=True,wiki="Saturnalia_(dinosaur)",wt="Saturnalia (dinosaurio)")
+
+add("coelophysis","Coelophysis","Dinosaurio terópodo (celofisoide)",
+ [[3,"fosil","Réplica del fósil de un Coelophysis bauri de Ghost Ranch (Nuevo México) en una losa."],[10,"interpretacion","Interpretación artística de Coelophysis."],[1,"otra","Bloque con muchos esqueletos de Coelophysis de la cantera de Ghost Ranch."]],
+ "Un dinosaurio pequeño, delgado y veloz de hasta 3 m, uno de los más antiguos que se conocen. De él se han hallado muchísimos esqueletos en el suroeste de Estados Unidos.",
+ ["Edward Drinker Cope lo describió en 1889 con fósiles recogidos por David Baldwin en 1881 en Nuevo México. El nombre significa «forma hueca».","Era un carnívoro bípedo, ligero y esbelto, de hasta 3 m. Es uno de los dinosaurios de los que más ejemplares se han hallado.","Hay fósiles en Ghost Ranch, Nuevo México, en la Formación Chinle, de hace unos 215 a 201 millones de años.","Se han hallado restos parecidos en otras partes del mundo en rocas del Triásico Superior y el Jurásico Inferior."],
+ None,None,["Wikipedia da una edad de 215 a 201,4 millones de años; la base de datos da 227 a 193. Se usa el de la base de datos.","Megapnosaurus se consideró una especie de Coelophysis; hoy se considera otro género, aunque se ha discutido.","La imagen de fósil es una réplica; el original está en otro museo."],dino=True)
+
+add("plateosaurus","Plateosaurus","Dinosaurio sauropodomorfo («prosaurópodo»)",
+ [[1,"fosil","Esqueleto montado de Plateosaurus engelhardti en el Museo de Historia Natural de Núremberg."],[8,"interpretacion","Interpretación artística de Plateosaurus."],[6,"otra","Mano fósil de Plateosaurus, con sus garras grandes."]],
+ "Un dinosaurio herbívoro de cuello largo, el primero de su tipo que se conoció bien. De él se han hallado más de cien esqueletos en Europa.",
+ ["Johann Friedrich Engelhardt halló los primeros huesos en 1834 cerca de Núremberg (Alemania). Hermann von Meyer lo describió tres años después. Es el quinto género de dinosaurio nombrado que sigue siendo válido.","Es de los dinosaurios mejor conocidos: más de 100 esqueletos, algunos casi completos. En Suabia (Alemania) lo llaman «dragón suabo».","Era un herbívoro bípedo con cráneo pequeño, cuello largo y flexible, patas traseras fuertes y manos con garras grandes en tres dedos.","El tamaño variaba mucho entre adultos: de 4,8 a 10 m y de 600 a 4.000 kg."],
+ ["Las garras de las manos se habrían usado quizá para defenderse y para alimentarse."],
+ T("Plateosaurus",4.8,10),["Wikipedia sitúa sus fósiles en Europa Central y Norte; la base de datos registra 7 países, incluidos Groenlandia, Sudáfrica y Argentina, algunos quizá de otro género.","Wikipedia da una edad de 214 a 204 millones de años; la base de datos, de 227 a 200. Se usa el de la base de datos.","Hay tres especies válidas, pero no hay acuerdo general sobre cuáles son."],dino=True)
+
+add("liliensternus","Liliensternus","Dinosaurio terópodo primitivo (neoterópodo)",
+ [[1,"fosil","Esqueleto montado de Liliensternus liliensterni en una vitrina."],[4,"interpretacion","Interpretación artística de Liliensternus."],[0,"interpretacion","Interpretación: modelo de Liliensternus en un museo."]],
+ "Un dinosaurio carnívoro de Alemania de más de 5 m, el terópodo del Triásico mejor representado de Europa y uno de los mayores.",
+ ["Era un carnívoro bípedo que podía llegar a unos 5,15 m, con un peso estimado entre 127 y 200 kg.","Se conoce por dos individuos parciales, con partes del cráneo, las mandíbulas, la columna y las extremidades.","Los fósiles vienen de Alemania y Suiza, de hace unos 210 millones de años.","Se le ha considerado un intermedio entre Coelophysis y Dilophosaurus. La tibia era más corta que el fémur, como en Dilophosaurus."],
+ ["Muchas reconstrucciones le dan una cresta como la de Dilophosaurus, pero el cráneo es poco conocido."],
+ T("Liliensternus",5.15,9),["Se cree que los ejemplares conocidos eran jóvenes o subadultos. Restos fragmentarios que podrían ser de adultos sugieren de 7 a 9 m, pero no es seguro.","Wikipedia da unos 210 millones de años; la base de datos, de 227 a 201."],dino=True)
+
+# ---------- Su mundo ----------
+add("eudimorphodon","Eudimorphodon","Pterosaurio primitivo",
+ [[1,"fosil","Fósil de Eudimorphodon ranzii en una losa, con sus alas extendidas."],[8,"interpretacion","Interpretación artística de Eudimorphodon con las alas abiertas."],[6,"otra","Otro ejemplar fósil de Eudimorphodon."]],
+ "Uno de los pterosaurios más antiguos que se conocen, de unos 100 cm de envergadura, hallado en Italia. Se encontró casi completo.",
+ ["Mario Pandolfi halló el esqueleto casi completo en 1973 en Cene (Italia), en lutitas del Triásico Superior (Noriense, hace unos 219 a 215 millones de años). Rocco Zambelli lo describió ese año.","Tenía una envergadura de unos 100 cm. Se conocen varios esqueletos, incluidos ejemplares jóvenes.","Hoy solo se acepta una especie, E. ranzii. Otras que se le asignaron pasaron a nuevos géneros (Carniadactylus, Arcticodactylus, Austriadraco).","En 1986 se hallaron en Texas fragmentos de mandíbula con dientes de varias puntas parecidos a los suyos; podrían ser de este género, pero no se puede asegurar."],
+ None,None,["La base de datos lo registra de hace 227 a 201 millones de años; Wikipedia, de 219 a 215. Se usa el de la base de datos.","No encontré un rango de tamaño con fuente: la envergadura de 100 cm es un valor único."])
+
+add("shonisaurus","Shonisaurus","Ictiosaurio gigante",
+ [[0,"fosil","Cráneo de Shonisaurus en un museo."],[5,"interpretacion","Interpretación artística de Shonisaurus popularis."],[2,"otra","Esqueleto de Shonisaurus montado en un museo."]],
+ "Un ictiosaurio muy grande del Triásico Superior, de unos 14 m. Es el fósil oficial del estado de Nevada, donde se halló un yacimiento con 37 ejemplares.",
+ ["Los primeros fósiles se encontraron en Nevada (Estados Unidos) en 1920 y se excavaron treinta años después. El yacimiento tenía los restos de 37 ictiosaurios muy grandes.","Su nombre significa «lagarto de los montes Shoshone». S. popularis es el fósil oficial de Nevada desde 1984.","S. popularis medía de 13,5 a 15 m y pesaba de 22 a 30 toneladas. El cráneo medía unos 2,75 m.","Tenía el hocico largo y las aletas mucho más largas y estrechas que otros ictiosaurios. Los dientes y el contenido del estómago muestran que cazaba vertebrados y moluscos con concha."],
+ ["Antes se le dibujaba rechoncho, pero los estudios desde los años noventa muestran un cuerpo más delgado."],
+ T("Shonisaurus",13.5,15),["Una especie de Canadá, S. sikanniensis, se calculó en 21 m y 81 toneladas, entre los mayores reptiles marinos. Su pertenencia al género se ha discutido.","Wikipedia da 227 millones de años; la base de datos, de 234 a 201. Se usa el de la base de datos."])
+
+add("nothosaurus","Nothosaurus","Reptil marino (notosaurio)",
+ [[2,"fosil","Esqueleto completo de Nothosaurus giganteus en una vitrina de museo."],[12,"interpretacion","Interpretación artística de Nothosaurus bajo el agua."],[5,"otra","Réplica del cráneo de Nothosaurus giganteus, vista desde arriba."]],
+ "Un reptil marino del Triásico de unos 4 m, con patas palmeadas y mandíbulas largas con dientes en forma de aguja. Es el notosaurio mejor conocido.",
+ ["Su nombre significa «falso lagarto». La especie tipo, N. mirabilis, se nombró en 1834 con fósiles del Muschelkalk de Alemania.","Hay unas doce especies. Sus fósiles se hallaron por el antiguo océano Tetis, desde el norte de África y Europa hasta China.","Tenía el cráneo ancho y plano, mandíbulas largas con dientes en aguja y dedos largos y palmeados.","Unas huellas halladas en Yunnan (China) se han interpretado como marcas de paletas que escarbaban el fondo para sacar presas ocultas."],
+ ["Se cree que se movía como las focas actuales: nadaba con la cola, las patas y los pies palmeados, y atrapaba peces y otros animales marinos."],
+ T("Nothosaurus",4,7),["Wikipedia da una edad de 245 a 228 millones de años; la base de datos, de 251 a 201. Se usa el de la base de datos.","Las huellas de China se atribuyen a un notosaurio en parte por eliminación, no con certeza."])
+
+add("placodus","Placodus","Reptil marino (placodonto)",
+ [[2,"fosil","Réplica del esqueleto de Placodus gigas en un museo."],[12,"interpretacion","Interpretación: reconstrucción de Placodus gigas."],[7,"otra","Cráneo de Placodus, con sus dientes planos."]],
+ "Un reptil marino robusto del Triásico Medio, de unos 2,5 a 3 m, con dientes planos para triturar conchas. Sus fósiles se hallaron en Europa y China.",
+ ["Su nombre viene del griego y significa «diente de placa». Antes de conocerse el animal, los dientes se tomaban por dientes de pez.","Era robusto, de cola larga, cuello corto y cráneo pesado. Tenía incisivos como cinceles para arrancar conchas y dientes anchos y planos para aplastarlas.","Tenía huesos densos, costillas del vientre pesadas y una hilera de protuberancias sobre la columna. Pesaba, así que no flotaba y podía quedarse en el fondo.","Se halló en Alemania, Francia, Polonia y China, en rocas de hace unos 240 millones de años."],
+ ["Se supone que comía moluscos, braquiópodos y crustáceos del fondo. La armadura lo protegería, pero lo haría torpe fuera del agua."],
+ T("Placodus",2.5,3),["Wikipedia lo ubica hace unos 240 millones de años; la base de datos, de 251 a 227. Se usa el de la base de datos.","La imagen de fósil es una réplica."])
+
+add("tanystropheus","Tanystropheus","Reptil de cuello larguísimo (arcosauromorfo)",
+ [[5,"fosil","Fósil de Tanystropheus del Monte San Giorgio: se ve la larga línea del cuello."],[12,"interpretacion","Interpretación artística de Tanystropheus nadando."],[3,"otra","Otro ejemplar fósil de Tanystropheus del Monte San Giorgio."]],
+ "Un reptil del Triásico con un cuello más largo que el cuerpo y la cola juntos. Algunas especies llegaban a unos 6 m.",
+ ["Su cuello tenía solo 13 vértebras, muy alargadas y reforzadas con costillas largas.","Los fósiles más completos vienen de la Formación Besano, en el Monte San Giorgio (frontera entre Italia y Suiza). Se halló también en Europa, Asia y Norteamérica.","Hay al menos tres especies válidas: T. conspicuus (Alemania y Polonia), T. longobardicus y T. hydroides (distinguida en 2020).","T. longobardicus se describió en 1886 y se tomó por un pterosaurio (se le llamó «Tribelesodon»). Más tarde se vio que las supuestas «alas» eran vértebras del cuello."],
+ ["T. longobardicus tenía dientes de tres puntas que servirían para sujetar presas resbalosas. T. hydroides tenía grandes colmillos al frente, parecidos a los de animales que cazan en el agua."],
+ None,["La mayoría de los fósiles son del Triásico Medio, de depósitos marinos o costeros, pero un fósil de Nueva Escocia viene de sedimentos de agua dulce.","La base de datos lo registra de hace 247 a 201 millones de años."])
+
+add("postosuchus","Postosuchus","Arcosaurio carnívoro (rauisúquido)",
+ [[5,"fosil","Cráneo de Postosuchus, con sus dientes en forma de daga."],[10,"interpretacion","Interpretación artística de Postosuchus kirkpatricki."],[3,"otra","Esqueleto de Postosuchus en una exposición de museo."]],
+ "Un gran depredador del Triásico Superior de Norteamérica, pariente de los cocodrilos y no de los dinosaurios. Medía de 5 a 6 m.",
+ ["No es un dinosaurio: es un rauisúquido, del linaje de los cocodrilos (pseudosuquios). Su nombre alude a la Cantera Post, en Texas, donde se hallaron muchos fósiles.","Es de los mayores carnívoros del Triásico Superior: superaba a los pequeños dinosaurios de su tiempo, como Coelophysis.","Tenía el esqueleto robusto, el cráneo hondo con dientes como dagas y una cola larga. El cráneo del ejemplar tipo medía 55 cm.","Se conocen dos especies: P. kirkpatricki y P. alisonae. Tenía placas óseas (osteodermos) en el cuello y el lomo."],
+ ["Los brazos cortos y las vértebras sugieren que pudo ser sobre todo bípedo. Se supone que cazaba grandes herbívoros, como los dicinodontes, y dinosaurios pequeños."],
+ T("Postosuchus",5,6),["La imagen «otra vista» viene de una categoría de Commons y no se verificó la especie de cada esqueleto.","Se dijo que tenía cuatro vértebras en la cadera, pero esas eran de Shuvosaurus; son dos."])
+
+add("desmatosuchus","Desmatosuchus","Arcosaurio acorazado (aetosaurio)",
+ [[1,"fosil","Cráneo de Desmatosuchus, con el hocico en forma de pala."],[12,"interpretacion","Interpretación artística de Desmatosuchus spurensis."],[3,"otra","Esqueleto montado de Desmatosuchus en un museo."]],
+ "Un reptil acorazado del Triásico Superior, de unos 4,5 a 5 m, con grandes púas en los hombros. Es pariente de los cocodrilos.",
+ ["Era un arcosaurio del orden de los aetosaurios, con el cuerpo cubierto de placas óseas en cuatro hileras. Las placas laterales tenían púas.","Medía de 4,5 a más de 5 m y pesaba de 280 a 300 kg. Lo más típico eran las enormes «púas de hombro» de las escápulas.","Tenía las patas delanteras mucho más cortas que las traseras. El cráneo, pequeño, medía unos 37 cm.","Era el único aetosaurio sin dientes en el premaxilar, que formaba una especie de pala. Se halló en Norteamérica y quizá en la India."],
+ None,T("Desmatosuchus",4.5,5),["La presencia en la India es posible, no segura."])
+
+add("lystrosaurus","Lystrosaurus","Dicinodonte (sinápsido herbívoro)",
+ [[2,"fosil","Esqueleto montado de Lystrosaurus georgi en un museo."],[9,"interpretacion","Interpretación artística de Lystrosaurus."],[6,"otra","Esqueleto de Lystrosaurus en una exposición."]],
+ "Un herbívoro robusto con dos colmillos, que sobrevivió a la mayor extinción de la historia y se volvió el animal terrestre más común del Triásico Inferior.",
+ ["Su nombre significa «lagarto pala». Elias Root Beadle halló el primer cráneo y Edward Drinker Cope lo describió en 1870.","Tenía solo dos dientes, dos colmillos, y un pico duro para cortar plantas. Era pesado y se movía con una marcha medio extendida.","Sobrevivió a la extinción del final del Pérmico (hace unos 252 millones de años) y fue muy abundante después. Es el vertebrado terrestre más común en rocas del Triásico Inferior.","Se han hallado fósiles en la Antártida, India, China, Mongolia, Rusia europea y Sudáfrica. El hallazgo en la Antártida apoyó la idea de que los continentes estuvieron unidos."],
+ ["Por la forma de sus hombros y caderas, se piensa que era un buen cavador y que anidaba en madrigueras."],
+ None,["Existió desde el Pérmico Superior hasta el Triásico Inferior. Se ubicó en el Triásico, donde fue más abundante; la base de datos lo registra desde el Pérmico.","Durante décadas se creyó que había muchas especies más; hoy se reconocen entre cuatro y seis.","No encontré un tamaño con fuente."])
+
+add("cynognathus","Cynognathus","Cinodonte (sinápsido cercano a los mamíferos)",
+ [[2,"fosil","Cráneo fósil de Cynognathus."],[12,"interpretacion","Interpretación artística de Cynognathus crateronotus."],[8,"interpretacion","Interpretación: modelo de Cynognathus en un parque."]],
+ "Un depredador del Triásico Medio, pariente cercano de los mamíferos, con una cabeza enorme de hasta 40 cm. Se halló en el hemisferio sur.",
+ ["Su nombre significa «mandíbula de perro». Harry Govier Seeley halló un cráneo en 1889 en Sudáfrica y nombró el género en 1894. Solo se reconoce una especie, C. crateronotus.","Era un animal robusto de unos 1,2 m del hocico a la cola corta, y hasta 2 m en total. Pesaba de 100 a 110 kg, quizá hasta 150.","Tenía una cabeza grande, con mandíbulas anchas y dientes afilados, y las patas traseras bajo el cuerpo.","Se han hallado fósiles en Sudáfrica, Argentina, la Antártida y Namibia."],
+ ["Se discute si las patas delanteras eran erguidas o abiertas; los estudios recientes sugieren una postura intermedia."],
+ None,["No se encontró un rango de tamaño con fuente: 2 m es el máximo total.","La imagen de fósil es un cráneo; los museos suelen exponer réplicas."])
+
+add("thrinaxodon","Thrinaxodon","Cinodonte (sinápsido cercano a los mamíferos)",
+ [[3,"fosil","Losa con fósiles de Thrinaxodon en un museo."],[8,"interpretacion","Interpretación: modelo de Thrinaxodon en un parque."],[0,"otra","Esqueleto de Thrinaxodon liorhinus."]],
+ "Un cinodonte pequeño, del tamaño de un zorro, del Triásico Inferior de Sudáfrica y la Antártida. Uno de sus fósiles es el registro más antiguo de conducta de cavar madrigueras en cinodontes.",
+ ["Se halló en Sudáfrica y en la Antártida, en rocas del Triásico Inferior. Solo se conoce una especie, T. liorhinus.","Es muy abundante en el registro fósil. Tenía una postura medio extendida, intermedia entre la de los primeros tetrápodos y la de los mamíferos de hoy.","Tenía un paladar secundario que separaba la nariz de la boca, lo que le permitía respirar mientras comía.","El hocico tenía muchos agujeritos para nervios, parecidos a los de los lagartos; por eso se cree que sus labios no eran móviles y que no tenía bigotes."],
+ None,None,["Wikipedia dice que tenía «el tamaño de un zorro»: no da una medida con fuente en el texto consultado.","La base de datos lo registra de hace 252 a 247 millones de años."])
+
+add("morganucodon","Morganucodon","Mamaliaforme primitivo",
+ [[10,"interpretacion","Interpretación artística de Morganucodon, parecido a una musaraña."],[12,"interpretacion","Otra interpretación artística de Morganucodon watsoni."],[7,"otra","Modelos 3D de dientes de Morganucodon, hechos a partir de fósiles (figura de un estudio científico)."]],
+ "Uno de los primeros mamaliaformes, del Triásico Superior, del tamaño de una musaraña. Se conoce muy bien por sus dientes y huesos de Gales y China.",
+ ["Su nombre significa «diente de Glamorgan». Walter Kühne lo describió en 1949 por un diente hallado en rocas de la cantera Duchy (Glamorgan, Gales), recogidas en 1947.","Aparece hace unos 205 millones de años y llega hasta el Jurásico Medio. Hay una especie en Gales (M. watsoni), otra en China (M. oehleri) y fósiles en Europa y Norteamérica.","Se conoce por mucho material bien conservado, aunque casi todo son huesos sueltos.","Los parientes cercanos, como Megazostrodon, se conocen por fósiles muy completos de Sudáfrica."],
+ None,None,["No encontré fotos de fósil libres que mostraran al animal: la «otra vista» es una figura científica con modelos 3D de dientes.","No se encontró un rango de tamaño con fuente.","La base de datos lo registra de hace 206 a 165 millones de años; Wikipedia lo describe del Triásico Superior al Jurásico Medio."])
+
+add("araucarioxylon","Araucarioxylon","Madera fósil de coníferas (género de forma)",
+ [[2,"fosil","Corte pulido de un tronco petrificado de Araucarioxylon de la Formación Chinle (Arizona)."],[0,"otra","Troncos petrificados de Araucarioxylon en un museo."],[7,"otra","Tronco petrificado con su placa, en un jardín."]],
+ "No es una planta concreta, sino un nombre para madera fósil de grandes troncos de árboles parecidos a las araucarias. Es muy común en rocas del Triásico.",
+ ["Es un «género de forma»: sirve para nombrar madera fósil, no un árbol completo. Hoy el nombre con prioridad es Agathoxylon, y Araucarioxylon y Dadoxylon son sinónimos.","Representa la madera de varios grupos de coníferas, entre ellos las araucariáceas y las cheirolepidiáceas, y a veces de otras plantas con semilla.","Eran árboles grandes con hojas largas como correas. La madera se conserva porque la sílice del agua del suelo llenó las células (permineralización).","Los troncos más famosos vienen de la Formación Chinle, en Arizona y Nuevo México (Triásico Superior)."],
+ None,None,["Wikipedia trata este nombre en el artículo «Agathoxylon».","La base de datos lo registra desde el Carbonífero hasta el Mioceno: como es madera, no marca una especie ni una edad concretas.","No hay una interpretación artística libre."],wiki="Agathoxylon",wt="Agathoxylon")
+
+add("cladophlebis","Cladophlebis","Helecho fósil (género de forma)",
+ [[7,"fosil","Fósil de una fronda de Cladophlebis en un museo."],[8,"interpretacion","Interpretación artística de Cladophlebis, del Triásico Superior de Irán."],[0,"otra","Losa de Cladophlebis de Shanxi (China), del Pérmico."]],
+ "Un helecho fósil conocido por sus hojas, del Pérmico al final del Cretácico y de todos los continentes. Es un nombre de forma, no una planta concreta.",
+ ["Es un género de forma de helecho: se usa para hojas fósiles de helechos con pínulas unidas al raquis y una vena central que llega al ápice.","Las pínulas tienen el borde liso o dentado. La vena central es clara y las venas laterales se dividen en dos hasta el final. Tenía rizoma.","Se ha hallado del Pérmico al final del Cretácico y en todos los continentes.","Se han nombrado muchas especies, como C. browniana, C. denticulata o C. roessertii."],
+ None,None,["Como es un nombre de forma, no representa una especie sola: cubre helechos distintos.","La base de datos registra el género de hace 299 a 56 millones de años; se ubicó en el Triásico, donde es común.","La imagen «otra vista» es del Pérmico."])
+
+old=json.load(open('datos-fuente/mundo-seleccion.json',encoding='utf8'))
+ids={e['id'] for e in E}
+old=[x for x in old if x['id'] not in ids]
+json.dump(old+E,open('datos-fuente/mundo-seleccion.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=1)
+print(len(old+E),len(E))

@@ -1,0 +1,56 @@
+exec(open('datos-fuente/_h22.py.txt',encoding='utf8').read())
+
+add("pterodactylus","Pterodactylus","Pterosaurio",
+ [[3,"fosil","Fósil de Pterodactylus antiquus en caliza de Solnhofen (Alemania)."],[9,"interpretacion","Interpretación: lámina antigua con pterosaurios, entre ellos Pterodactylus."],[7,"otra","Otro ejemplar fósil de Pterodactylus, con el hocico largo y los dientes."]],
+ "El primer pterosaurio que se identificó como un reptil volador. Es pequeño, del Jurásico Superior, y sus mejores fósiles vienen de las calizas de Solnhofen, en Baviera.",
+ ["Cosimo Alessandro Collini describió el primer ejemplar en 1784, a partir de un esqueleto de las calizas de Solnhofen. Su nombre significa «dedo alado».","Se cree que solo hay una especie, Pterodactylus antiquus, de hace unos 151 a 149 millones de años.","Era un pterosaurio pequeño comparado con Pteranodon o Quetzalcoatlus, del Cretácico.","Como todos los pterosaurios, tenía alas de piel y músculo que iban del cuarto dedo, muy largo, hasta las patas traseras.","Se cree que comía de todo: invertebrados y vertebrados. Compartía su ambiente con pterosaurios como Rhamphorhynchus."],
+ ["Se supone que era un carnívoro generalista."],
+ None,["Restos fragmentarios de otros lugares de Europa y África se han atribuido al género, pero con dudas.","Wikipedia da de 151 a 149 millones de años; la base de datos le da un rango mucho más amplio, de 201 a 133.","No encontré un rango de tamaño con fuente en el texto consultado.","La imagen de interpretación es una lámina antigua y puede estar desactualizada."])
+
+add("rhamphorhynchus","Rhamphorhynchus","Pterosaurio de cola larga",
+ [[1,"fosil","Fósil de Rhamphorhynchus en caliza de Solnhofen, con la silueta de las alas."],[5,"interpretacion","Interpretación: modelo de Rhamphorhynchus colgado en un museo."],[2,"otra","Ala de Rhamphorhynchus conservada en caliza, con la membrana."]],
+ "Un pterosaurio del Jurásico con una cola larga y rígida que terminaba en una aleta de piel. Se conservan fósiles con huellas de las alas, de las calizas de Solnhofen.",
+ ["Georg Graf zu Münster llevó el primer ejemplar a Samuel Thomas von Sömmerring en 1825. Von Sömmerring creyó que era un ave antigua; después Goldfuss lo reconoció como pterosaurio.","Tenía dientes finos como agujas dirigidos hacia adelante y una punta curva sin dientes, como un pico: servían para comer sobre todo peces.","En el estómago y en los excrementos fósiles se hallan restos de peces y cefalópodos.","Su cola, rígida por ligamentos, terminaba en una aleta de tejido blando.","Los mejores ejemplares vienen de las calizas de Solnhofen (Alemania) y conservan impresiones de las alas y quizá de pelillos (picnofibras)."],
+ None,None,["Restos fragmentarios de Inglaterra, Tanzania y España quizá son del género; dientes sueltos de Portugal también.","La clasificación del género tiene una historia larga y complicada, con muchos nombres para los mismos ejemplares.","La imagen de interpretación es un modelo de museo, no un fósil.","No encontré un rango de tamaño con fuente en el texto consultado."])
+
+add("dimorphodon","Dimorphodon","Pterosaurio primitivo de cola larga",
+ [[5,"fosil","Placa con un fósil de Dimorphodon en un museo."],[0,"interpretacion","Interpretación: modelo de Dimorphodon en un museo."],[4,"otra","Lámina antigua con los huesos del fósil de Dimorphodon."]],
+ "Un pterosaurio del Jurásico Inferior de Inglaterra, de 1 m de largo y 1,45 m de envergadura, con dos tipos de dientes y un cráneo grande.",
+ ["Richard Owen lo nombró en 1859. Su nombre significa «dientes de dos formas» porque tenía dos tipos de dientes.","Medía 1 m de largo y tenía 1,45 m de envergadura. La cola era larga, con unas treinta vértebras, las últimas rígidas.","El cráneo era grande y voluminoso, de unos 23 cm, y se aligeraba con grandes aberturas separadas por finas barras de hueso, como los arcos de un puente.","El cuello era corto, fuerte y flexible, y las vértebras tenían aberturas para los sacos de aire.","Se halló en el sur de Inglaterra."],
+ ["Antes se le pintó como insectívoro o pescador; estudios recientes sugieren que cazaba pequeños vertebrados y comía también invertebrados."],
+ None,["Wikipedia dice que la cola pudo tener una aleta como Rhamphorhynchus, pero no hay marcas que lo confirmen.","Wikipedia da de 201 a 191 millones de años, y la base de datos, de 201 a 184. Se usa el de la base de datos.","La base de datos lista también México; Wikipedia habla solo de Europa."])
+
+add("ophthalmosaurus","Ophthalmosaurus","Ictiosaurio",
+ [[1,"fosil","Esqueleto montado de Ophthalmosaurus en un museo."],[8,"interpretacion","Interpretación artística de Ophthalmosaurus, con sus ojos enormes."],[5,"otra","Cráneo de Ophthalmosaurus, con el hocico largo y el ojo grande."]],
+ "Un ictiosaurio de unos 4 m y casi una tonelada, del Jurásico Medio y Superior. Su nombre significa «lagarto ojo» por sus ojos enormes.",
+ ["Harry Seeley lo describió en 1874. Se han hallado fósiles sobre todo en Europa, y quizá en Norteamérica.","Medía unos 4 m y pesaba entre 930 y 950 kg. Tenía el cuerpo hidrodinámico, casi tan ancho como alto, una cola potente con aleta en dos lóbulos y aletas cortas.","Los ojos medían unos 22 a 23 cm de diámetro en el borde del anillo óseo.","El hocico era largo y estrecho con muchos dientes pequeños pero robustos.","Se cree que nadaba con la cola y usaba las aletas para dirigirse."],
+ None,None,["Con el tiempo se unieron varios géneros a Ophthalmosaurus; hay dudas sobre cuáles son válidos.","Wikipedia lo describe del Jurásico Medio-Superior, quizá hasta el Cretácico más antiguo; la base de datos lo registra de 201 a 133 millones de años."])
+
+add("stenopterygius","Stenopterygius","Ictiosaurio",
+ [[2,"fosil","Fósil de Stenopterygius con el esqueleto casi completo en una losa."],[8,"interpretacion","Interpretación artística de Stenopterygius."],[7,"otra","Fósil de Stenopterygius en una losa de pizarra."]],
+ "Un ictiosaurio mediano de entre 2 y 4 m, del Jurásico Inferior de Europa. Sus fósiles bien conservados muestran la piel, la grasa y hasta una hembra con crías en el parto.",
+ ["Quenstedt lo nombró en 1856 como una especie de Ichthyosaurus. Otto Jaekel le dio un género propio en 1904. Su nombre significa «aleta estrecha».","Se conocen más de cien ejemplares; Michael Maisch los revisó en 2008. Hay fósiles de Inglaterra, Francia, Alemania, Luxemburgo y Suiza.","Medía hasta unos 3,5 m en las especies comunes, y una especie mayor podía pasar de 4 m. Los adultos jóvenes medían al menos 2 m.","Un ejemplar conserva rastros de piel: era oscuro por arriba y claro por abajo, como los tiburones.","Un fósil de una hembra muerta durante el parto muestra que las crías nacían con la cola por delante, como en los cetáceos."],
+ None,T("Stenopterygius",2.2,4),["Una publicación cita grasa y metabolismo de sangre caliente en un ejemplar; no se verificó el estudio original.","Wikipedia lo ubica en el Jurásico Inferior; la base de datos, de 184 a 171 millones de años."])
+
+add("liopleurodon","Liopleurodon","Plesiosaurio pliosáurido",
+ [[0,"fosil","Cráneo y esqueleto de Liopleurodon en un museo."],[10,"interpretacion","Interpretación artística de Liopleurodon nadando."],[5,"otra","Dientes fósiles de Liopleurodon en una caja de museo."]],
+ "Un gran reptil marino carnívoro del Jurásico, de hasta unos 8 m. Se hizo famoso por un documental que exageró su tamaño a 25 m.",
+ ["Su nombre significa «dientes de lados lisos». Hay material atribuido en Europa y un hallazgo en México.","Tenía cuatro aletas, cola corta, cabeza larga y cuello corto.","Los ejemplares atribuidos miden de 2,46 a 8,09 m de largo. En 1999 el documental «Walking with Dinosaurs» lo mostró de 25 m, pero eso es una exageración.","Se supone que era un cazador de emboscada que comía peces, cefalópodos y otros reptiles marinos.","El ejemplar tipo es un solo diente, por eso varios estudios recomiendan elegir un ejemplar más completo."],
+ None,
+ T("Liopleurodon",2.46,8.09),["Solo L. ferox es probablemente válida; otras especies se asignan a otros pliosáuridos.","Wikipedia da de 166 a 155 millones de años; la base de datos, de 165 a 137. Se usa el de la base de datos."])
+
+add("dakosaurus","Dakosaurus","Cocodrilomorfo marino (metriorrínquido)",
+ [[6,"fosil","Cráneo fósil de Dakosaurus con sus dientes grandes."],[8,"interpretacion","Interpretación artística de Dakosaurus cazando en el mar."],[4,"otra","Dientes fósiles de Dakosaurus incrustados en roca."]],
+ "Un pariente de los cocodrilos adaptado al mar, del Jurásico Superior y Cretácico Inferior, con dientes aserrados y aplastados de lado. Su nombre significa «lagarto que muerde».",
+ ["Friedrich August von Quenstedt creó el género en 1856 para un diente aislado que Theodor Plieninger había llamado Geosaurus maximus en 1846.","Los primeros dientes de Alemania se tomaron por los del dinosaurio Megalosaurus.","Era un carnívoro que pasaba casi toda su vida, quizá toda, en el mar.","D. maximus se conoce de Inglaterra, Francia, Suiza y Alemania, del Jurásico Superior (finales del Kimmeridgiense y comienzos del Titoniense).","No se han hallado huevos ni nidos: no se sabe si parían crías vivas en el mar o salían a poner huevos."],
+ ["Se supone que se apareaba en el mar por lo adaptado que estaba a esa vida."],
+ None,["La imagen de fósil, un cráneo en museo, se asignó a Dakosaurus por la categoría de Commons y no se verificó la especie.","Wikipedia da el Jurásico Superior y el Cretácico Inferior; la base de datos, de 165 a 113 millones de años, con 7 países.","No encontré un rango de tamaño con fuente en el texto consultado."])
+
+add("castorocauda","Castorocauda","Mamaliaforme semiacuático (docodonte)",
+ [[2,"fosil","Fósil de Castorocauda en una losa, con la silueta del cuerpo."],[0,"interpretacion","Interpretación artística de Castorocauda nadando, parecido a una nutria."]],
+ "Un mamaliaforme del Jurásico, parecido a una nutria, con cola ancha y adaptado a nadar. Es el mayor mamaliaforme jurásico que se conoce.",
+ ["Se describió en 2006 con un esqueleto parcial hallado en las capas Daohugou (Mongolia Interior, China), de hace unos 164 a 159 millones de años.","Pesaba entre 500 y 800 g, y el fósil conserva 425 mm de largo de la cabeza a la cola, aunque en vida era mayor.","Es el mamaliaforme más antiguo conocido con adaptaciones para el agua y con pelaje.","También estaba adaptado para cavar, y sus dientes se parecen a los de focas y ballenas del Eoceno.","Convivía con salamandras, pterosaurios, dinosaurios parecidos a aves y otros mamaliaformes, en un clima húmedo y templado frío."],
+ ["Se supone que se comportaba como el ornitorrinco y las nutrias de río actuales y que comía sobre todo peces."],
+ None,["La foto de fósil está marcada como «otra» en Commons; se usó porque no hay otra libre.","La base de datos lo registra de 165 a 161 millones de años, con un solo registro.","Solo hay dos imágenes libres con buena calidad."])
+
+guardar()

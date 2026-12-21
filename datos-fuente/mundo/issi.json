@@ -1,0 +1,50 @@
+[
+ {
+  "archivo": "Jameson Land dinosaur.jpg",
+  "tipo": "fosil",
+  "ancho": 2311,
+  "alto": 1752,
+  "licencia": "CC BY-SA 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jameson_Land_dinosaur.jpg/330px-Jameson_Land_dinosaur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Issi saaneq paratype skull.jpg",
+  "tipo": "fosil",
+  "ancho": 1800,
+  "alto": 2533,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Issi_saaneq_paratype_skull.jpg/330px-Issi_saaneq_paratype_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Issiskull.png",
+  "tipo": "fosil",
+  "ancho": 1441,
+  "alto": 772,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Issiskull.png/330px-Issiskull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Issi teeth.png",
+  "tipo": "fosil",
+  "ancho": 889,
+  "alto": 854,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Issi_teeth.png/330px-Issi_teeth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Issi saaneq.png",
+  "tipo": "interpretacion",
+  "ancho": 1197,
+  "alto": 819,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Issi_saaneq.png/330px-Issi_saaneq.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Jameson Land topography.png",
+  "tipo": "otra",
+  "ancho": 1115,
+  "alto": 504,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jameson_Land_topography.png/330px-Jameson_Land_topography.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "nombre": "Tawa",
+ "paginas": [
+  "es:Tawa",
+  "de:Tawa",
+  "ru:Тава",
+  "pl:Tawa"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Tawa hallae therapsid.png",
+   "tipo": "interpretacion",
+   "ancho": 5250,
+   "alto": 1836,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tawa_hallae_therapsid.png/330px-Tawa_hallae_therapsid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Tawa(Griddle).jpg",
+   "tipo": "fosil",
+   "ancho": 3060,
+   "alto": 4080,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tawa%28Griddle%29.jpg/330px-Tawa%28Griddle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Tawa"
+  },
+  {
+   "archivo": "Tawa Silhouette.png",
+   "tipo": "interpretacion",
+   "ancho": 2893,
+   "alto": 865,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tawa_Silhouette.png/330px-Tawa_Silhouette.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Tawa"
+  },
+  {
+   "archivo": "Tawa TD.png",
+   "tipo": "interpretacion",
+   "ancho": 2800,
+   "alto": 1200,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tawa_TD.png/330px-Tawa_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Tave krapi.jpg",
+   "tipo": "otra",
+   "ancho": 2592,
+   "alto": 1944,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tave_krapi.jpg/330px-Tave_krapi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Tawa"
+  },
+  {
+   "archivo": "Tawa hallae dino 01.JPG",
+   "tipo": "interpretacion",
+   "ancho": 2274,
+   "alto": 1382,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Tawa_hallae_dino_01.JPG/330px-Tawa_hallae_dino_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Tawa hallae SIZE 01.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1485,
+   "alto": 825,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tawa_hallae_SIZE_01.jpg/330px-Tawa_hallae_SIZE_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Tawa hallae skeleton.png",
+   "tipo": "fosil",
+   "ancho": 1280,
+   "alto": 424,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tawa_hallae_skeleton.png/330px-Tawa_hallae_skeleton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Tawa"
+  },
+  {
+   "archivo": "Tawa NT.jpg",
+   "tipo": "interpretacion",
+   "ancho": 600,
+   "alto": 449,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tawa_NT.jpg/330px-Tawa_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

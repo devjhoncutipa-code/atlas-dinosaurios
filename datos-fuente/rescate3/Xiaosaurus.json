@@ -1,0 +1,32 @@
+{
+ "nombre": "Xiaosaurus",
+ "paginas": [
+  "en:Xiaosaurus",
+  "es:Xiaosaurus dashanpensis",
+  "fr:Xiaosaurus",
+  "ru:Xiaosaurus dashanpensis",
+  "zh:曉龍屬",
+  "it:Xiaosaurus dashanpensis",
+  "pl:Siaozaur"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Spinosaurus BW2.png",
+   "tipo": "interpretacion",
+   "ancho": 800,
+   "alto": 356,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Spinosaurus_BW2.png/330px-Spinosaurus_BW2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  }
+ ]
+}

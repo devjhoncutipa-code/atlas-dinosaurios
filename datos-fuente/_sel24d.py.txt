@@ -1,0 +1,81 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("stegoceras","Stegoceras","Dinosaurio paquicefalosáurido",
+ [[0,"fosil","Cráneo fósil de Stegoceras con su cúpula."],[10,"interpretacion","Interpretación artística de Stegoceras."],[5,"otra","Esqueleto fósil montado de un paquicefalosaurio."]],
+ "Un dinosaurio pequeño de 2 a 2,5 m con una cúpula ósea gruesa y lisa sobre el cráneo. Su nombre significa «techo con cuerno».",
+ ["Los primeros ejemplares, de Alberta (Canadá), se describieron en 1902; la especie tipo es S. validum.","Sus fósiles tienen entre 77,5 y 74 millones de años.","Era bípedo y pesaba entre 10 y 40 kg.","Tenía un cráneo triangular de hocico corto y una especie de repisa gruesa detrás."],
+ None,T("Stegoceras",2,2.5),["Otras especies asignadas se movieron a otros géneros; S. novomexicanum (2011) también se discute."],dino=True)
+
+add("euoplocephalus","Euoplocephalus","Dinosaurio anquilosáurido",
+ [[0,"fosil","Maza fósil de la cola de Euoplocephalus."],[8,"interpretacion","Interpretación artística de Euoplocephalus."],[1,"otra","Esqueleto fósil de Euoplocephalus en un museo."]],
+ "Un anquilosaurio de Canadá de 5,3 m y unas 2 toneladas, con maza en la cola y cuerpo bajo y cubierto de placas.",
+ ["El primer fósil se halló en 1897 en Alberta; se nombró en 1902 como Stereocephalus, pero ese nombre ya lo tenía un insecto y se cambió en 1910.","En 1971 se unieron a este género muchos restos de anquilosáuridos.","Hoy se limitan a una docena de ejemplares seguros, entre ellos varios esqueletos casi completos.","Es de la edad Campaniense."],
+ None,None,["Su cantidad de ejemplares seguros cambió mucho con los años."],dino=True)
+
+add("edmontonia","Edmontonia","Dinosaurio nodosáurido",
+ [[7,"fosil","Fósil de Edmontonia."],[10,"interpretacion","Interpretación artística de Edmontonia."],[2,"otra","Fósil de Edmontonia con su coraza."]],
+ "Un anquilosaurio corpulento de unos 6 m, cubierto de placas y con grandes púas a los lados, sin maza en la cola.",
+ ["Recibe el nombre de la Formación Edmonton (hoy Horseshoe Canyon), en Canadá, donde se halló.","Sus fósiles vienen del oeste de Norteamérica.","Gregory Paul calculó en 2010 unos 6 m y 3 toneladas para sus dos especies principales.","Tenía placas ovaladas en el lomo y la cabeza y cuatro grandes púas en cada hombro.","El cuello y los hombros estaban protegidos por tres semiaros de placas."],
+ None,T("Edmontonia",6,6.6),None,dino=True)
+
+add("saichania","Saichania","Dinosaurio anquilosáurido",
+ [[6,"fosil","Esqueleto fósil montado de Saichania."],[9,"interpretacion","Interpretación artística de Saichania."],[5,"otra","Cráneo fósil de Saichania."]],
+ "Un anquilosáurido robusto de 5 a 7 m de Mongolia y China. Su nombre significa «la hermosa» en mongol.",
+ ["Una expedición polaco-mongola halló los primeros fósiles en 1970 y 1971 en la Formación Baruungoyot.","La especie tipo, S. chulsanensis, se nombró en 1977.","Tenía vértebras del cuello, hombros y costillas fusionados.","Pesaba entre 1,4 y 2 toneladas.","Tenía maza en la cola para defenderse de depredadores como Tarbosaurus."],
+ None,T("Saichania",5,7),None,dino=True)
+
+add("pinacosaurus","Pinacosaurus","Dinosaurio anquilosáurido",
+ [[3,"fosil","Cráneo fósil de Pinacosaurus."],[8,"interpretacion","Interpretación artística de Pinacosaurus."],[2,"otra","Cráneo fósil de Pinacosaurus en otra vista."]],
+ "Un anquilosaurio de unos 5 m de Mongolia y China. Se han hallado al menos 24 esqueletos, casi todos de jóvenes.",
+ ["La especie P. grangeri se nombró en 1933 con fósiles hallados en 1923.","Sus fósiles tienen entre 75 y 71 millones de años.","Se han hallado al menos 24 esqueletos, tal vez más que de cualquier otro anquilosaurio.","Su nombre significa «lagarto tablón» y la cabeza estaba cubierta de placas óseas.","Pesaba hasta 1,9 toneladas."],
+ None,T("Pinacosaurus",5,5.1),["Una segunda especie se nombró en 2026."],dino=True)
+
+add("maiasaura","Maiasaura","Dinosaurio hadrosáurido",
+ [[0,"fosil","Esqueleto fósil de Maiasaura."],[11,"interpretacion","Interpretación artística de una manada de Maiasaura."],[2,"otra","Nido con huevos de Maiasaura en un museo."]],
+ "El «buen lagarto madre»: un hadrosáurido que cuidaba a sus crías, de Montana y Alberta.",
+ ["Jack Horner y Bob Makela lo describieron en 1979 tras hallar un sitio al sur de Choteau, Montana, en 1978.","Los datos del sitio mostraron que alimentaba a las crías en el nido: la primera prueba de conducta paternal y social en dinosaurios.","Sus fósiles tienen entre 86,3 y 70,6 millones de años según Wikipedia.","Hay nidos con huevos y crías, y muchos individuos juntos."],
+ None,None,None,dino=True)
+
+add("corythosaurus","Corythosaurus","Dinosaurio hadrosáurido con cresta",
+ [[4,"fosil","Esqueleto fósil montado de Corythosaurus."],[12,"interpretacion","Interpretación artística: modelo de Corythosaurus en un museo."],[5,"otra","Cráneo fósil de Corythosaurus con su cresta."]],
+ "Un hadrosáurido «con casco» de 7,7 a 9 m, con una cresta alta en la cabeza, parecida a la del casuario.",
+ ["Barnum Brown lo describió en 1914; halló el ejemplar principal en 1911.","El ejemplar principal está casi completo y conserva impresiones de escamas.","Sus fósiles tienen entre 77 y 75,7 millones de años, del oeste de Norteamérica.","Su nombre significa «lagarto con casco» (korys, casco en griego).","Es un lambeosaurino, pariente de Lambeosaurus y Hypacrosaurus."],
+ None,T("Corythosaurus",7.7,9),["La imagen de interpretación es un modelo de museo, no un dibujo."],dino=True)
+
+add("lambeosaurus","Lambeosaurus","Dinosaurio hadrosáurido con cresta",
+ [[3,"fosil","Esqueleto fósil montado de Lambeosaurus."],[8,"interpretacion","Interpretación artística de Lambeosaurus."],[5,"otra","Cráneo fósil de Lambeosaurus."]],
+ "Un hadrosáurido con cresta de Norteamérica. Da nombre a la subfamilia de los lambeosaurinos.",
+ ["El primer cráneo se usó para crear el género Stephanosaurus, aunque no era parte del material original.","William Parks nombró L. lambei en 1923, en honor a Lawrence Lambe.","Se nombraron luego L. clavinitialis y L. magnicristatus (1935); L. laticaudus pasó a otro género, Magnapaulia.","Otras formas antes asignadas a Tetragonosaurus y Corythosaurus se ven hoy como jóvenes de Lambeosaurus."],
+ None,None,None,dino=True)
+
+add("olorotitan","Olorotitan","Dinosaurio hadrosáurido con cresta",
+ [[0,"fosil","Cráneo fósil y esqueleto de Olorotitan."],[11,"interpretacion","Interpretación artística de Olorotitan."],[5,"otra","Esquema del cráneo de Olorotitan."]],
+ "Un hadrosáurido de Rusia con una cresta en forma de hacha. Fue de los últimos dinosaurios no aviares.",
+ ["Los restos se hallaron entre 1999 y 2001 en la Formación Udurchukan, en Kundur (provincia de Amur, Rusia).","Pascal Godefroit y su equipo lo describieron en 2003.","Es el primer dinosaurio casi completo descrito en Rusia y el esqueleto de lambeosaurino más completo fuera de Norteamérica.","Es del Maastrichtiense, justo antes de la extinción de hace 66 millones de años."],
+ None,None,None,dino=True)
+
+add("saurolophus","Saurolophus","Dinosaurio hadrosáurido con cresta",
+ [[5,"fosil","Esqueleto fósil montado de Saurolophus."],[11,"interpretacion","Interpretación artística de Saurolophus."],[7,"otra","Cráneo fósil de Saurolophus."]],
+ "Un hadrosáurido con una cresta en forma de púa. Es de los pocos dinosaurios conocidos en dos continentes: América del Norte y Asia.",
+ ["Barnum Brown halló los primeros restos en 1911 y describió S. osborni en 1912, con fósiles de Canadá.","Una segunda especie, S. angustirostris, viene de Mongolia (Formación Nemegt).","Sus fósiles tienen entre 71,5 y 66 millones de años.","Se movía en dos o en cuatro patas.","Su nombre significa «lagarto con cresta»."],
+ None,None,None,dino=True)
+
+add("brachylophosaurus","Brachylophosaurus","Dinosaurio hadrosáurido",
+ [[1,"fosil","Cráneo fósil de Brachylophosaurus."],[10,"interpretacion","Interpretación artística de Brachylophosaurus."],[5,"otra","Ejemplar fósil de Brachylophosaurus con piel conservada."]],
+ "Un hadrosáurido de cresta plana. Sus ejemplares de Montana conservan impresiones de piel.",
+ ["Charles Mortram Sternberg lo nombró en 1953 con un esqueleto hallado en 1936 en la Formación Oldman (Alberta).","En la Formación Judith River (Montana) hay esqueletos con piel y un yacimiento con unos 800 ejemplares.","Hoy se piensa que hay una sola especie, B. canadensis.","Es de América del Norte, del Cretácico tardío."],
+ None,None,None,dino=True)
+
+add("shantungosaurus","Shantungosaurus","Dinosaurio hadrosáurido gigante",
+ [[1,"fosil","Esqueleto fósil montado de Shantungosaurus."],[10,"interpretacion","Interpretación artística de Shantungosaurus."],[3,"otra","Vértebras fósiles de Shantungosaurus."]],
+ "El mayor hadrosauroideo conocido: de 15 a 17 m y 13 a 16 toneladas, de la península de Shandong, en China.",
+ ["Se describió en 1973; se conoce por más de cinco esqueletos incompletos hallados entre 1964 y 1968.","Viene del Grupo Wangshi, en Shandong; es de la edad Campaniense.","Su nombre significa «lagarto de Shandong».","Es muy parecido a Edmontosaurus."],
+ None,T("Shantungosaurus",15,17),["Hay posibles registros del Maastrichtiense, pero son inciertos."],dino=True)
+
+add("thescelosaurus","Thescelosaurus","Dinosaurio ornitisquio",
+ [[2,"fosil","Esqueleto fósil montado de Thescelosaurus."],[8,"interpretacion","Interpretación artística de Thescelosaurus."],[4,"otra","Cráneo fósil de Thescelosaurus."]],
+ "Un dinosaurio de dos patas de 3 a 4 m del oeste de Norteamérica, con la cola rígida por tendones. Da nombre a su familia.",
+ ["Charles W. Gilmore lo nombró en 1913; la especie tipo es T. neglectus.","Se nombraron además T. garbanii (1976) y T. assiniboiensis (2011).","Pesaba entre 200 y 300 kg.","Tenía el hocico largo y bajo y la cola, de la mitad de su largo, reforzada por tendones óseos."],
+ None,T("Thescelosaurus",3,4),["No está claro si pertenece a los ornitópodos primitivos o a otro grupo (Neornithischia)."],dino=True)
+
+guardar()

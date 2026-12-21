@@ -1,0 +1,26 @@
+{
+ "nombre": "Proa",
+ "paginas": [
+  "ru:Proa"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Proa valdearinnoensis en Dinópolis.jpg",
+   "tipo": "fosil",
+   "ancho": 4054,
+   "alto": 3080,
+   "licencia": "CC BY-SA 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Proa_valdearinnoensis_en_Din%C3%B3polis.jpg/330px-Proa_valdearinnoensis_en_Din%C3%B3polis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Proa"
+  },
+  {
+   "archivo": "Proa valdearinnoensis.jpg",
+   "tipo": "fosil",
+   "ancho": 3840,
+   "alto": 2246,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Proa_valdearinnoensis.jpg/330px-Proa_valdearinnoensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Proa"
+  }
+ ]
+}

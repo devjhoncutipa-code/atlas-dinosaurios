@@ -1,0 +1,28 @@
+{
+ "nombre": "Lepidocheirosaurus",
+ "paginas": [
+  "en:Kulindadromeus",
+  "fr:Kulindadromeus",
+  "ru:Кулиндадромей"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Kulindadromeus skeleton.jpg",
+   "tipo": "fosil",
+   "ancho": 4256,
+   "alto": 2340,
+   "licencia": "CC BY-SA 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kulindadromeus_skeleton.jpg/330px-Kulindadromeus_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada ru"
+  },
+  {
+   "archivo": "Kulindadromeus by Tom Parker.png",
+   "tipo": "interpretacion",
+   "ancho": 2125,
+   "alto": 885,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kulindadromeus_by_Tom_Parker.png/330px-Kulindadromeus_by_Tom_Parker.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada fr"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+/* Mismo sistema de diseño que Atlas del Universo y Atlas Reto, en verde y negro. */
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/playfair-display";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant apaisado (@media (orientation: landscape) and (max-height: 31rem));
+
+:root {
+  color-scheme: light;
+  --background: #f3f9f5;
+  --surface: #ffffff;
+  --surface-2: #e4f0e9;
+  --border: #cbe0d3;
+  --text: #0c1a12;
+  --text-muted: #4c6356;
+  --primary: #15703f;
+  --primary-foreground: #ffffff;
+  --gold-text: #15703f;
+  --lado-globo: min(40rem, max(20rem, calc(100dvh - 13rem)));
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #060a08;
+  --surface: #0e1511;
+  --surface-2: #16211b;
+  --border: #223329;
+  --text: #eef7f1;
+  --text-muted: #96aa9e;
+  --primary: #34c77b;
+  --primary-foreground: #04120a;
+  --gold-text: #52d692;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Playfair Display Variable", Georgia, serif;
+  --breakpoint-ancho: 43.75rem;
+  --radius-md: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.75rem;
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-gold-text: var(--gold-text);
+
+  /* Cabecera y pie: casi negros en ambos modos. «oro» es aquí el verde. */
+  --color-marco: #060a08;
+  --color-marco-texto: #eef7f1;
+  --color-marco-suave: #96aa9e;
+  --color-oro: #34c77b;
+  --color-oro-claro: #52d692;
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply min-h-dvh bg-background font-sans text-text antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  button { cursor: pointer; }
+}
+
+@utility sobretitulo {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+
+@keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+.aparecer { animation: aparecer 0.6s ease-out; }
+@media (prefers-reduced-motion: reduce) { .aparecer { animation: none; } * { scroll-behavior: auto !important; } }

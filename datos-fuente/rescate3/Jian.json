@@ -1,0 +1,35 @@
+{
+ "nombre": "Jian",
+ "paginas": [
+  "ru:Jian"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Jian changmaensis (holotype, GSGM-D050).png",
+   "tipo": "fosil",
+   "ancho": 4039,
+   "alto": 4795,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Jian_changmaensis_%28holotype%2C_GSGM-D050%29.png/330px-Jian_changmaensis_%28holotype%2C_GSGM-D050%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada ru"
+  },
+  {
+   "archivo": "Warring States Bronze Jian - Dragon Handle (Dinosaur?).jpg",
+   "tipo": "fosil",
+   "ancho": 3456,
+   "alto": 5184,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Warring_States_Bronze_Jian_-_Dragon_Handle_%28Dinosaur%3F%29.jpg/330px-Warring_States_Bronze_Jian_-_Dragon_Handle_%28Dinosaur%3F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Jian TD.png",
+   "tipo": "interpretacion",
+   "ancho": 2600,
+   "alto": 1200,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jian_TD.png/330px-Jian_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

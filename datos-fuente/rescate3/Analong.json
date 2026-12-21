@@ -1,0 +1,22 @@
+{
+ "nombre": "Analong",
+ "paginas": [
+  "en:Analong",
+  "es:Analong chuanjieensis",
+  "fr:Analong",
+  "ru:Analong",
+  "zh:阿納龍屬",
+  "pl:Analong"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Analong reconstruction.png",
+   "tipo": "interpretacion",
+   "ancho": 1765,
+   "alto": 1433,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Analong_reconstruction.png/330px-Analong_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

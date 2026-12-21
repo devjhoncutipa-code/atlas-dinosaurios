@@ -1,0 +1,62 @@
+{
+ "alwalkeria": {
+  "pbdb": 66343,
+  "autor": "Chatterjee and Creisler 1994",
+  "desde": 237,
+  "hasta": 227.3,
+  "rango": "Carnian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "IN"
+  ]
+ },
+ "guaibasaurus": {
+  "pbdb": 66570,
+  "autor": "Bonaparte et al. 1999",
+  "desde": 227.3,
+  "hasta": 205.7,
+  "rango": "Norian → ",
+  "rank": 5,
+  "ocurrencias": 3,
+  "paises": [
+   "BR"
+  ]
+ },
+ "huayracursor": {
+  "pbdb": 515784,
+  "autor": "Hechenleitner et al. 2025",
+  "desde": 237,
+  "hasta": 205.7,
+  "rango": "Carnian → Norian",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "AR"
+  ]
+ },
+ "issi": {
+  "pbdb": 443778,
+  "autor": "Beccari et al. 2021",
+  "desde": 227.3,
+  "hasta": 205.7,
+  "rango": "Norian → ",
+  "rank": 5,
+  "ocurrencias": 1,
+  "paises": [
+   "GL"
+  ]
+ },
+ "macrocollum": {
+  "pbdb": 378959,
+  "autor": "Müller et al. 2018",
+  "desde": 227.3,
+  "hasta": 205.7,
+  "rango": "Norian → ",
+  "rank": 5,
+  "ocurrencias": 2,
+  "paises": [
+   "BR"
+  ]
+ }
+}

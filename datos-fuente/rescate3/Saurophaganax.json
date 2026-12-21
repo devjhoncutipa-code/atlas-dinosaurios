@@ -1,0 +1,70 @@
+{
+ "nombre": "Saurophaganax",
+ "paginas": [
+  "en:Saurophaganax",
+  "es:Saurophaganax maximus",
+  "de:Saurophaganax",
+  "fr:Saurophaganax",
+  "pt:Saurophaganax",
+  "ru:Saurophaganax",
+  "zh:食蜥王龍屬",
+  "it:Saurophaganax maximus",
+  "pl:Zaurofaganaks"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Saurophaganax maximus (holotype, OMNH 112).png",
+   "tipo": "fosil",
+   "ancho": 2189,
+   "alto": 1422,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Saurophaganax_maximus_%28holotype%2C_OMNH_112%29.png/330px-Saurophaganax_maximus_%28holotype%2C_OMNH_112%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Clash of Titans Saurophaganax and Apatosaurus.jpg",
+   "tipo": "fosil",
+   "ancho": 1704,
+   "alto": 2272,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Clash_of_Titans_Saurophaganax_and_Apatosaurus.jpg/330px-Clash_of_Titans_Saurophaganax_and_Apatosaurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Saurophaganax restoration 2019 by Mario Lanzas.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1694,
+   "alto": 859,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Saurophaganax_restoration_2019_by_Mario_Lanzas.jpg/330px-Saurophaganax_restoration_2019_by_Mario_Lanzas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  },
+  {
+   "archivo": "Saurophaganax.jpg",
+   "tipo": "fosil",
+   "ancho": 1024,
+   "alto": 683,
+   "licencia": "CC BY-SA 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Saurophaganax.jpg/330px-Saurophaganax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada zh"
+  },
+  {
+   "archivo": "Saurophaganax 2.jpg",
+   "tipo": "fosil",
+   "ancho": 893,
+   "alto": 583,
+   "licencia": "CC BY-SA 2.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Saurophaganax_2.jpg/330px-Saurophaganax_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pt"
+  },
+  {
+   "archivo": "Saurophaganax NT.jpg",
+   "tipo": "interpretacion",
+   "ancho": 600,
+   "alto": 302,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Saurophaganax_NT.jpg/330px-Saurophaganax_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "nombre": "Penelopognathus",
+ "paginas": [
+  "en:Penelopognathus",
+  "es:Penelopognathus weishampeli",
+  "fr:Penelopognathus",
+  "ru:Penelopognathus",
+  "it:Penelopognathus weishampeli",
+  "pl:Penelopognat"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Animalia missing.png",
+   "tipo": "otra",
+   "ancho": 1000,
+   "alto": 667,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Animalia_missing.png/330px-Animalia_missing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  },
+  {
+   "archivo": "Spinosaurus BW2.png",
+   "tipo": "interpretacion",
+   "ancho": 800,
+   "alto": 356,
+   "licencia": "CC BY 2.5",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Spinosaurus_BW2.png/330px-Spinosaurus_BW2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada pl"
+  }
+ ]
+}

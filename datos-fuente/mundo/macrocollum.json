@@ -1,0 +1,66 @@
+[
+ {
+  "archivo": "Unaysaurid skulls.png",
+  "tipo": "fosil",
+  "ancho": 4120,
+  "alto": 5157,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Unaysaurid_skulls.png/330px-Unaysaurid_skulls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Triassic archosaur tooth histology.jpg",
+  "tipo": "fosil",
+  "ancho": 2128,
+  "alto": 4645,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Triassic_archosaur_tooth_histology.jpg/330px-Triassic_archosaur_tooth_histology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Triassic saurischian rostral foramina.jpg",
+  "tipo": "fosil",
+  "ancho": 2128,
+  "alto": 2440,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Triassic_saurischian_rostral_foramina.jpg/330px-Triassic_saurischian_rostral_foramina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Macrocollum.jpg",
+  "tipo": "interpretacion",
+  "ancho": 2475,
+  "alto": 1570,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Macrocollum.jpg/330px-Macrocollum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Cargninia enigmatica (life restoration).jpg",
+  "tipo": "interpretacion",
+  "ancho": 2128,
+  "alto": 1199,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cargninia_enigmatica_%28life_restoration%29.jpg/330px-Cargninia_enigmatica_%28life_restoration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Macrocollum NT.jpg",
+  "tipo": "interpretacion",
+  "ancho": 763,
+  "alto": 332,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Macrocollum_NT.jpg/330px-Macrocollum_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Macrocollum skeletal pneumaticity.png",
+  "tipo": "otra",
+  "ancho": 2796,
+  "alto": 2072,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Macrocollum_skeletal_pneumaticity.png/330px-Macrocollum_skeletal_pneumaticity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Macrocollum pronto.png",
+  "tipo": "otra",
+  "ancho": 1920,
+  "alto": 627,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Macrocollum_pronto.png/330px-Macrocollum_pronto.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+]

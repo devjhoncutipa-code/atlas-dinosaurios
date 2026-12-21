@@ -1,0 +1,135 @@
+exec(open('datos-fuente/_h3.py.txt',encoding='utf8').read())
+PER="Cuaternario"
+def A(*a,**k): add(*a,periodo=PER,**k)
+
+A("dinornis","Dinornis","Moa gigante",
+ [[3,"fosil","Ejemplar conservado de moa gigante en un museo (restos con plumas, no un fósil de roca)."],[11,"interpretacion","Interpretación artística antigua de moas en Nueva Zelanda."],[6,"otra","Hueso de moa con la anotación «type» en un museo."]],
+ "El moa gigante: un ave sin alas de Nueva Zelanda, que pudo ser la más alta conocida. Las hembras llegaban a 3,6 m.",
+ ["Sus restos se hallaron en Nueva Zelanda, de donde era propio. Se reconocen dos especies: el moa gigante de la isla norte y el de la isla sur.","Las hembras pesaban unos 230 a 280 kg; los machos eran mucho menores, de 34 a 85 kg.","Se conservan plumas pardo-rojizas parecidas a pelos.","Tenía patas grandes y fuertes, y un cuello largo con una cabeza pequeña.","Se cree que las crías podrían haber sido manchadas o rayadas para esconderse del águila de Haast."],
+ None,None,None,rango=(0.129,0.0006))
+
+A("aepyornis","Aepyornis","Ave elefante",
+ [[5,"fosil","Cráneo fósil de Aepyornis."],[1,"otra","Huevo fósil de ave elefante en una vitrina."],[3,"otra","Esqueleto montado de Aepyornis con un huevo."]],
+ "El ave elefante: un ave enorme y sin vuelo de Madagascar, posiblemente la más grande que ha existido.",
+ ["Sus fósiles se hallaron en Madagascar, de donde era propia.","Tuvo dos especies, A. hildebrandti (menor) y A. maximus (mayor).","Su pariente vivo más cercano es el kiwi de Nueva Zelanda.","Se extinguió hacia el año 1000, probablemente por la actividad humana.","Su huevo es de los mayores que se conocen."],
+ None,None,["No se anotó una medida: no hay una cifra clara en el resumen. No hay ilustración libre que se pueda usar."],rango=(0.129,0.001))
+
+A("aenocyon","Aenocyon (lobo terrible)","Cánido",
+ [[6,"fosil","Cráneo fósil del lobo terrible (Aenocyon dirus)."],[9,"interpretacion","Interpretación artística del lobo terrible."],[5,"otra","Cráneos en una vitrina del museo de La Brea."]],
+ "El lobo terrible: un lobo grande de las Américas, del tamaño de los mayores lobos grises actuales, pero con dientes más grandes.",
+ ["Sus fósiles se hallaron en América del Norte y del Sur, en rocas del Pleistoceno tardío y del Holoceno temprano (hace 125.000 a 10.000 años).","La mayor colección de sus fósiles viene de los pozos de brea de La Brea, en Los Ángeles.","Se nombró en 1858, cuatro años después del primer hallazgo.","Pesaba en promedio entre 60 y 68 kg.","Su mordida en el colmillo era más fuerte que la de cualquier Canis conocido."],
+ None,None,["No se anotó una medida de largo. El nombre actual es Aenocyon dirus; antes se llamaba Canis dirus."],wiki="Dire_wolf",wt="Dire wolf",rango=(0.125,0.01))
+
+A("mammuthus","Mammuthus (mamut)","Proboscídeo",
+ [[2,"fosil","Esqueleto fósil montado de mamut en un museo."],[15,"interpretacion","Interpretación artística: modelo a escala de un mamut lanudo."],[6,"otra","Hueso fósil de mamut en una vitrina (especie por confirmar)."]],
+ "Pariente de los elefantes con largos colmillos retorcidos. El más famoso es el mamut lanudo, con una gruesa capa de pelo.",
+ ["Sus fósiles se hallaron en África, Asia, Europa y Norteamérica, desde el Mioceno tardío (hace unos 6 millones de años) hasta el Holoceno.","El más antiguo, Mammuthus subplanifrons, apareció en el sur y este de África.","El mamut lanudo surgió hace 700.000 a 400.000 años en Siberia.","Algunos mamuts lanudos duraron en la isla de Wrangel hasta hace unos 4.000 años.","Los mamuts están más emparentados con los elefantes asiáticos que con los africanos."],
+ None,None,["No se anotó una medida: depende de la especie."],wiki="Mammuthus",wt="Mammuthus",rango=(6.2,0.004))
+
+A("mammut","Mammut (mastodonte)","Proboscídeo",
+ [[4,"fosil","Esqueleto fósil montado de mastodonte americano en un museo."],[10,"interpretacion","Interpretación artística antigua (grabado) del mastodonte americano."],[3,"otra","Cráneo fósil de mastodonte en una vitrina."]],
+ "El mastodonte americano: un pariente de los elefantes, más bajo y robusto que un mamut, con colmillos largos y curvados hacia arriba.",
+ ["Sus fósiles se hallaron en Norteamérica, desde el Mioceno tardío hasta el Holoceno temprano.","El nombre viene del griego, «diente de pezón», por la forma de sus muelas.","Los machos adultos medían de 2,75 a 3,05 m en la cruz y pesaban entre 6,8 y 9,2 toneladas.","Su cráneo era más bajo y tenía la cola más larga que los elefántidos.","Se separó de la línea de los elefantes hace al menos 28 millones de años."],
+ None,T("Mammut",2.75,3.05),["La medida es la altura en la cruz de los machos."],wiki="Mammut",wt="Mammut",rango=(11.6,0.0117))
+
+A("smilodon","Smilodon","Felino dientes de sable",
+ [[0,"fosil","Esqueleto montado de Smilodon en un museo."],[8,"interpretacion","Interpretación artística de Smilodon."],[1,"otra","Esqueleto de Smilodon en una exposición."]],
+ "El «tigre dientes de sable»: un gran felino con colmillos larguísimos y delgados. No es pariente cercano del tigre.",
+ ["Sus fósiles se hallaron en América, hace entre 2,5 millones y 8.200 años.","Se nombró en 1842 con fósiles de Brasil; el nombre quiere decir «diente de bisturí».","Se reconocen tres especies: S. gracilis, S. fatalis y S. populator.","Los pozos de brea de La Brea (Los Ángeles) dieron cientos de ejemplares.","S. gracilis, la menor, pesaba de 55 a 100 kg."],
+ ["Se cree que sus colmillos finos servían para matar con precisión."],
+ None,["No se anotó una medida de largo."],rango=(2.5,0.0082))
+
+A("homotherium","Homotherium","Felino de dientes de cimitarra",
+ [[1,"fosil","Cráneo fósil de Homotherium."],[8,"interpretacion","Interpretación artística de la cabeza de Homotherium."],[3,"otra","Esqueleto montado de Homotherium venezuelensis."]],
+ "Un gran felino de dientes de cimitarra, del tamaño de un león, con cuello largo y patas largas.",
+ ["Sus fósiles se hallaron en América, Eurasia y África, hace entre 4 millones y 12.000 años.","Pesaba hasta 200 kg.","Se halló en Siberia una cría momificada con pelaje pardo oscuro.","Sus colmillos eran más cortos que los de Smilodon, pero más largos que los de los felinos actuales.","Fue de los últimos felinos de dientes de sable."],
+ ["Se cree que perseguía presas grandes en terreno abierto, y quizá cazaba en grupo."],
+ None,["No se anotó una medida de largo."],rango=(4,0.012))
+
+A("ursus-spelaeus","Ursus spelaeus (oso de las cavernas)","Oso",
+ [[5,"fosil","Cráneo fósil del oso de las cavernas."],[15,"otra","Esqueleto montado del oso de las cavernas."],[2,"otra","Mandíbula fósil del oso de las cavernas."]],
+ "El oso de las cavernas: un oso grande de Europa y Asia que se extinguió hace unos 24.000 años.",
+ ["Sus fósiles se hallaron sobre todo en cuevas de Europa y Asia (Alemania, Italia, Francia, Hungría, Reino Unido, Kazajistán), de ahí su nombre.","Se extinguió hace unos 24.000 años, durante el último máximo glacial.","Se describió en 1794; antes se pensaba que sus huesos eran de dragones o unicornios.","Se cree que pasaba más tiempo en cuevas que el oso pardo, sobre todo para hibernar.","Se cree que comía casi solo plantas."],
+ None,None,["No se anotó una medida: varía mucho. No hay ilustración libre que se pueda usar."],wiki="Cave_bear",wt="Cave bear",rango=(2.58,0.024))
+
+A("megatherium","Megatherium","Perezoso gigante",
+ [[1,"fosil","Esqueleto fósil montado de Megatherium en un museo."],[10,"interpretacion","Interpretación artística antigua (grabado) de Megatherium."],[6,"otra","Pelvis fósil de Megatherium."]],
+ "Un perezoso terrestre del tamaño de un elefante, de entre 3,5 y 4 toneladas.",
+ ["Sus fósiles se hallaron en Sudamérica, sobre todo en la Pampa, desde el Plioceno hasta el final del Pleistoceno tardío.","El primer ejemplar se halló en 1787 a orillas del río Luján (Argentina) y se envió a España.","Georges Cuvier lo nombró en 1796 y fue de los primeros animales prehistóricos con nombre científico.","Con anatomía comparada Cuvier dedujo que era un perezoso gigante.","Un pariente de tamaño parecido es Eremotherium."],
+ None,None,["No se anotó una medida de largo."],rango=(5.33,0.0117))
+
+A("glyptodon","Glyptodon","Armadillo gigante",
+ [[1,"fosil","Esqueleto de Glyptodon con su caparazón en un museo."],[8,"interpretacion","Interpretación artística de Glyptodon."],[0,"otra","Placas óseas fósiles del caparazón de un gliptodonte."]],
+ "Un pariente de los armadillos, grande y con un caparazón óseo muy duro, del que se conserva mucho.",
+ ["Sus fósiles se hallaron en Sudamérica, de hace unos 3,2 millones de años hasta hace 11.000.","Es el primer cingulado extinto que recibió nombre.","Richard Owen describió la especie tipo, G. clavipes, en 1839.","Hacia 1814 ya había fósiles hallados en Uruguay, pero se atribuyeron al perezoso Megatherium.","Los fósiles de Norteamérica antes atribuidos a Glyptodon hoy son de Glyptotherium."],
+ None,None,["No se anotó una medida: la fuente no da una cifra clara en su resumen."],rango=(3.2,0.0117))
+
+A("doedicurus","Doedicurus","Gliptodonte con maza",
+ [[4,"fosil","Ejemplar montado de Doedicurus en un museo (identidad por confirmar)."],[8,"interpretacion","Interpretación artística antigua de Doedicurus."],[6,"otra","Placas óseas del caparazón de Doedicurus."]],
+ "Un gliptodonte de unos 1.400 kg, con una cola terminada en una maza con púas.",
+ ["Sus fósiles se hallaron en Sudamérica (Argentina, Uruguay y Brasil), en rocas del Pleistoceno.","El nombre significa «cola de mano de mortero».","Se cree que la maza pesaba de 40 a 65 kg y que la usaba para defenderse o pelear entre ellos.","Era probablemente un herbívoro de pastos.","Sus dientes parecen poco aptos para masticar pasto, lo que sugiere un metabolismo lento."],
+ ["Se calcula que pudo mover la cola a unos 40 km/h."],
+ None,["No se anotó una medida de largo. Se llama D. clavicaudatus a su única especie."],rango=(2.58,0.0117))
+
+A("macrauchenia","Macrauchenia","Ungulado de cuello largo",
+ [[2,"fosil","Esqueleto fósil de Macrauchenia en un museo."],[9,"interpretacion","Interpretación artística de Macrauchenia."],[3,"otra","Hueso fósil de pata de Macrauchenia."]],
+ "Un herbívoro sudamericano parecido a un camello, de unos 1.000 kg, con cuello largo y patas de tres dedos.",
+ ["Sus fósiles se hallaron en Sudamérica, desde el Plioceno o el Pleistoceno medio hasta el final del Pleistoceno tardío.","Fue de los últimos de los litopternos, un grupo propio de Sudamérica.","Sus fosas nasales están en lo alto del cráneo; se pensó que tenía trompa.","Hoy se cree más probable un labio prensil o una nariz para filtrar polvo.","Solo se acepta como válida una especie, M. patachonica, nombrada por Richard Owen."],
+ None,None,["No se anotó una medida de largo."],rango=(5.33,0.0117))
+
+A("toxodon","Toxodon","Ungulado sudamericano",
+ [[2,"fosil","Esqueleto fósil de Toxodon en un museo."],[12,"interpretacion","Interpretación artística de Toxodon."],[5,"otra","Huesos de Toxodon en una vitrina de museo."]],
+ "Un mamífero grande y robusto, de entre 1.000 y 1.200 kg, con dientes largos y curvos que crecían sin parar.",
+ ["Sus fósiles se hallaron en casi toda Sudamérica, excepto la Patagonia sur, los Andes y el noroeste.","Charles Darwin recogió los primeros restos en 1832–33 durante el viaje del Beagle.","Richard Owen lo nombró en 1837; el nombre quiere decir «diente de arco».","Era de los mayores de los toxodóntidos y de los notoungulados.","Se halló en estepas, sabanas y a veces bosques."],
+ None,None,["No se anotó una medida de largo."],rango=(5.33,0.0117))
+
+A("coelodonta","Coelodonta (rinoceronte lanudo)","Rinoceronte",
+ [[0,"fosil","Esqueleto fósil montado del rinoceronte lanudo."],[9,"interpretacion","Interpretación artística del rinoceronte lanudo."],[6,"otra","Huesos fósiles de un rinoceronte lanudo."]],
+ "El rinoceronte lanudo: un rinoceronte de Eurasia con pelaje grueso, adaptado al frío, de unos 3,6 m de largo y 1,7 m de alto.",
+ ["Sus fósiles se hallaron en el norte de Eurasia, de hace unos 3,7 millones de años a unos 14.000.","La especie más antigua, C. thibetana, se halló en la meseta tibetana, del Plioceno.","La especie tipo es C. antiquitatis, el rinoceronte lanudo.","El nombre significa «diente hueco», por los surcos profundos de sus muelas.","Aparece en pinturas de cuevas."],
+ None,None,None,wiki="Coelodonta",wt="Coelodonta",rango=(3.7,0.014))
+
+A("elasmotherium","Elasmotherium","Rinoceronte gigante",
+ [[1,"fosil","Esqueleto fósil montado de Elasmotherium en un museo."],[10,"interpretacion","Interpretación artística: modelo a escala de Elasmotherium en un parque."],[0,"otra","Cráneo fósil de Elasmotherium."]],
+ "El mayor rinoceronte verdadero que se conoce: cuerpo de 4,5 m o más y de 3,5 a 5 toneladas, con una gran cúpula hueca en el cráneo.",
+ ["Sus fósiles se hallaron en Europa oriental, Asia central y Asia oriental, del Mioceno tardío al Pleistoceno tardío (al menos hasta hace 39.000 años).","Fue el último de su subfamilia, los elasmoterinos.","Se reconocen cinco especies.","Nunca se halló un cuerno: no se sabe cómo era, si lo tuvo.","Las imágenes de un cuerno enorme son especulación."],
+ ["Un cuerno largo en la frente es una hipótesis, no un dato."],
+ None,None,rango=(5.33,0.039))
+
+A("megaloceros","Megaloceros","Ciervo gigante",
+ [[15,"fosil","Esqueleto montado de Megaloceros giganteus en un museo."],[10,"interpretacion","Interpretación artística (pintura) del ciervo gigante irlandés."],[4,"otra","Dientes del holotipo de Megaloceros giganteus."]],
+ "El «alce irlandés» o ciervo gigante: un ciervo con una cornamenta enorme. No es un alce.",
+ ["Sus fósiles se hallaron en Eurasia, del Pleistoceno al Holoceno temprano.","La especie conocida, Megaloceros giganteus, se describió en 1799 con restos de Irlanda.","Joshua Brookes nombró el género en 1827 con cráneos de Irlanda.","Sus parientes vivos más cercanos son los gamos.","Hay otros ciervos gigantes cercanos, como Sinomegaceros y Praemegaceros."],
+ None,None,["No se anotó una medida: la fuente consultada no da cifras claras en el resumen."],rango=(2.58,0.0117))
+
+A("gigantopithecus","Gigantopithecus","Simio gigante",
+ [[3,"fosil","Mandíbula fósil de Gigantopithecus blacki."],[9,"interpretacion","Interpretación artística de Gigantopithecus."],[7,"otra","Mandíbula de Gigantopithecus (réplica)."]],
+ "Un simio gigante de China, conocido sobre todo por sus dientes y cuatro mandíbulas. Se piensa pariente de los orangutanes.",
+ ["Sus fósiles se hallaron en el centro y sur de China, y también en Vietnam e India, de hace unos 2 millones a unos 215.000–295.000 años.","Ralph von Koenigswald halló los primeros dos molares en una farmacia de Hong Kong en 1935.","En 1956 se halló en Liucheng una mandíbula y más de 1.000 dientes.","Sus muelas son las mayores de todos los simios conocidos.","Antes se pensó que era de la línea humana."],
+ ["Se calcula que pesó de 200 a 300 kg, pero las pocas piezas hacen la cifra muy especulativa."],
+ None,["No se anotó una medida: solo hay estimaciones de peso."],rango=(2,0.215))
+
+A("diprotodon","Diprotodon","Marsupial gigante",
+ [[1,"fosil","Cráneo fósil de Diprotodon en un museo."],[8,"interpretacion","Interpretación artística de Diprotodon."],[0,"otra","Esqueleto de Diprotodon en una vitrina."]],
+ "El marsupial más grande que se conoce: más de 4 m de largo y posiblemente 3.500 kg, mucho mayor que sus parientes, los wombats y koalas.",
+ ["Sus fósiles se hallaron en Australia, en rocas del Pleistoceno; los más antiguos tienen entre 1,77 millones y 780.000 años.","Se hallaron por primera vez en 1830 en las cuevas Wellington (Nueva Gales del Sur).","Richard Owen lo describió en 1838; fue el primer mamífero fósil australiano con nombre.","Medía 1,8 m en la cruz.","Las hembras eran menores que los machos."],
+ None,None,None,rango=(1.77,0.0117))
+
+A("thylacoleo","Thylacoleo","Marsupial carnívoro («león marsupial»)",
+ [[1,"fosil","Cráneo fósil de Thylacoleo carnifex."],[12,"interpretacion","Interpretación artística de Thylacoleo."],[6,"otra","Esqueleto montado de Thylacoleo en una vitrina."]],
+ "El «león marsupial»: el mayor depredador de Australia en su tiempo, de entre 100 y 130 kg.",
+ ["Sus fósiles se hallaron en Australia, en rocas del Plioceno tardío al Pleistoceno tardío (hasta hace unos 40.000 años).","Los primeros restos los halló Thomas Mitchell en los años 1830, pero entonces no se reconocieron.","Richard Owen describió la especie tipo, T. carnifex, con un pastoralista que lo halló cerca del lago Colungolac.","El primer esqueleto casi completo se halló en 1966.","La llanura de Nullarbor es el mayor yacimiento conocido."],
+ None,None,["No se anotó una medida de largo."],rango=(3.6,0.04))
+
+A("procoptodon","Procoptodon","Canguro gigante de cara corta",
+ [[0,"fosil","Cráneo fósil de un canguro de cara corta (identidad por confirmar)."],[1,"interpretacion","Interpretación artística de Procoptodon."]],
+ "El canguro más grande que existió, P. goliah, de unos 2 m de alto y entre 200 y 240 kg.",
+ ["Sus fósiles se hallaron en Australia, en rocas del Pleistoceno.","Tenía la cara plana y los ojos mirando al frente.","Cada pie tenía un solo dedo grande, como una pezuña.","Las manos tenían dos dedos largos con garras para agarrar ramas.","Comía sobre todo hojas de árboles y arbustos."],
+ None,T("Procoptodon",2,2.7),["La medida es la altura: Wikipedia da 2 m en un lugar y 2,7 m en otro."],rango=(2.58,0.0117))
+
+A("megalochelys","Megalochelys","Tortuga terrestre gigante",
+ [[4,"fosil","Caparazón y esqueleto montado de Megalochelys atlas en un museo."],[2,"otra","Dibujo antiguo del caparazón de Megalochelys (Colossochelys atlas)."]],
+ "La tortuga terrestre más grande que se conoce: su caparazón pasaba de 2 m de largo.",
+ ["Sus fósiles se hallaron desde Pakistán y la India hasta Sulawesi y Timor, en rocas del Mioceno al Pleistoceno.","Su peso se estimó en hasta 4.000 kg, pero un cálculo por volumen da unos 1.000 kg.","Algunas especies de islas fueron mucho menores; la de Filipinas medía 70 a 90 cm.","El caparazón es muy abombado y relativamente delgado.","El cráneo podía pasar de 30 cm."],
+ None,None,None,rango=(11.63,0.0117))
+guardar()

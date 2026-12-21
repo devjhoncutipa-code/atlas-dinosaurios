@@ -1,0 +1,29 @@
+{
+ "nombre": "Fostoria",
+ "paginas": [
+  "en:Fostoria",
+  "fr:Fostoria",
+  "zh:福斯特龙属",
+  "pl:Fostoria"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Fostoria braincase.jpg",
+   "tipo": "fosil",
+   "ancho": 1886,
+   "alto": 1050,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fostoria_braincase.jpg/330px-Fostoria_braincase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Fostoria"
+  },
+  {
+   "archivo": "Fostoria.jpg",
+   "tipo": "interpretacion",
+   "ancho": 1737,
+   "alto": 690,
+   "licencia": "CC BY 3.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Fostoria.jpg/330px-Fostoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Fostoria"
+  }
+ ]
+}

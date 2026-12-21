@@ -1,0 +1,23 @@
+{
+ "nombre": "Ferganasaurus",
+ "paginas": [
+  "en:Ferganasaurus",
+  "es:Ferganasaurus verzilini",
+  "fr:Ferganasaurus",
+  "pt:Ferganasaurus",
+  "zh:費爾干納龍屬",
+  "it:Ferganasaurus verzilini",
+  "pl:Ferganazaur"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Missing Reptilia.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Missing_Reptilia.png/330px-Missing_Reptilia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  }
+ ]
+}

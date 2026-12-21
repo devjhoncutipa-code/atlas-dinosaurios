@@ -1,0 +1,35 @@
+{
+ "nombre": "Beg",
+ "paginas": [
+  "zh:博克龍屬"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Beg tse - skull and drawing.png",
+   "tipo": "interpretacion",
+   "ancho": 1682,
+   "alto": 552,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Beg_tse_-_skull_and_drawing.png/330px-Beg_tse_-_skull_and_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Beg tse skull from behind.jpg",
+   "tipo": "fosil",
+   "ancho": 1636,
+   "alto": 603,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Beg_tse_skull_from_behind.jpg/330px-Beg_tse_skull_from_behind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  },
+  {
+   "archivo": "Beg tse.png",
+   "tipo": "interpretacion",
+   "ancho": 800,
+   "alto": 800,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Beg_tse.png/330px-Beg_tse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

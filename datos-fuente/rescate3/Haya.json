@@ -1,0 +1,66 @@
+{
+ "nombre": "Haya",
+ "paginas": [
+  "fr:Haya",
+  "ru:Haya",
+  "zh:何耶龍屬",
+  "it:Haya",
+  "pl:Haya"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Hayucos frutos del haya.jpg",
+   "tipo": "otra",
+   "ancho": 5184,
+   "alto": 3456,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hayucos_frutos_del_haya.jpg/330px-Hayucos_frutos_del_haya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Haya"
+  },
+  {
+   "archivo": "Early diverging ornithischian skulls.png",
+   "tipo": "fosil",
+   "ancho": 2250,
+   "alto": 3012,
+   "licencia": "CC0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Early_diverging_ornithischian_skulls.png/330px-Early_diverging_ornithischian_skulls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Haya"
+  },
+  {
+   "archivo": "Haya griva skull.png",
+   "tipo": "fosil",
+   "ancho": 2199,
+   "alto": 876,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Haya_griva_skull.png/330px-Haya_griva_skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Haya"
+  },
+  {
+   "archivo": "Close-up views of dinosaur gastroliths and the five categories used to characterize gastrolith shape.png",
+   "tipo": "fosil",
+   "ancho": 2074,
+   "alto": 1013,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Close-up_views_of_dinosaur_gastroliths_and_the_five_categories_used_to_characterize_gastrolith_shape.png/330px-Close-up_views_of_dinosaur_gastroliths_and_the_five_categories_used_to_characterize_gastrolith_shape.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Haya"
+  },
+  {
+   "archivo": "Haya griva NT.jpg",
+   "tipo": "interpretacion",
+   "ancho": 929,
+   "alto": 505,
+   "licencia": "CC BY-SA 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Haya_griva_NT.jpg/330px-Haya_griva_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "categoría Haya"
+  },
+  {
+   "archivo": "Urn cambridge.org id binary 20260717104342216-0638 S0094837326101122 S0094837326101122 fig1 Haya.png",
+   "tipo": "otra",
+   "ancho": 570,
+   "alto": 484,
+   "licencia": "CC BY 4.0",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Urn_cambridge.org_id_binary_20260717104342216-0638_S0094837326101122_S0094837326101122_fig1_Haya.png/330px-Urn_cambridge.org_id_binary_20260717104342216-0638_S0094837326101122_S0094837326101122_fig1_Haya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "búsqueda"
+  }
+ ]
+}

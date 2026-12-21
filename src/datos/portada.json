@@ -1,0 +1,358 @@
+[
+ {
+  "id": "anomalocaris",
+  "nombre": "Anomalocaris",
+  "periodo": "Cámbrico",
+  "era": "Paleozoica",
+  "desde": 539,
+  "hasta": 485,
+  "grupo": "Artrópodo primitivo",
+  "dino": false,
+  "texto": "Uno de los grandes cazadores de los primeros mares, con dos apéndices delante de la boca para atrapar presas.",
+  "muestra": "Fósil",
+  "autor": "Whiteaves 1892",
+  "paises": [
+   "Estados Unidos",
+   "Canadá",
+   "China",
+   "Australia"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=7370",
+  "foto": {
+   "autor": "Chris Woodrich",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_(TMP_2023.003.0003),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg"
+  }
+ },
+ {
+  "id": "phacops",
+  "nombre": "Phacops",
+  "periodo": "Ordovícico",
+  "era": "Paleozoica",
+  "desde": 485,
+  "hasta": 444,
+  "grupo": "Trilobite",
+  "dino": false,
+  "texto": "Trilobite de ojos compuestos muy visibles. Podía enrollarse para protegerse.",
+  "muestra": "Fósil",
+  "autor": "Emmrich 1839",
+  "paises": [
+   "Estados Unidos",
+   "Alemania",
+   "Francia",
+   "Marruecos",
+   "Reino Unido",
+   "España",
+   "Canadá",
+   "Chequia",
+   "Australia",
+   "Suecia",
+   "China",
+   "Myanmar (Birmania)",
+   "Rusia",
+   "Argelia",
+   "Bélgica",
+   "Austria",
+   "Turquía",
+   "Polonia",
+   "Italia",
+   "Libia",
+   "Venezuela",
+   "Brasil",
+   "Nueva Zelanda",
+   "Japón",
+   "Chile",
+   "Irán"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=21701",
+  "foto": {
+   "autor": "Daderot",
+   "licencia": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phacops_sp.,_Middle_Devonian,_Morocco_-_Houston_Museum_of_Natural_Science_-_DSC01515.JPG"
+  }
+ },
+ {
+  "id": "eurypterus",
+  "nombre": "Eurypterus",
+  "periodo": "Silúrico",
+  "era": "Paleozoica",
+  "desde": 444,
+  "hasta": 419,
+  "grupo": "Escorpión marino",
+  "dino": false,
+  "texto": "Pariente lejano de arañas y escorpiones que nadaba con dos patas en forma de remo.",
+  "muestra": "Fósil",
+  "autor": "De Kay 1825",
+  "paises": [
+   "Estados Unidos",
+   "Noruega",
+   "Canadá",
+   "Ucrania",
+   "China",
+   "Suecia",
+   "Estonia",
+   "Rusia",
+   "Alemania"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=18968",
+  "foto": {
+   "autor": "A Cynical Idealist",
+   "licencia": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Eurypterus_lacustris_Harvard.jpg"
+  }
+ },
+ {
+  "id": "walliserops",
+  "nombre": "Walliserops",
+  "periodo": "Devónico",
+  "era": "Paleozoica",
+  "desde": 419,
+  "hasta": 359,
+  "grupo": "Trilobite",
+  "dino": false,
+  "texto": "Trilobite con una especie de tridente en la cabeza, cuya función todavía se discute.",
+  "muestra": "Fósil",
+  "autor": "Morzadec 2001",
+  "paises": [
+   "Marruecos",
+   "Argelia"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=358912",
+  "foto": {
+   "autor": "Gyik Toma  (Tommy the paleobear) from Romania",
+   "licencia": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Walliserops_(7992702262).jpg"
+  }
+ },
+ {
+  "id": "diplocaulus",
+  "nombre": "Diplocaulus",
+  "periodo": "Carbonífero",
+  "era": "Paleozoica",
+  "desde": 359,
+  "hasta": 299,
+  "grupo": "Anfibio primitivo",
+  "dino": false,
+  "texto": "Animal de agua dulce con una cabeza ancha en forma de bumerán.",
+  "muestra": "Esqueleto",
+  "autor": "Cope 1877",
+  "paises": [
+   "Estados Unidos",
+   "Marruecos"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=37264",
+  "foto": {
+   "autor": "Camelops",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Diplocaulus_-_skeleton_and_model_(cropped).jpg"
+  }
+ },
+ {
+  "id": "helicoprion",
+  "nombre": "Helicoprion",
+  "periodo": "Pérmico",
+  "era": "Paleozoica",
+  "desde": 299,
+  "hasta": 252,
+  "grupo": "Pez cartilaginoso",
+  "dino": false,
+  "texto": "Se conoce sobre todo por su espiral de dientes, que iba en la mandíbula inferior.",
+  "muestra": "Fósil",
+  "autor": "Karpinsky 1899",
+  "paises": [
+   "Estados Unidos",
+   "Canadá",
+   "Japón",
+   "México",
+   "Australia",
+   "Kazajistán",
+   "China",
+   "Rusia"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=34459",
+  "foto": {
+   "autor": "James St. John",
+   "licencia": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Helicoprion_tooth_whorl.jpg"
+  }
+ },
+ {
+  "id": "herrerasaurus",
+  "nombre": "Herrerasaurus",
+  "periodo": "Triásico",
+  "era": "Mesozoica",
+  "desde": 252,
+  "hasta": 201,
+  "grupo": "Dinosaurio carnívoro",
+  "dino": true,
+  "texto": "Uno de los dinosaurios más antiguos que se conocen. Caminaba sobre dos patas.",
+  "muestra": "Esqueleto montado",
+  "autor": "Reig 1963",
+  "paises": [
+   "Argentina"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=38511",
+  "foto": {
+   "autor": "★Kumiko★",
+   "licencia": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_skeleton.jpg"
+  }
+ },
+ {
+  "id": "allosaurus",
+  "nombre": "Allosaurus",
+  "periodo": "Jurásico",
+  "era": "Mesozoica",
+  "desde": 201,
+  "hasta": 145,
+  "grupo": "Dinosaurio carnívoro",
+  "dino": true,
+  "texto": "Gran depredador con brazos fuertes de tres dedos y una pequeña cresta sobre cada ojo.",
+  "muestra": "Réplica de museo",
+  "autor": "Marsh 1877",
+  "paises": [
+   "Estados Unidos",
+   "Portugal",
+   "Francia",
+   "Alemania"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=38590",
+  "foto": {
+   "autor": "Jebulon",
+   "licencia": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Allosaurus_fragilis_moulage_MNHN_paleontologie_1.JPG"
+  }
+ },
+ {
+  "id": "tyrannosaurus",
+  "nombre": "Tyrannosaurus",
+  "periodo": "Cretácico",
+  "era": "Mesozoica",
+  "desde": 145,
+  "hasta": 66,
+  "grupo": "Dinosaurio carnívoro",
+  "dino": true,
+  "texto": "Entre los mayores carnívoros terrestres, con una mordida capaz de romper hueso.",
+  "muestra": "Réplica de museo",
+  "autor": "Osborn 1905",
+  "paises": [
+   "Estados Unidos",
+   "Canadá",
+   "México"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=38613",
+  "foto": {
+   "autor": "Robosorne",
+   "licencia": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_skeleton_(cast_of_specimen_MOR_555)_at_Cleveland_Museum_of_Natural_History.jpg"
+  }
+ },
+ {
+  "id": "titanoboa",
+  "nombre": "Titanoboa",
+  "periodo": "Paleógeno",
+  "era": "Cenozoica",
+  "desde": 66,
+  "hasta": 23,
+  "grupo": "Serpiente gigante",
+  "dino": false,
+  "texto": "Serpiente enorme que se conoce por vértebras y otros restos hallados en una mina.",
+  "muestra": "Vértebra fósil",
+  "autor": "Head et al. 2009",
+  "paises": [
+   "Colombia"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=179038",
+  "foto": {
+   "autor": "Gretarsson",
+   "licencia": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Titanoboa_paratype_precloacal_vertebra_UF-IGM_2_edited_with_scale_bar.jpg"
+  }
+ },
+ {
+  "id": "phorusrhacos",
+  "nombre": "Phorusrhacos",
+  "periodo": "Neógeno",
+  "era": "Cenozoica",
+  "desde": 23,
+  "hasta": 2.6,
+  "grupo": "Ave carnívora no voladora",
+  "dino": false,
+  "texto": "Ave corredora de gran cabeza y pico en gancho, de las llamadas «aves del terror».",
+  "muestra": "Cráneo",
+  "autor": "Ameghino 1887",
+  "paises": [
+   "Argentina"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=39467",
+  "foto": {
+   "autor": "Ghedoghedo",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phorusrhacos_longissimus_skull_824.jpg"
+  }
+ },
+ {
+  "id": "mammuthus",
+  "nombre": "Mammuthus",
+  "periodo": "Cuaternario",
+  "era": "Cenozoica",
+  "desde": 2.6,
+  "hasta": 0,
+  "grupo": "Mamífero (mamut)",
+  "dino": false,
+  "texto": "Pariente de los elefantes con largos colmillos curvos. El más famoso es el mamut lanudo.",
+  "muestra": "Esqueleto montado",
+  "autor": "Brookes 1828",
+  "paises": [
+   "Estados Unidos",
+   "México",
+   "Italia",
+   "Canadá",
+   "Grecia",
+   "Alemania",
+   "Rusia",
+   "Rumanía",
+   "Francia",
+   "Reino Unido",
+   "España",
+   "Etiopía",
+   "Indonesia",
+   "Países Bajos",
+   "Sudáfrica",
+   "Hungría",
+   "China",
+   "Georgia",
+   "Guatemala",
+   "Malaui",
+   "Tayikistán",
+   "Chequia",
+   "Turkmenistán",
+   "Japón",
+   "Taiwán",
+   "El Salvador",
+   "Israel",
+   "Kazajistán",
+   "Turquía",
+   "Azerbaiyán",
+   "Ucrania",
+   "Nicaragua",
+   "Uganda",
+   "Marruecos",
+   "Siria",
+   "Uzbekistán",
+   "Kirguistán",
+   "Eslovaquia",
+   "India",
+   "Croacia",
+   "Mongolia",
+   "Bélgica",
+   "Honduras"
+  ],
+  "fuente": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=43266",
+  "foto": {
+   "autor": "Ghedoghedo",
+   "licencia": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mammuthus_primigenius_fraasi.JPG"
+  }
+ }
+]

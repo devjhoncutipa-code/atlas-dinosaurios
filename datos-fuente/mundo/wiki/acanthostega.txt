@@ -1,0 +1,55 @@
+Acanthostega, from Ancient Greek ἄκανθα (ákantha), meaning "spine", and στέγη (stégē), meaning "roof", is an extinct genus of stem-tetrapod, among the first vertebrate animals to have recognizable limbs. It appeared in the late Devonian period (Famennian age) about 365 million years ago, and was anatomically intermediate between lobe-finned fishes and those that were able to come onto land.
+
+
+== Discovery ==
+ 
+The fossilized remains are generally well preserved, with the famous fossil by which the significance of this species  was discovered being found by Jennifer A. Clack in East Greenland in 1987, though fragments of the skull had been discovered in 1933 by Gunnar Säve-Söderbergh and Erik Jarvik.
+
+
+== Description ==
+
+The 60 cm (24 in) Acanthostega had eight digits on each hand (the number of digits on the feet is unclear) linked by webbing. It lacked wrists, and was generally poorly adapted for walking on land. It also had a remarkably fish-like shoulder and forelimb. The front limbs of Acanthostega could not bend forward at the elbow, and therefore could not be brought into a weight bearing position, appearing to be more suitable for paddling or for holding on to aquatic plants. Acanthostega is the earliest stem-tetrapod to show the shift in locomotory dominance from the pectoral girdle to the pelvic girdle.
+There are many morphological changes that allowed the pelvic girdle of Acanthostega to become a weight-bearing structure. In more ancestral states the two sides of the girdle were not attached. In Acanthostega there is contact between the two sides and fusion of the girdle with the sacral rib of the vertebral column. These fusions would have made the pelvic region more powerful and equipped to counter the force of gravity when not supported by the buoyancy of an aquatic environment. It had internal gills that were covered like those of fish. It also had lungs, but its ribs were too short to support its chest cavity out of water.
+
+
+== Classification ==
+
+Acanthostega is seen as part of widespread evolutionary radiation in the late Devonian period, starting with purely aquatic finned tetrapodomorphs, with their successors showing increased air-breathing capability and related adaptions to the jaws and gills, as well as more muscular neck allowing freer movement of the head than fish have, and use of the fins to raise the body of the fish. These features are displayed by the earlier Tiktaalik, which like Ichthyostega showed signs of greater abilities to move around on land, but is thought to have been primarily aquatic.
+In Late Devonian vertebrate speciation, descendants of pelagic lobe-finned fish –like Eusthenopteron– exhibited a sequence of adaptations: Panderichthys, suited to muddy shallows; Tiktaalik with limb-like fins that could take it onto land; stem-tetrapods in weed-filled swamps, such as Acanthostega, which had eight-digited feet; and Ichthyostega, with full limbs. Their descendants also included pelagic lobe-finned fish such as coelacanth species.
+
+Cladogram after Pardo, 2024
+
+
+== Paleobiology ==
+
+
+=== Hunting strategy ===
+It has been inferred that Acanthostega probably lived in shallow, weed-choked swamps, its legs apparently being adapted for these specific ecosystems. Apart from the presence of limbs, it was not adapted in any way for walking on land. Jennifer A. Clack interprets this as showing that Acanthostega was primarily an aquatic animal descended from fish which never left the sea, and the specializations of the tetrapod lineage were exaptations. These features would later be useful for terrestrial life, even if they originated for a different purpose. During that period, deciduous plants were flourishing and annually shedding leaves into the water, attracting small prey into warm oxygen-poor shallows which were difficult for larger fish to swim in. Clack remarks on how the lower jaw of Acanthostega shows a change from those fish that have two rows of teeth, with a large number of small teeth in the outer row, and two large fangs and some smaller teeth in the inner row. This difference likely corresponds to a shift in stem-tetrapods from feeding exclusively in the water to feeding with the head above water or on land.
+Research based on analysis of the suture morphology in the skull of Acanthostega indicates that the species was able to bite prey at or near the water's edge. Markey and Marshall compared the skull with the skulls of fish, which use suction feeding as the main method of prey capture, and creatures known to have used the direct biting on prey typical of terrestrial animals. Their results indicate that Acanthostega was adapted for what they call terrestrial-style feeding, strongly supporting the hypothesis in which the terrestrial mode of feeding first emerged in aquatic animals. If correct, this shows an animal specialized for hunting and living in shallow waters in the line between land and water. 
+
+
+=== Lifestyle ===
+While normally considered more basal than Ichthyostega, it is possible that Acanthostega was actually more derived. Since Acanthostega resembles juvenile Ichthyostega and shows a lot less differences from juveniles to adults than the latter, it has been suggested that Acanthostega might be descended from a neotenic lineage. Although it appears to have spent its whole life in water, its humerus also exhibits traits that resemble those of later, fully terrestrial stem-tetrapods (the humerus in Ichthyostega being somewhat derived from, and homologous with the pectoral and pelvic fin bones of earlier fishes). This could indicate that vertebrates evolved terrestrial traits earlier than previously assumed, and many times independently from another. Muscle scars on the forelimbs of Acanthostega were similar to those of crown-tetrapods, suggesting that it evolved from an ancestor which had more terrestrial adaptations than itself.
+
+
+=== Development ===
+A histological study of Acanthostega humeri, assisted by synchrotron scans, indicates that the animal matured slowly. Some individuals reached sexual maturity (based on a fully ossified humerus) at more than six years of age, and adult fossils are much rarer than juveniles. Late ossification of the humerus supports a fully aquatic lifestyle for Acanthostega. There is barely any correlation between humerus size and maturity, suggesting that there was significant size variation among individuals of the same age. This may be due to competitive pressures, differing adaptive strategies, or even sexual dimorphism. However, the small sample size prevents recognition of a bimodal distribution which could confirm the latter hypothesis.
+
+
+== See also ==
+Parmastega
+
+
+== References ==
+
+
+== Sources ==
+Boisvert, C. A. (2005). "The pelvic fin and girdle of Panderichthys and the origin of tetrapod locomotion". Nature. 438 (7071): 1145–1147. Bibcode:2005Natur.438.1145B. doi:10.1038/nature04119. PMID 16372007. S2CID 4412211.
+Clack, J. A. (2006). "The emergence of early tetrapods". Palaeogeography, Palaeoclimatology, Palaeoecology. 232 (2–4): 167–189. Bibcode:2006PPP...232..167C. doi:10.1016/j.palaeo.2005.07.019.
+Clack, J. A. (2009). "The fin to limb transition: new data, interpretations, and hypotheses from paleontology and developmental biology". Annual Review of Earth and Planetary Sciences. 37 (1): 163–179. Bibcode:2009AREPS..37..163C. doi:10.1146/annurev.earth.36.031207.124146.
+Laurin M. 2010. How Vertebrates Left the Water. Berkeley: University of California Press.
+Steyer J-Sb. 2012. Earth Before the Dinosaurs. Bloomington: Indiana University Press.
+
+
+== External links ==
+Tolweb.org

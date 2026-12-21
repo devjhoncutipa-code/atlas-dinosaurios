@@ -1,0 +1,42 @@
+[
+ {
+  "archivo": "Kunbarrasaurus skeleton.jpg",
+  "tipo": "fosil",
+  "ancho": 3703,
+  "alto": 1559,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Kunbarrasaurus_skeleton.jpg/330px-Kunbarrasaurus_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Kunbarrasaurus skull CT scan.png",
+  "tipo": "fosil",
+  "ancho": 2938,
+  "alto": 2644,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kunbarrasaurus_skull_CT_scan.png/330px-Kunbarrasaurus_skull_CT_scan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Kunbarrasaurus skull.png",
+  "tipo": "fosil",
+  "ancho": 2895,
+  "alto": 3136,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kunbarrasaurus_skull.png/330px-Kunbarrasaurus_skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Kunbarrasaurus skull reconstruction.png",
+  "tipo": "interpretacion",
+  "ancho": 2855,
+  "alto": 3721,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kunbarrasaurus_skull_reconstruction.png/330px-Kunbarrasaurus_skull_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Australian thyreophoran localities.png",
+  "tipo": "otra",
+  "ancho": 2980,
+  "alto": 1668,
+  "licencia": "CC BY 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Australian_thyreophoran_localities.png/330px-Australian_thyreophoran_localities.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+]

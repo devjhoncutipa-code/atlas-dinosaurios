@@ -1,0 +1,106 @@
+[
+ {
+  "archivo": "Stegoceras Museo Maya.jpg",
+  "tipo": "fosil",
+  "ancho": 6000,
+  "alto": 4000,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stegoceras_Museo_Maya.jpg/330px-Stegoceras_Museo_Maya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "AMNH 1685 Stegoceras.jpg",
+  "tipo": "fosil",
+  "ancho": 4592,
+  "alto": 3448,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AMNH_1685_Stegoceras.jpg/330px-AMNH_1685_Stegoceras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Hanssuesia.png",
+  "tipo": "fosil",
+  "ancho": 4352,
+  "alto": 3001,
+  "licencia": "CC BY 2.5",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hanssuesia.png/330px-Hanssuesia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Stegoceras ossified tendons.png",
+  "tipo": "fosil",
+  "ancho": 3930,
+  "alto": 4430,
+  "licencia": "CC BY 2.5",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Stegoceras_ossified_tendons.png/330px-Stegoceras_ossified_tendons.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Growth series of Stegoceras validum.png",
+  "tipo": "fosil",
+  "ancho": 3927,
+  "alto": 1301,
+  "licencia": "CC BY 2.5",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Growth_series_of_Stegoceras_validum.png/330px-Growth_series_of_Stegoceras_validum.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Royal Tyrrell Museum Stegoceras.jpg",
+  "tipo": "fosil",
+  "ancho": 3474,
+  "alto": 2031,
+  "licencia": "CC BY 2.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Royal_Tyrrell_Museum_Stegoceras.jpg/330px-Royal_Tyrrell_Museum_Stegoceras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Prof. Pachy.jpg",
+  "tipo": "fosil",
+  "ancho": 2560,
+  "alto": 1920,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Prof._Pachy.jpg/330px-Prof._Pachy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Stegoceras validum skull - Museum of the Rockies.jpg",
+  "tipo": "fosil",
+  "ancho": 2500,
+  "alto": 2276,
+  "licencia": "CC BY-SA 2.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Stegoceras_validum_skull_-_Museum_of_the_Rockies.jpg/330px-Stegoceras_validum_skull_-_Museum_of_the_Rockies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Hanssuesia sternbergi.jpg",
+  "tipo": "interpretacion",
+  "ancho": 6369,
+  "alto": 2962,
+  "licencia": "CC BY 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hanssuesia_sternbergi.jpg/330px-Hanssuesia_sternbergi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Hanssuesia sternbergi flipped.jpg",
+  "tipo": "interpretacion",
+  "ancho": 6369,
+  "alto": 2962,
+  "licencia": "CC BY-SA 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hanssuesia_sternbergi_flipped.jpg/330px-Hanssuesia_sternbergi_flipped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Hanssuesia sternbergi (flipped).jpg",
+  "tipo": "interpretacion",
+  "ancho": 6369,
+  "alto": 2962,
+  "licencia": "CC BY 3.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hanssuesia_sternbergi_%28flipped%29.jpg/330px-Hanssuesia_sternbergi_%28flipped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Stegoceras validum.jpg",
+  "tipo": "interpretacion",
+  "ancho": 3656,
+  "alto": 1695,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Stegoceras_validum.jpg/330px-Stegoceras_validum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "archivo": "Stegoceras validum (flipped).jpg",
+  "tipo": "interpretacion",
+  "ancho": 3656,
+  "alto": 1695,
+  "licencia": "CC BY-SA 4.0",
+  "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Stegoceras_validum_%28flipped%29.jpg/330px-Stegoceras_validum_%28flipped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+]

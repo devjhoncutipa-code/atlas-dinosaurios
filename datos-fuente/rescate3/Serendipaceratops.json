@@ -1,0 +1,23 @@
+{
+ "nombre": "Serendipaceratops",
+ "paginas": [
+  "en:Serendipaceratops",
+  "es:Serendipaceratops arthurcclarkei",
+  "de:Serendipaceratops",
+  "fr:Serendipaceratops",
+  "zh:巧合角龍屬",
+  "it:Serendipaceratops",
+  "pl:Serendipaceratops"
+ ],
+ "candidatas": [
+  {
+   "archivo": "Missing Dinosauria.png",
+   "tipo": "otra",
+   "ancho": 1097,
+   "alto": 727,
+   "licencia": "CC BY-SA 2.5 nl",
+   "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Missing_Dinosauria.png/330px-Missing_Dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "motivo": "portada it"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+exec(open('datos-fuente/_h3.py.txt',encoding='utf8').read())
+PER="Paleógeno"
+def A(*a,**k): add(*a,periodo=PER,**k)
+
+A("titanoboa","Titanoboa","Serpiente gigante",
+ [[0,"fosil","Vértebra fósil de Titanoboa en un museo."],[4,"interpretacion","Interpretación artística: modelo a escala de Titanoboa en un parque."],[1,"otra","Otra vértebra fósil de Titanoboa."]],
+ "La serpiente más grande que se conoce: pudo medir entre 12 y 14 m. Sus restos aparecieron en una mina de carbón de Colombia.",
+ ["Sus fósiles se hallaron en las minas de carbón de Cerrejón, en La Guajira (Colombia), en rocas de hace unos 60 a 58 millones de años.","Se describió en 2009 con 186 fósiles de unos 30 individuos; al principio se confundieron con restos de cocodrilos.","Apareció poco después de la extinción de los dinosaurios no aviares de hace 66 millones de años.","Se considera pariente de las boas y anacondas actuales.","Pudo pesar entre 730 y 1.135 kg."],
+ ["Se cree que era un depredador semiacuático que comía sobre todo peces."],
+ T("Titanoboa",12.8,14.3),["La longitud de 14,3 m es una estimación máxima."],rango=(61.66,56))
+
+A("gastornis","Gastornis","Ave gigante sin vuelo",
+ [[3,"fosil","Esqueleto fósil montado de Gastornis en un museo."],[8,"interpretacion","Interpretación artística de Gastornis."],[2,"otra","Cráneo fósil de Gastornis con su pico grueso."]],
+ "Un ave enorme que no volaba, con una cabeza grande y un pico muy fuerte. Durante mucho tiempo se creyó cazadora, pero hoy se piensa que comía plantas.",
+ ["Sus fósiles se hallaron sobre todo en Europa, y también hay restos atribuidos de Norteamérica y Asia, en rocas del Paleoceno al Eoceno.","Se describió en 1855 con restos hallados cerca de París; lleva el nombre de Gaston Planté, que halló los primeros.","Sus huellas no muestran garras de cazador y los análisis de sus huesos apuntan a una dieta de plantas duras y semillas.","Se relaciona con las aves acuáticas y de caza actuales (patos y gallinas).","Algunos autores consideran que Diatryma, de Norteamérica, es otro género."],
+ ["Se creía que cazaba mamíferos pequeños; esa idea hoy está en duda."],
+ None,["No se anotó una medida: la fuente consultada no da una cifra clara en su resumen."],rango=(61.66,48.07))
+
+A("icaronycteris","Icaronycteris","Murciélago primitivo",
+ [[4,"fosil","Fósil de Icaronycteris index en una losa de roca."],[1,"interpretacion","Interpretación artística: dibujo del Servicio de Parques Nacionales de EE. UU. de Icaronycteris."],[2,"otra","Fósil de Icaronycteris en una vitrina."]],
+ "Uno de los murciélagos más antiguos que se conocen con el esqueleto completo. Ya parecía un murciélago actual, pero con rasgos primitivos.",
+ ["Sus fósiles se hallaron en la Formación Green River (Estados Unidos), en rocas de hace unos 52 millones de años.","Mide unos 14 cm de largo y tenía 37 cm de envergadura.","Tenía cola larga que no iba unida por la membrana a las patas, y una garra en el primer dedo del ala.","Tenía el juego completo de dientes, poco especializados.","Por su anatomía, probablemente dormía colgado boca abajo."],
+ None,None,["Hay restos atribuidos de Francia e India; en 2023 se propuso que no pertenecen al mismo género."],rango=(56,37.71))
+
+A("darwinius","Darwinius","Primate primitivo",
+ [[0,"fosil","Fósil «Ida» de Darwinius masillae en roca."],[8,"interpretacion","Interpretación artística: boceto de Darwinius."],[1,"otra","Otra imagen del fósil de Darwinius."]],
+ "Un primate pequeño parecido a un lémur, conocido por un solo fósil casi completo llamado «Ida». Se hizo famoso en 2009.",
+ ["Su único fósil se halló en 1983 en la cantera de Messel, cerca de Fráncfort (Alemania), en rocas de hace unos 47 millones de años.","Es una cría hembra de unos 58 cm de largo total.","El nombre rinde homenaje a los 200 años del nacimiento de Charles Darwin.","Los autores del estudio lo presentaron como un «eslabón» entre dos grupos de primates; otros científicos no están de acuerdo.","La losa se partió y se vendió por separado; no se unió hasta 2007."],
+ ["Que sea un antepasado de los simios es una hipótesis muy discutida."],
+ None,["Es un solo ejemplar: no se sabe cómo variaba el tamaño."],rango=(48.07,41.03))
+
+A("pakicetus","Pakicetus","Ballena primitiva",
+ [[0,"fosil","Esqueleto montado de Pakicetus en un museo."],[9,"interpretacion","Interpretación artística de Pakicetus."],[3,"otra","Cráneo fósil de Pakicetus."]],
+ "Un mamífero parecido a un lobo, de entre 1 y 2 m, que está en el origen de las ballenas. Se cree que pasaba tiempo en el agua y comía peces.",
+ ["Su primer fósil, un trozo de cráneo, se halló en 1981 en Pakistán, en la Formación Kuldana.","Tiene entre 48 y 49 millones de años, del Eoceno temprano.","El nombre significa «ballena de Pakistán».","Tiene en el oído rasgos propios de los cetáceos.","Su pariente actual no cetáceo más cercano es el hipopótamo."],
+ ["Se cree que pasaba tiempo en el agua y en tierra, pero su modo de nadar se conoce poco."],
+ T("Pakicetus",1,2),["Que fuera semiacuático se deduce del tipo de rocas donde aparecieron sus fósiles."],rango=(56,41.03))
+
+A("ambulocetus","Ambulocetus","Ballena primitiva",
+ [[0,"fosil","Esqueleto de Ambulocetus durante su estudio."],[9,"interpretacion","Interpretación artística: modelo de Ambulocetus junto a un esqueleto en un museo."],[1,"otra","Esqueleto montado de Ambulocetus."]],
+ "La «ballena que camina»: un animal de cuerpo alargado y hocico largo, con patas, que probablemente acechaba desde el agua como un cocodrilo.",
+ ["Su único esqueleto casi completo se halló en Pakistán, en la Formación Kuldana, y tiene unos 48 o 47 millones de años.","Es el primer cetáceo que se halló con rasgos de vida anfibia.","Tenía los ojos muy arriba de la cabeza.","No tenía aleta en la cola, a diferencia de las ballenas actuales.","El nombre viene del latín: «caminar» y «ballena»."],
+ ["Se cree que nadaba como una nutria de río, moviendo las patas traseras y ondulando el cuerpo y la cola."],
+ None,["La identidad de la imagen de interpretación está por confirmar: es un modelo de museo."],rango=(48.07,41.03))
+
+A("basilosaurus","Basilosaurus","Ballena primitiva gigante",
+ [[0,"fosil","Cráneo fósil de Basilosaurus."],[7,"otra","Mandíbula fósil de Basilosaurus en un museo."],[14,"otra","Esqueleto de Basilosaurus en el yacimiento de Wadi Al-Hitan (Egipto)."]],
+ "Una ballena primitiva muy larga y de cuerpo de serpiente, de 17 a 20 m. Se creyó un reptil gigante y por eso se llama «lagarto rey».",
+ ["Sus fósiles se hallaron en el sureste de Estados Unidos (B. cetoides) y en Egipto y Jordania (B. isis), en rocas de hace 41 a 34 millones de años.","Se describió en 1834 y fue la primera ballena antigua conocida.","Pudo pesar hasta 15 toneladas.","Tenía distintos tipos de dientes, a diferencia de las ballenas actuales.","En el estómago de un Dorudon se hallaron marcas de mordidas atribuidas a Basilosaurus."],
+ ["Se cree que era el depredador principal de su mar poco profundo y que cazaba tiburones, peces grandes y otros mamíferos marinos."],
+ T("Basilosaurus",17,20),["No hay ilustración libre que se pueda usar: solo fotos de fósil."],rango=(56,33.9))
+
+A("uintatherium","Uintatherium","Mamífero con cuernos",
+ [[0,"fosil","Cráneo fósil de Uintatherium con sus protuberancias."],[11,"interpretacion","Interpretación artística de Uintatherium junto a un río."],[4,"otra","Cráneo fósil de Uintatherium en una vitrina."]],
+ "Un gran herbívoro del tamaño de un rinoceronte, con tres pares de protuberancias óseas en el cráneo y colmillos largos.",
+ ["Sus fósiles se hallaron en Estados Unidos y en China, en rocas del Eoceno (de hace unos 50 a 37 millones de años).","Los primeros restos se hallaron en la cuenca de Fort Bridger y al principio se tomaron por un pariente del Brontotherium.","Medía unos 1,5 m en la cruz y pesaba entre 3.000 y 4.500 kg.","Los cráneos más grandes miden 91 cm.","No se sabe con certeza su parentesco: se discute si es un ungulado."],
+ ["Las protuberancias del cráneo pudieron servir para exhibirse o pelear; no se sabe."],
+ None,None,rango=(56,37.71))
+
+A("arsinoitherium","Arsinoitherium","Mamífero con cuernos",
+ [[0,"fosil","Cráneo fósil de Arsinoitherium en un museo."],[8,"interpretacion","Interpretación artística de Arsinoitherium."],[7,"otra","Cráneo de Arsinoitherium en una exposición."]],
+ "Un herbívoro parecido a un rinoceronte, con dos cuernos enormes sobre la nariz. No es pariente del rinoceronte: lo es de elefantes y manatíes.",
+ ["Sus fósiles se hallaron en el norte de África y Arabia, en rocas de hace 36 a 30 millones de años.","Se nombró en 1902; el nombre recuerda a la reina Arsínoe II.","Medía unos 3 m de largo y 1,75 m de altura.","Los dos sexos tenían cuernos y además un par de bultos pequeños sobre los ojos.","Se cree que los cuernos pudieron estar cubiertos de queratina, como en los bóvidos."],
+ None,None,None,rango=(41.03,23.04))
+
+A("andrewsarchus","Andrewsarchus","Mamífero carnívoro u omnívoro",
+ [[0,"fosil","Cráneo fósil de Andrewsarchus."],[12,"interpretacion","Interpretación artística de Andrewsarchus."],[5,"otra","Cráneo de Andrewsarchus visto de lado."]],
+ "Un mamífero grande de Asia, conocido casi solo por un cráneo de 83 cm. Se le llamó «el mayor carnívoro terrestre», pero su tamaño se sobrestimó.",
+ ["Sus fósiles se hallaron en Mongolia Interior (China), en rocas de hace unos 48 a 43 millones de años.","Henry Fairfield Osborn lo describió en 1924 con un cráneo casi completo.","No tenía los dientes cortantes de un carnívoro: sus muelas arrugadas sugieren una dieta de omnívoro o carroñero.","Se pensó pariente de las ballenas; hoy se cree más cercano a los entelodóntidos.","Su mordida era probablemente débil."],
+ None,None,["Solo se midió el cráneo (83,4 cm); el tamaño total del cuerpo no se conoce."],rango=(48.07,37.71))
+
+A("megacerops","Megacerops","Brontotérido (mamífero con cuernos)",
+ [[4,"fosil","Esqueleto fósil montado de Megacerops en un museo."],[10,"interpretacion","Interpretación artística antigua de Brontotherium (Megacerops) en un río."],[2,"otra","Cráneo fósil de Megacerops con su cuerno."]],
+ "El brontotérido clásico: un animal parecido a un rinoceronte, pero del tamaño de un elefante, con un gran cuerno en la nariz.",
+ ["Sus fósiles se hallaron en Norteamérica (Estados Unidos, Canadá y México), en rocas de hace unos 38 a 34 millones de años.","Se conocen cientos de cráneos completos y varios esqueletos.","Los mayores medían más de 2,5 m en la cruz y pesaban de 4 a 5 toneladas.","Aparece con otros nombres antiguos: Brontotherium, Brontops y Titanotherium.","En algunos yacimientos hay muchos individuos juntos, lo que sugiere que vivían en grupos."],
+ ["Se cree que los cuernos servían para pelear entre ellos."],
+ None,None,rango=(45.9,33.9))
+
+A("paraceratherium","Paraceratherium","Rinocerontoide gigante",
+ [[1,"fosil","Cráneo fósil de Paraceratherium."],[11,"interpretacion","Interpretación artística de Paraceratherium."],[4,"otra","Esqueleto de Paraceratherium colgado en un museo."]],
+ "Uno de los mamíferos terrestres más grandes que han existido: un pariente sin cuernos del rinoceronte, de unos 4,8 m en la cruz.",
+ ["Sus fósiles se hallaron desde China hasta los Balcanes (primero en Pakistán), en rocas de hace 34 a 23 millones de años.","Medía unos 7,4 m de largo y se estima que pesó de 15 a 20 toneladas.","Su cráneo medía unos 1,3 m y tenía incisivos como colmillos.","La forma de la nariz sugiere que tenía un labio superior que agarraba o una especie de trompa.","El nombre significa «cerca de la bestia sin cuernos»."],
+ ["Se cree que comía hojas y arbustos, como los elefantes actuales."],
+ None,["Las medidas son estimaciones: no hay un esqueleto completo."],rango=(34,23))
+
+A("hyracotherium","Hyracotherium","Mamífero parecido a un caballo primitivo",
+ [[4,"fosil","Esqueleto fósil de Hyracotherium (Eohippus) en un museo."],[8,"interpretacion","Interpretación artística de Hyracotherium."],[7,"otra","Mandíbula fósil de Hyracotherium con sus dientes."]],
+ "Un animal pequeño, del tamaño de un zorro, que durante mucho tiempo se tomó por el primer caballo.",
+ ["Sus fósiles se hallaron en Inglaterra (Arcilla de Londres), Francia, España y Estados Unidos, en rocas del Eoceno.","Richard Owen lo describió en 1839 con un cráneo que comparó con el de una liebre.","Medía en promedio 78 cm y pesaba unos 9 kg.","Hoy no se considera caballo: la especie tipo es un paleotérido.","Otras especies se pasaron a géneros como Eohippus, que a veces se llama «caballo de la aurora»."],
+ None,None,["El nombre «Eohippus» se usa para las especies que se separaron del género."],rango=(56,45.9))
+guardar()

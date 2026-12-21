@@ -1,0 +1,82 @@
+exec(open('datos-fuente/_h24.py.txt',encoding='utf8').read())
+
+add("troodon","Troodon","Dinosaurio troodóntido",
+ [[0,"fosil","Nido fósil con huevos atribuido a Troodon."],[7,"interpretacion","Interpretación artística de Troodon."],[3,"otra","Dientes fósiles de Troodon."]],
+ "Un dinosaurio pequeño y parecido a un ave, conocido con seguridad de Montana, de hace unos 77 millones de años.",
+ ["Sus primeros restos se hallaron en octubre de 1855: uno de los primeros dinosaurios de Norteamérica, aunque se tomó por un lagarto hasta 1877.","T. formosus se conoce de Montana.","Durante mucho tiempo se le asignaron ejemplares de la Formación Dinosaur Park (Alberta).","En 2017 se consideró un género no diagnóstico y esos ejemplares pasaron a otros géneros (Stenonychosaurus, Latenivenatrix, Pectinodon)."],
+ None,None,["Es un género controvertido: un estudio de 2025 propuso fijar un nuevo ejemplar tipo para conservar el nombre.","No se confirmó a qué especie corresponden el nido y los dientes de las fotos."],dino=True)
+
+add("saurornitholestes","Saurornitholestes","Dinosaurio dromeosáurido",
+ [[4,"fosil","Esqueleto fósil montado de un dromeosáurido."],[8,"interpretacion","Interpretación artística de Saurornitholestes."],[2,"otra","Garra y huesos fósiles de un dromeosáurido."]],
+ "Un dromeosáurido pequeño de Canadá y Estados Unidos, carnívoro, con una garra en hoz en cada pie.",
+ ["En 1974 Irene Vanderloh, paleontóloga aficionada, halló el esqueleto cerca de Steveville (Alberta); Hans-Dieter Sues lo nombró en 1978.","Hay dos especies válidas: S. langstoni (1978) y S. sullivani (2015).","Sus restos se hallaron en Alberta, Saskatchewan, Montana, Nuevo México, Alabama y Carolina del Sur.","Su nombre significa «ladrón de lagarto-ave»."],
+ None,None,["No se confirmó que las fotos de fósil sean de este género.","Una tercera especie fue reasignada a otros géneros en 2026."],dino=True)
+
+add("dromaeosaurus","Dromaeosaurus","Dinosaurio dromeosáurido",
+ [[4,"fosil","Cráneo fósil de Dromaeosaurus."],[9,"otra","Esqueleto montado de un dromeosáurido."],[13,"otra","Pata y garra de un dromeosáurido."]],
+ "El género que da nombre a la familia de los dromeosáuridos: robusto, de entre 80 y 69 millones de años, de Alberta y el oeste de EE. UU.",
+ ["William Diller Matthew y Barnum Brown lo describieron en 1922.","Sus fósiles vienen de las formaciones Hell Creek, Horseshoe Canyon y Dinosaur Park.","Su nombre significa «lagarto corredor».","Era más robusto que otros dromeosáuridos de su tamaño, como Velociraptor."],
+ None,None,["No hay interpretación artística libre elegida.","Las fotos de «otra vista» no están confirmadas como de este género."],dino=True)
+
+add("mononykus","Mononykus","Dinosaurio alvarezsáurido",
+ [[0,"fosil","Esqueleto fósil montado de Mononykus."],[8,"interpretacion","Interpretación artística de Mononykus."],[3,"otra","Fósil de Mononykus en un museo."]],
+ "Un dinosaurio diminuto de Mongolia, de 1 a 1,2 m y 3,5 kg, con un brazo muy corto y una sola garra grande.",
+ ["El ejemplar principal se halló en 1987 en la localidad Bügiin Tsav, en la Formación Nemegt (Mongolia).","Su nombre significa «una garra».","Tenía patas largas y delgadas y brazos muy reducidos, quizá para abrir termiteros u hormigueros.","Probablemente tenía un plumaje hirsuto, como Shuvuuia."],
+ None,T("Mononykus",1,1.2),None,dino=True)
+
+add("balaur","Balaur","Dinosaurio paravio de la isla de Hațeg",
+ [[1,"fosil","Fósil de Balaur bondoc."],[7,"interpretacion","Interpretación artística de Balaur bondoc."],[2,"otra","Fósil de Balaur bondoc en un bloque de roca."]],
+ "Un dinosaurio robusto de Rumania, de la isla de Hațeg. Su nombre recuerda a un dragón del folclore rumano.",
+ ["Se describió en 2010 con dos esqueletos parciales de las formaciones Densuș-Ciula y Sebeș.","El nombre de la especie, bondoc, significa «robusto» en rumano.","Hațeg era una isla del mar de Tetis, hace unos 70 millones de años, a la que se llama «isla de los dinosaurios enanos».","Quizá era un avialano primitivo y perdió parte de su capacidad de volar."],
+ None,None,["Algunos investigadores lo consideran un sinónimo más joven de Elopteryx.","Su clasificación exacta es dudosa."],dino=True,wiki="Balaur_bondoc",wt="Balaur bondoc")
+
+add("protoceratops","Protoceratops","Dinosaurio ceratopsio pequeño",
+ [[2,"fosil","Esqueleto fósil montado de Protoceratops."],[10,"interpretacion","Interpretación artística de Protoceratops."],[14,"otra","Réplica de cráneo de Protoceratops."]],
+ "Un ceratopsio pequeño, de 2 a 2,5 m, con una gola en la nuca pero sin cuernos. Fue muy común en el desierto de Gobi.",
+ ["P. andrewsi se describió en 1923 con fósiles de la Formación Djadokhta (Mongolia).","Una segunda especie, P. hellenikorhinus, se describió en 2001 con fósiles de China.","Sus fósiles tienen entre 75 y 71 millones de años.","Pesaba entre 62 y 104 kg; los adultos andaban en cuatro patas y los jóvenes podían correr en dos.","Al principio se lo tomó por antepasado de ceratopsios grandes como Triceratops."],
+ None,T("Protoceratops",2,2.5),None,dino=True)
+
+add("centrosaurus","Centrosaurus","Dinosaurio ceratopsio",
+ [[3,"fosil","Cráneo fósil de Centrosaurus."],[9,"interpretacion","Interpretación artística de Centrosaurus."],[5,"otra","Cráneo fósil de Centrosaurus en otra vista."]],
+ "Un ceratopsio de Alberta con un cuerno en la nariz y pequeños ganchos en el borde de la gola. Hay enormes yacimientos de huesos.",
+ ["Lawrence Lambe lo halló y nombró con restos del río Red Deer, en Alberta.","Sus fósiles tienen entre 76,5 y 75,5 millones de años, de la Formación Dinosaur Park.","Su nombre significa «lagarto puntiagudo», por los ganchos de la gola.","Se han hallado grandes concentraciones de huesos en el Parque Provincial de los Dinosaurios."],
+ None,None,["No hay que confundirlo con Kentrosaurus, el estegosaurio, cuyo nombre viene de la misma palabra griega."],dino=True)
+
+add("styracosaurus","Styracosaurus","Dinosaurio ceratopsio con espinas",
+ [[7,"fosil","Esqueleto fósil montado de Styracosaurus."],[10,"interpretacion","Interpretación artística de Styracosaurus."],[0,"otra","Esqueleto fósil de Styracosaurus."]],
+ "Un ceratopsio de 5 a 5,5 m con de cuatro a seis largas espinas en la gola y un cuerno nasal de hasta 60 cm.",
+ ["Sus fósiles vienen de América del Norte, de la edad Campaniense.","Su nombre significa «lagarto con púas».","Pesaba entre 1,8 y 2,7 toneladas y medía unos 1,8 m de altura.","Tenía un pico y dientes dispuestos en baterías para cortar plantas."],
+ ["Aún se discute para qué servían los cuernos y la gola."],
+ T("Styracosaurus",5,5.5),None,dino=True)
+
+add("chasmosaurus","Chasmosaurus","Dinosaurio ceratopsio",
+ [[1,"fosil","Esqueleto fósil montado de Chasmosaurus."],[10,"interpretacion","Interpretación artística: modelo de Chasmosaurus en un parque."],[7,"otra","Esqueleto fósil de Chasmosaurus."]],
+ "Un ceratopsio de 4,3 a 4,8 m con una gola con grandes huecos. Su nombre significa «lagarto con aberturas».",
+ ["Todos sus ejemplares se hallaron en la Formación Dinosaur Park, en Alberta (Canadá).","Iba a llamarse Protorosaurus, pero ese nombre ya existía.","Pesaba entre 1,5 y 2 toneladas.","Es de tamaño mediano entre los ceratópsidos."],
+ None,T("Chasmosaurus",4.3,4.8),["La imagen de interpretación es un modelo de un parque, no un dibujo.","Una segunda especie fue reclasificada en 2026."],dino=True)
+
+add("pachyrhinosaurus","Pachyrhinosaurus","Dinosaurio ceratopsio",
+ [[0,"fosil","Esqueleto fósil montado de Pachyrhinosaurus."],[9,"interpretacion","Interpretación artística de Pachyrhinosaurus."],[5,"otra","Cráneo fósil de Pachyrhinosaurus."]],
+ "Un ceratopsio de Alberta y Alaska con una gruesa masa ósea sobre la nariz en vez de un cuerno. Su nombre significa «lagarto de nariz gruesa».",
+ ["Charles M. Sternberg halló los primeros restos en 1946 en Alberta; se nombró en 1950.","Se han hallado más de una docena de cráneos parciales en Alberta y Alaska.","Hay tres especies: P. lakustai, P. canadensis y una de Alaska.","P. lakustai tiene unos 73,5 a 72,5 millones de años."],
+ None,None,None,dino=True)
+
+add("torosaurus","Torosaurus","Dinosaurio ceratopsio",
+ [[1,"fosil","Esqueleto fósil montado de Torosaurus."],[9,"interpretacion","Interpretación artística de Torosaurus."],[7,"otra","Cráneo fósil de Torosaurus."]],
+ "Un ceratopsio de 7,5 a 9 m con el cráneo más largo de todos los animales terrestres: 2,77 m.",
+ ["Sus fósiles tienen entre 68 y 66 millones de años, del Maastrichtiense.","Se hallaron fósiles en el oeste de Norteamérica, de Saskatchewan a Texas.","Pesaba unas 8 toneladas.","Su nombre significa «lagarto perforado», por los grandes huecos de la gola."],
+ None,T("Torosaurus",7.5,9),["Se ha propuesto que sea una forma adulta de Triceratops; la discusión sigue abierta."],dino=True)
+
+add("kosmoceratops","Kosmoceratops","Dinosaurio ceratopsio ornamentado",
+ [[3,"fosil","Cráneo fósil de Kosmoceratops."],[8,"interpretacion","Interpretación artística de Kosmoceratops."],[4,"otra","Cráneo de Kosmoceratops en una figura."]],
+ "Un ceratopsio de Utah de unos 4,5 m con una gola decorada con quince cuernos. Su nombre significa «cara con cuernos ornamentada».",
+ ["Los ejemplares se hallaron en 2006 y 2007 en la Formación Kaiparowits, en el monumento nacional Grand Staircase-Escalante (Utah).","Se describió en 2010; la especie honra a Scott Richardson, que lo halló.","Sus fósiles tienen unos 76 millones de años.","Pesaba unos 1,2 toneladas."],
+ None,None,None,dino=True)
+
+add("leptoceratops","Leptoceratops","Dinosaurio ceratopsio pequeño",
+ [[6,"fosil","Cráneo fósil atribuido a Leptoceratops."],[10,"interpretacion","Interpretación artística de Leptoceratops."],[0,"otra","Huesos fósiles de Leptoceratops en una figura."]],
+ "Un ceratopsio pequeño y de gola pequeña, de Norteamérica. Su nombre significa «cara con cuerno pequeño».",
+ ["El primer ejemplar se halló en Alberta en 1910; Barnum Brown lo nombró en 1914.","Se han hallado más de diez individuos en Alberta, Montana y Wyoming, del Maastrichtiense.","Algunos ejemplares antes asignados pasaron a otros géneros, como Montanoceratops y Cerasinops.","Da nombre a la familia de los leptoceratópsidos."],
+ None,None,["No se confirmó que la foto del cráneo sea de este género."],dino=True)
+
+guardar()

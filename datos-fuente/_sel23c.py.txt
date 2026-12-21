@@ -1,0 +1,83 @@
+exec(open('datos-fuente/_h23.py.txt',encoding='utf8').read())
+
+add("nigersaurus","Nigersaurus","Dinosaurio saurópodo",
+ [[5,"fosil","Cráneo fósil de Nigersaurus."],[11,"interpretacion","Interpretación artística: modelo de Nigersaurus en un museo."],[2,"otra","Imagen de Nigersaurus."]],
+ "Un saurópodo de cuello corto y boca ancha con más de 500 dientes, que se reemplazaban rápido. Su nombre significa «reptil de Níger».",
+ ["Sus fósiles vienen de la Formación Elrhaz, en Gadoufaoua (Níger), y tienen entre 115 y 105 millones de años.","Se describieron en 1976, pero el nombre es de 1999, cuando hubo restos más completos.","Medía de 9 a 14,1 m y pesaba de 1,9 a 4 toneladas.","Los dientes se reemplazaban más o menos cada 14 días.","Su esqueleto tenía muchos espacios de aire."],
+ None,T("Nigersaurus",9,14.1),["La imagen de interpretación es un modelo de museo."],dino=True)
+
+add("liaoceratops","Liaoceratops","Dinosaurio ceratopsio",
+ [[2,"fosil","Fósil de Liaoceratops."],[6,"interpretacion","Interpretación artística de Liaoceratops."],[0,"otra","Imagen de Liaoceratops."]],
+ "Un pariente pequeño y antiguo de los ceratópsidos con cuernos, de Liaoning (China).",
+ ["Xu Xing y su equipo lo nombraron en 2002.","El ejemplar principal viene de la Formación Yixian, de la edad Barremiense, hace unos 126 millones de años.","Su nombre significa «cara con cuernos de Liaoning».","Es mucho más pequeño que sus parientes posteriores y muestra el inicio de su evolución."],
+ None,None,None,dino=True)
+
+add("jeholosaurus","Jeholosaurus","Dinosaurio herbívoro pequeño",
+ [[1,"fosil","Fósil de Jeholosaurus."],[8,"interpretacion","Interpretación artística de Jeholosaurus."],[6,"otra","Imagen de Jeholosaurus."]],
+ "Un dinosaurio herbívoro pequeño de China. Su nombre significa «lagarto de Jehol».",
+ ["Los dos primeros ejemplares se hallaron en 2000 en Lujiatun, cerca de Beipiao (Liaoning), y se describieron ese año.","El ejemplar principal tiene un cráneo aplastado y parte del esqueleto.","Viene de la Formación Yixian, de hace unos 126 a 124 millones de años.","Jehol es el nombre histórico de una provincia del oeste de Liaoning."],
+ None,None,None,dino=True)
+
+add("protarchaeopteryx","Protarchaeopteryx","Dinosaurio emplumado",
+ [[1,"fosil","Fósil de Protarchaeopteryx."],[6,"interpretacion","Interpretación artística de Protarchaeopteryx."],[8,"otra","Imagen de Protarchaeopteryx."]],
+ "Un dinosaurio emplumado del tamaño de un pavo, de China. Su nombre significa «antes de Archaeopteryx», aunque es más joven.",
+ ["Se conoce por un solo ejemplar, un esqueleto parcial, de la Formación Yixian.","Sus fósiles tienen unos 124,6 millones de años.","Tenía plumas con vexilo en la cola corta, manos largas con tres garras y huesos huecos.","Medía cerca de 1 m, más que Archaeopteryx.","Tenía fúrcula (el «hueso de la suerte»)."],
+ None,T("Protarchaeopteryx",0.7,1),["Probablemente comía plantas o de todo, pero no se sabe con certeza."],dino=True)
+
+add("pelorosaurus","Pelorosaurus","Dinosaurio saurópodo",
+ [[3,"fosil","Resto fósil de Pelorosaurus."],[5,"interpretacion","Interpretación artística de Pelorosaurus."],[0,"otra","Lámina antigua con huesos de Pelorosaurus."]],
+ "Uno de los primeros saurópodos reconocidos, de Inglaterra. Su nombre significa «lagarto monstruoso».",
+ ["Gideon Mantell lo reconoció como dinosaurio terrestre; Richard Owen había descrito antes a Cetiosaurus pero como un cocodrilo marino.","Los restos son de Inglaterra, de hace unos 140 a 125 millones de años.","Thomas Holtz calculó su largo en unos 24 m.","Su historia de nombres es muy confusa: muchas especies asignadas se pasaron luego a otros géneros."],
+ None,None,["Los restos son fragmentarios y el largo es un cálculo.","La lámina antigua no es una foto."],dino=True)
+
+add("liaoningosaurus","Liaoningosaurus","Dinosaurio anquilosáurido",
+ [[3,"fosil","Fósil de Liaoningosaurus."],[6,"interpretacion","Interpretación artística de Liaoningosaurus."],[2,"otra","Imagen de Liaoningosaurus."]],
+ "Un anquilosaurio pequeño de Liaoning, conocido por más de 20 ejemplares jóvenes. En el vientre de un ejemplar se hallaron restos de peces.",
+ ["Xu, Wang y You lo nombraron en 2001.","Sus fósiles son de las formaciones Yixian y Jiufotang, de hace unos 125 a 119 millones de años.","Es el anquilosáurido más antiguo con maza en la cola.","Los restos del estómago sugieren que comía peces."],
+ ["Se propuso que era en parte acuático y que cazaba o carroñeaba, pero no todos los expertos están de acuerdo."],
+ None,["Todos los ejemplares son jóvenes, así que no se conoce el tamaño adulto."],dino=True)
+
+add("cedarosaurus","Cedarosaurus","Dinosaurio saurópodo",
+ [[1,"fosil","Fósil de Cedarosaurus."],[2,"interpretacion","Interpretación artística de Cedarosaurus."]],
+ "Un saurópodo de Utah, parecido a Brachiosaurus. Recibe el nombre de la Formación Cedar Mountain.",
+ ["Se halló en 1996 en el este de Utah, en el miembro Yellow Cat de la Formación Cedar Mountain.","Tidwell, Carpenter y Brooks lo describieron en 1999.","Es de la edad Valanginiense, del Cretácico temprano.","Antes, restos parecidos de Norteamérica se asignaban a Pleurocoelus."],
+ None,None,["Solo hay dos imágenes libres."],dino=True)
+
+add("animantarx","Animantarx","Dinosaurio nodosáurido",
+ [[2,"fosil","Fósil de Animantarx."],[11,"interpretacion","Interpretación artística de Animantarx."],[4,"otra","Imagen de Animantarx."]],
+ "Un anquilosaurio de menos de unos 3 m, cubierto de placas óseas y sin maza en la cola. Su nombre significa «ciudadela viva».",
+ ["Se conoce por un solo ejemplar, con la mandíbula inferior, parte del cráneo, vértebras y huesos de las patas.","Lo halló Ramal Jones en Utah, en la Formación Cedar Mountain.","Su cráneo mide unos 25 cm.","Su nombre viene de una frase del paleontólogo R. S. Lull sobre los anquilosaurios."],
+ None,None,["Wikipedia dice que es del Cretácico temprano y tardío; aquí se puso en el temprano."],dino=True)
+
+add("sinocalliopteryx","Sinocalliopteryx","Dinosaurio compsognátido",
+ [[0,"fosil","Fósil de Sinocalliopteryx con restos de plumas."],[6,"interpretacion","Interpretación artística de Sinocalliopteryx."],[1,"otra","Imagen de Sinocalliopteryx."]],
+ "Un carnívoro de plumas simples, de unos 2,4 m, el compsognátido más grande conocido.",
+ ["Ji Shu'an, Ji Qiang, Lü Junchang y Yuan Chongxi lo describieron en 2007.","El ejemplar principal, hallado en Sihetun (Liaoning), es un esqueleto casi completo con restos de protoplumas.","Viene de las capas Jianshangou de la Formación Yixian, de hace unos 125 millones de años.","Su especie se llama gigas por su tamaño; en 2012 se informó de un ejemplar aún mayor."],
+ None,None,None,dino=True)
+
+add("zhenyuanlong","Zhenyuanlong","Dinosaurio dromeosáurido emplumado",
+ [[4,"fosil","Fósil de Zhenyuanlong con huellas de plumas."],[6,"interpretacion","Interpretación artística de Zhenyuanlong."],[0,"otra","Imagen de Zhenyuanlong."]],
+ "Un dromeosáurido grande con alas de plumas largas pese a ser demasiado pesado para volar, hallado en Liaoning.",
+ ["Lü Junchang y Stephen Brusatte lo nombraron en 2015.","El ejemplar lo halló un campesino en Sihedang, Jianchang, y lo reunió el Museo Paleontológico de Jinzhou.","Es un esqueleto casi completo con plumas largas en la cola y alas grandes.","Fue la primera prueba directa de plumas bien desarrolladas en un dromeosáurido grande que no volaba.","Es de la Formación Yixian, de hace unos 125 millones de años."],
+ ["Aún se discute para qué servían esas alas."],
+ None,None,dino=True)
+
+add("falcarius","Falcarius","Dinosaurio terizinosaurio primitivo",
+ [[5,"fosil","Fósil de Falcarius."],[11,"interpretacion","Interpretación artística de Falcarius."],[3,"otra","Cráneo de Falcarius."]],
+ "Un terizinosaurio primitivo de unos 4 m, herbívoro, de cabeza pequeña y cuello largo. Su nombre significa «cortador de hoces».",
+ ["Sus restos se recogieron por primera vez en 1999 en la Formación Cedar Mountain (Utah) y se nombraron en 2005.","Hay ejemplares jóvenes y adultos.","Es el terizinosaurio más primitivo bien conocido y muestra el paso entre el plan corporal de los terópodos y los terizinosaurios raros.","Tenía pies de tres dedos."],
+ None,None,["Una segunda especie, antes llamada Geminiraptor, se unió luego a este género."],dino=True)
+
+add("auroraceratops","Auroraceratops","Dinosaurio ceratopsio",
+ [[0,"fosil","Fósil de Auroraceratops."],[2,"interpretacion","Interpretación artística de Auroraceratops."],[4,"interpretacion","Otra interpretación artística de Auroraceratops."]],
+ "Un ceratopsio primitivo de dos patas, de Gansu (China). Su nombre significa «cara con cuernos del alba».",
+ ["Se halló en la cuenca de Gongpoquan, en Gansu, tras expediciones chino-japonesas de los años 1990.","Se describió en 2005 (You y colegas).","Su nombre honra a Dawn Dodson, esposa del paleontólogo Peter Dodson.","Es de la edad Aptiense, hace unos 113 a 110 millones de años."],
+ None,None,["No hay foto libre de un fósil elegida; revisar."],dino=True)
+
+add("kunbarrasaurus","Kunbarrasaurus","Dinosaurio anquilosaurio",
+ [[0,"fosil","Fósil de Kunbarrasaurus."],[3,"interpretacion","Dibujo de interpretación de Kunbarrasaurus."],[2,"otra","Figura del cráneo de Kunbarrasaurus."]],
+ "Un anquilosaurio pequeño de Australia, el dinosaurio australiano mejor conocido por su esqueleto. Su nombre significa «lagarto escudo».",
+ ["Su esqueleto se halló en noviembre de 1989 en la estación Marathon, cerca de Richmond (Queensland).","Ralph Molnar lo recogió en 1990; al principio se lo tomó por Minmi.","Leahey y sus colegas lo nombraron en 2015, tras limpiarlo con ácido y hacerle una tomografía.","«Kunbarra» significa «escudo» en la lengua mayi del pueblo Wunumara.","Sus fósiles tienen entre 106 y 100 millones de años."],
+ None,None,["La descripción de 2015 se limitó al cráneo.","Una de las imágenes es una figura de un artículo científico."],dino=True)
+
+guardar()
